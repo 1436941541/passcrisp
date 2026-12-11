@@ -1,0 +1,11 @@
+{
+  "name": "passcrisp",
+  "compatibility_date": "2026-10-12",
+  "observability": { "enabled": true },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "passcrisp.com", "custom_domain": true },
+    { "pattern": "www.passcrisp.com", "custom_domain": true }
+  ],
+  "assets": { "directory": "out", "not_found_handling": "404-page" }
+}

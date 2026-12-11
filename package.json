@@ -1,0 +1,33 @@
+{
+  "name": "passcrisp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/check-site-config.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "deploy": "node scripts/check-site-config.mjs --deploy && npm run build && wrangler deploy && node scripts/indexnow.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "^10.69.0",
+    "framer-motion": "^12.4.0",
+    "lucide-react": "^1.21.0",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "wrangler": "^4.149.0"
+  }
+}
