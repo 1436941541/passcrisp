@@ -110,7 +110,7 @@ export default async function StateRealEstatePage({
 
           <div className="ex-card p-6">
             <h2 className="font-display text-xl font-bold text-fg">
-              {st.stateName} Exam Structure &amp; Test-Day Rules
+              {`${st.stateName} Exam Structure & Test-Day Rules`}
             </h2>
             <p className="mt-3 text-xs font-extrabold uppercase tracking-wider text-[#1D4ED8]">
               {st.examFormat}
@@ -151,7 +151,7 @@ export default async function StateRealEstatePage({
         {/* Static HTML Sample Questions with Statute Explanations (SEO + GEO crawlable) */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
-            {st.stateName} State-Law Practice Questions &amp; Statute Rationales
+            {`${st.stateName} State-Law Practice Questions & Statute Rationales`}
           </h2>
           <p className="mt-1 text-xs text-slate-500">
             Every question below is included in the interactive simulator above and isolated specifically to {st.stateName} licensing statutes.
@@ -180,7 +180,7 @@ export default async function StateRealEstatePage({
         {/* State-Specific FAQ */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
-            {st.stateName} Real Estate Exam FAQ
+            {`${st.stateName} Real Estate Exam FAQ`}
           </h2>
           <div className="mt-5 space-y-5">
             {st.faq.map((item) => (
