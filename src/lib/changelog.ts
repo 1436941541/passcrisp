@@ -8,6 +8,18 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-14",
+    version: "v1.1.0",
+    title: "Local Auto-Save, Persistent Missed-Question Bank & 142-Question Expansion",
+    summary:
+      "Upgraded all 10 exam pages with browser-local progress saving, a persistent Missed Bank, question bookmarking, and expanded state-specific & USCIS Form M-1778 banks.",
+    changes: [
+      "Added automatic browser-local progress saving (answers, current question, Missed Bank, and Saved bookmarks) with zero login required.",
+      "Added 'Previously Missed' badges on questions you missed in earlier sessions and a one-click Missed Bank review mode.",
+      "Expanded Real Estate question banks across FL, TX, CA, NY, GA, and NC (10–12 state-specific statute drills each + 20 national scenario/math questions) and USCIS Citizenship to 40 Form M-1778 questions + complete 20-question 65/20 pool.",
+    ],
+  },
+  {
     date: "2026-12-10",
     version: "v1.0.0",
     title: "PassCrisp Launch — Real Estate (10 States) & 2025/2026 U.S. Citizenship Prep",
