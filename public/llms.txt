@@ -1,26 +1,22 @@
 # PassCrisp
 
-> Free, no-signup U.S. license and certification practice exams with official exam blueprints, timed simulations, and statute-backed answer explanations.
+> Free, no-signup U.S. Real Estate and USCIS Citizenship practice exams built from official blueprints, with statute-backed answer rationales and timed simulations.
 
 ## Core Pages
-- [PassCrisp Home](https://passcrisp.com/): Browse free U.S. real estate license exams and 2025/2026 USCIS citizenship practice tests.
-- [Real Estate License Exam Hub](https://passcrisp.com/real-estate): National real estate practice exam and state-by-state license prep.
-- [U.S. Citizenship Civics Test Hub](https://passcrisp.com/us-citizenship): Official 2025/2026 128-question USCIS civics practice exam and 65/20 exemption prep.
+- [PassCrisp Home](https://passcrisp.com/): Browse free U.S. real estate license exams and USCIS citizenship practice tests.
+- [Real Estate License Exam Hub](https://passcrisp.com/real-estate): 20-question national real estate practice exam, math formula sheet, and state-by-state exam table.
+- [U.S. Citizenship Civics Test Hub](https://passcrisp.com/us-citizenship): Official Form M-1778 128-question USCIS civics practice test, filing-date router, and 65/20 exemption prep.
 - [About PassCrisp](https://passcrisp.com/about): Methodology, public-domain blueprint sourcing, and editorial review policy.
 - [Changelog](https://passcrisp.com/changelog): Recent exam launches and blueprint updates.
 
-## State Real Estate License Practice Exams (10 States)
+## State Real Estate License Practice Exams (6 Priority States)
 - [Florida Real Estate Exam Practice Test (FREC / DBPR)](https://passcrisp.com/real-estate/florida-practice-test)
 - [Texas Real Estate Exam Practice Test (TREC)](https://passcrisp.com/real-estate/texas-practice-test)
 - [California Real Estate Exam Practice Test (DRE)](https://passcrisp.com/real-estate/california-practice-test)
 - [New York Real Estate Exam Practice Test (NY DOS)](https://passcrisp.com/real-estate/new-york-practice-test)
-- [Georgia Real Estate Exam Practice Test (GREC)](https://passcrisp.com/real-estate/georgia-practice-test)
+- [Georgia Real Estate Exam Practice Test (GREC / PSI)](https://passcrisp.com/real-estate/georgia-practice-test)
 - [North Carolina Real Estate Exam Practice Test (NCREC)](https://passcrisp.com/real-estate/north-carolina-practice-test)
-- [Illinois Real Estate Exam Practice Test (IDFPR)](https://passcrisp.com/real-estate/illinois-practice-test)
-- [Pennsylvania Real Estate Exam Practice Test (PA SREC)](https://passcrisp.com/real-estate/pennsylvania-practice-test)
-- [Ohio Real Estate Exam Practice Test (Ohio Division of Real Estate)](https://passcrisp.com/real-estate/ohio-practice-test)
-- [Arizona Real Estate Exam Practice Test (ADRE)](https://passcrisp.com/real-estate/arizona-practice-test)
 
 ## U.S. Citizenship Practice Tests
-- [2025/2026 USCIS 128-Question Civics Test](https://passcrisp.com/us-citizenship/2025-128-questions-test)
-- [USCIS 65/20 Exemption Civics Practice Test](https://passcrisp.com/us-citizenship/65-20-exemption-practice-test)
+- [USCIS 128-Question Civics Practice Test (Form M-1778)](https://passcrisp.com/us-citizenship/128-civics-questions-test)
+- [USCIS 65/20 Exemption Civics Practice Test (20 Starred Questions)](https://passcrisp.com/us-citizenship/65-20-exemption-practice-test)

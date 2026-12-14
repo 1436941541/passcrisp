@@ -39,13 +39,23 @@ export default async function StateRealEstatePage({
   if (!st) notFound();
 
   const fullQuestions = [...st.stateSpecificQuestions, ...NATIONAL_RE_QUESTIONS];
-  const otherStates = REAL_ESTATE_STATES.filter((x) => x.slug !== st.slug).slice(0, 6);
+  const otherStates = REAL_ESTATE_STATES.filter((x) => x.slug !== st.slug);
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: st.faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
 
   return (
     <PageShell
       eyebrow={`${st.stateName.toUpperCase()} LICENSE EXAM · REVIEWED ${st.reviewedDate.toUpperCase()}`}
       title={`Free ${st.stateName} Real Estate Exam Practice Test`}
-      description={`Practice ${st.stateName} state-specific law questions and national real estate principles free with zero signup. Aligned to ${st.agency} (${st.testingVendor}) specifications.`}
+      description={`Practice ${st.stateSpecificQuestions.length} ${st.stateName}-specific statute questions plus ${NATIONAL_RE_QUESTIONS.length} national scenario & math drills free with zero signup. Aligned to ${st.agency} (${st.testingVendor}) specifications.`}
       breadcrumbs={[
         { label: "Home", href: "/" },
         { label: "Real Estate Exams", href: "/real-estate" },
@@ -53,16 +63,21 @@ export default async function StateRealEstatePage({
       ]}
     >
       <div className="space-y-12">
-        {/* Official Spec Cards (GEO / ChatGPT hard-fact block) */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+
+        {/* Official Spec Cards */}
         <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {[
-            [String(st.officialQuestions), "Official Questions"],
+            [st.officialQuestions, "Official Questions"],
             [st.timeLimitLabel, "Exam Time Limit"],
             [st.passingScore, "Passing Score"],
             [st.examFee, "Official Exam Fee"],
           ].map(([val, label]) => (
             <div key={label} className="ex-card p-4">
-              <p className="font-mono text-lg font-extrabold text-[#0F172A] sm:text-xl">{val}</p>
+              <p className="font-mono text-base font-extrabold text-[#0F172A] sm:text-lg">{val}</p>
               <p className="mt-1 text-xs font-semibold text-slate-500">{label}</p>
             </div>
           ))}
@@ -73,9 +88,39 @@ export default async function StateRealEstatePage({
           examId={st.slug}
           examTitle={`${st.stateName} Real Estate Exam`}
           questions={fullQuestions}
-          passPercent={75}
-          defaultMinutes={20}
+          passPercent={st.passPercentNum}
+          defaultMinutes={35}
         />
+
+        {/* State-Specific High-Fail Topics & Exam-Day Rules */}
+        <section className="grid gap-6 md:grid-cols-2">
+          <div className="ex-card p-6">
+            <h2 className="font-display text-xl font-bold text-fg">
+              Top {st.stateName} High-Fail Traps to Master
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-700">
+              {st.highFailTopics.map((tip) => (
+                <li key={tip} className="flex gap-2.5">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#EA580C]" />
+                  <span>{tip}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="ex-card p-6">
+            <h2 className="font-display text-xl font-bold text-fg">
+              {st.stateName} Exam Structure &amp; Test-Day Rules
+            </h2>
+            <p className="mt-3 text-xs font-extrabold uppercase tracking-wider text-[#1D4ED8]">
+              {st.examFormat}
+            </p>
+            <p className="mt-2.5 text-sm leading-relaxed text-slate-700">{st.examDayNote}</p>
+            <p className="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">
+              Independent study tool — PassCrisp is not affiliated with {st.agency} or {st.testingVendor}. Always confirm current fees and ID rules in your official candidate handbook before exam day.
+            </p>
+          </div>
+        </section>
 
         {/* Topic Weights */}
         <section className="ex-card p-6 sm:p-8">
@@ -103,11 +148,14 @@ export default async function StateRealEstatePage({
           </div>
         </section>
 
-        {/* Static HTML Sample Questions with Statute Explanations (SEO + ChatGPT crawlable) */}
+        {/* Static HTML Sample Questions with Statute Explanations (SEO + GEO crawlable) */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
-            Sample {st.stateName} Real Estate Questions &amp; Statute Explanations
+            {st.stateName} State-Law Practice Questions &amp; Statute Rationales
           </h2>
+          <p className="mt-1 text-xs text-slate-500">
+            Every question below is included in the interactive simulator above and isolated specifically to {st.stateName} licensing statutes.
+          </p>
           <div className="mt-5 space-y-5">
             {st.stateSpecificQuestions.map((q, i) => (
               <article key={q.id} className="border-b border-slate-100 pb-5 last:border-none last:pb-0">
@@ -119,42 +167,52 @@ export default async function StateRealEstatePage({
                   Correct Answer: {q.options[q.correctIndex]}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">{q.explanation}</p>
-                <p className="mt-1 font-mono text-[11px] text-slate-500">Reference: {q.reference}</p>
+                {q.statuteRef && (
+                  <p className="mt-1 font-mono text-[11px] font-semibold text-slate-400">
+                    Reference: {q.statuteRef}
+                  </p>
+                )}
               </article>
             ))}
           </div>
         </section>
 
-        {/* FAQ */}
+        {/* State-Specific FAQ */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
             {st.stateName} Real Estate Exam FAQ
           </h2>
-          <div className="mt-4 grid gap-5 sm:grid-cols-2">
-            {st.faq.map((f) => (
-              <div key={f.q}>
-                <h3 className="text-sm font-extrabold text-fg">{f.q}</h3>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">{f.a}</p>
+          <div className="mt-5 space-y-5">
+            {st.faq.map((item) => (
+              <div key={item.q} className="border-b border-slate-100 pb-4 last:border-none last:pb-0">
+                <h3 className="text-sm font-bold text-fg">{item.q}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{item.a}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Other States Internal Links */}
-        <section>
-          <h2 className="mb-3 font-display text-xl font-bold text-fg">
-            Other State Real Estate Practice Exams
+        {/* Internal Links to Other States */}
+        <section className="ex-card p-6">
+          <h2 className="font-display text-xl font-bold text-fg">
+            Explore Other State Real Estate Practice Tests
           </h2>
-          <div className="flex flex-wrap gap-2">
+          <div className="mt-4 flex flex-wrap gap-2">
             {otherStates.map((os) => (
               <Link
                 key={os.slug}
                 href={`/real-estate/${os.slug}`}
-                className="rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+                className="rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
               >
-                {os.stateName} ({os.officialQuestions} Qs)
+                {os.stateName} ({os.stateCode})
               </Link>
             ))}
+            <Link
+              href="/real-estate"
+              className="rounded-lg border border-[#1D4ED8] bg-blue-50 px-3.5 py-2 text-xs font-bold text-[#1D4ED8]"
+            >
+              National Real Estate Hub →
+            </Link>
           </div>
         </section>
       </div>

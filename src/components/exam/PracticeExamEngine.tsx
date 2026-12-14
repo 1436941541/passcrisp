@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, Clock, RotateCcw, ShieldCheck, XCircle } from "lucide-react";
+import { trackPvuvEvent } from "@/components/shell/UxProbe";
 import type { QuizQuestion } from "@/data/exams";
 
 export default function PracticeExamEngine({
@@ -23,6 +24,8 @@ export default function PracticeExamEngine({
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(defaultMinutes * 60);
+  const startedRef = useRef(false);
+  const completedRef = useRef(false);
 
   useEffect(() => {
     if (mode !== "exam" || submitted) return;
@@ -56,6 +59,10 @@ export default function PracticeExamEngine({
   const selectOption = (optIdx: number) => {
     if (!current || submitted) return;
     if (mode === "study" && answers[current.id] !== undefined) return;
+    if (!startedRef.current) {
+      startedRef.current = true;
+      trackPvuvEvent("tool_input", { tool: examId, mode });
+    }
     setAnswers((prev) => ({ ...prev, [current.id]: optIdx }));
   };
 
@@ -66,6 +73,8 @@ export default function PracticeExamEngine({
     setAnswers({});
     setSubmitted(false);
     setSecondsLeft(defaultMinutes * 60);
+    startedRef.current = false;
+    completedRef.current = false;
   };
 
   const fmtTime = (sec: number) => {
@@ -76,8 +85,15 @@ export default function PracticeExamEngine({
 
   const showResult = submitted || (mode === "study" && answeredCount === pool.length && idx === pool.length - 1 && answers[current?.id] !== undefined);
 
+  useEffect(() => {
+    if (showResult && !completedRef.current) {
+      completedRef.current = true;
+      trackPvuvEvent("tool_success", { tool: examId, mode, pct: scoreStats.pct });
+    }
+  }, [showResult, examId, mode, scoreStats.pct]);
+
   return (
-    <section id="practice-exam" className="ex-card overflow-hidden">
+    <section id="practice-exam" className="ex-card overflow-hidden" data-ux-cta="exam_engine" data-ux-allow-rapid>
       {/* Top Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50 px-5 py-3.5">
         <div className="flex items-center gap-2">
@@ -241,9 +257,11 @@ export default function PracticeExamEngine({
               <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm">
                 <p className="font-bold text-slate-900">Explanation</p>
                 <p className="mt-1 leading-relaxed text-slate-700">{current.explanation}</p>
-                <p className="mt-2 font-mono text-xs font-semibold text-[#1D4ED8]">
-                  Source: {current.reference}
-                </p>
+                {current.statuteRef && (
+                  <p className="mt-2 font-mono text-xs font-semibold text-[#1D4ED8]">
+                    Source: {current.statuteRef}
+                  </p>
+                )}
               </div>
             )}
 

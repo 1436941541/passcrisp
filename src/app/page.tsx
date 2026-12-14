@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/meta";
 import { SITE_DESCRIPTION, SITE_KEYWORDS, SITE_NAME } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: `${SITE_NAME} — Free U.S. License & Certification Practice Exams (No Signup)`,
+  title: `${SITE_NAME} — Free Real Estate & U.S. Citizenship Practice Exams (No Signup)`,
   description: SITE_DESCRIPTION,
   path: "/",
   keywords: SITE_KEYWORDS,
@@ -25,7 +25,7 @@ export default function HomePage() {
               <ShieldCheck size={14} /> Official Blueprints · Always Free · No Login
             </span>
             <h1 className="mt-4 font-display text-4xl font-bold leading-tight tracking-tight text-[#0F172A] sm:text-5xl">
-              Pass your U.S. license exam with confidence.
+              Pass your real estate &amp; citizenship exam with confidence.
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
               Practice state-specific Real Estate licensing exams and the updated 2025/2026
@@ -128,7 +128,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {REAL_ESTATE_STATES.map((st) => (
               <Link
                 key={st.slug}
@@ -141,7 +141,7 @@ export default function HomePage() {
                       {st.stateCode}
                     </span>
                     <span className="font-mono text-[11px] font-semibold text-slate-500">
-                      {st.officialQuestions} Qs
+                      {st.officialQuestions}
                     </span>
                   </div>
                   <h3 className="mt-2.5 text-base font-extrabold text-fg">{st.stateName}</h3>
@@ -172,8 +172,8 @@ export default function HomePage() {
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link href="/us-citizenship/2025-128-questions-test" className="ex-btn-primary">
-                2025/2026 128-Q Test
+              <Link href="/us-citizenship/128-civics-questions-test" className="ex-btn-primary">
+                128-Question Civics Test
               </Link>
               <Link href="/us-citizenship/65-20-exemption-practice-test" className="ex-btn-secondary">
                 65/20 Exemption Test

@@ -12,11 +12,11 @@ export const SITE_DESCRIPTION =
   "Free, no-signup U.S. license and certification practice exams with official exam blueprints, timed simulations, and statute-backed answer explanations. Start practicing Real Estate and 2025/2026 U.S. Citizenship tests instantly.";
 
 export const SITE_KEYWORDS = [
-  "free license exam practice test",
+  "free certification practice exams",
   "real estate exam practice test",
   "florida real estate exam practice test",
   "us citizenship practice test",
-  "no signup practice exams",
+  "us citizenship test 128 questions",
 ];
 
 export const SITE_SAME_AS: string[] = [];

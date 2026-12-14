@@ -6,9 +6,9 @@ export const contentType = "image/png";
 
 export default function OpenGraphImage() {
   return createOgImage({
-    eyebrow: "2025/2026 128 QUESTIONS",
+    eyebrow: "USCIS FORM M-1778",
     title: "USCIS 128-Question Civics Practice Test",
-    subtitle: "Free no-signup practice for Form N-400 filers on or after Oct 20, 2025.",
+    subtitle: "Free no-signup practice with 12/20 early-stop rules for Form N-400 filers.",
     accent: "#EA580C",
   });
 }

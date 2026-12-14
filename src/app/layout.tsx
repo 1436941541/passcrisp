@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Analytics from "@/components/shell/Analytics";
 import Backdrop from "@/components/shell/Backdrop";
+import UxProbe from "@/components/shell/UxProbe";
 import {
   IS_PREVIEW_HOST,
   SITE_DESCRIPTION,
@@ -72,6 +73,7 @@ export default function RootLayout({
         <Backdrop />
         {children}
         <Analytics />
+        <UxProbe />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}

@@ -1,0 +1,178 @@
+import Link from "next/link";
+import PracticeExamEngine from "@/components/exam/PracticeExamEngine";
+import PageShell from "@/components/shell/PageShell";
+import { USCIS_CIVICS_QUESTIONS } from "@/data/exams";
+import { pageMeta } from "@/lib/meta";
+import { SITE_NAME } from "@/lib/site";
+
+export const metadata = pageMeta({
+  title: `Free USCIS 128-Question Civics Practice Test (Form M-1778) · ${SITE_NAME}`,
+  description:
+    "Practice the updated USCIS 128-question naturalization civics test free online with zero signup. Covers the 12/20 passing score, early-stop rule (12 right / 9 wrong), and official M-1778 explanations.",
+  path: "/us-citizenship/128-civics-questions-test",
+  keywords: [
+    "us citizenship test 128 questions",
+    "uscis 128 civics questions practice test",
+    "2026 us citizenship test 128 questions",
+    "form m-1778 civics practice test",
+  ],
+});
+
+const FAQS = [
+  {
+    q: "How does the 20-question limit and early-stop rule work on the 128-question test?",
+    a: "Under Policy Alert PA-2025-24, the USCIS officer randomly asks up to 20 questions orally from the 128-question bank (Form M-1778). The test stops immediately once you reach 12 correct answers (pass) or 9 incorrect/unanswered questions (fail).",
+  },
+  {
+    q: "Is there a separate '2026 civics test' different from the 2025 128-question test?",
+    a: "No. USCIS has not created a new 2026 bank. Applicants with interviews in 2026 or later who filed Form N-400 on or after October 20, 2025 take the 2025 128-question test.",
+  },
+  {
+    q: "How close must my spoken answers be to the official USCIS wording?",
+    a: "USCIS accepts accurate alternative phrasing, not strictly word-for-word memorization, but officers can mark incomplete answers wrong (such as omitting 'original' in '13 original colonies'). Memorizing the shortest official phrasing protects you.",
+  },
+  {
+    q: "Do 50/20 or 55/15 applicants get a shorter list than 128 questions?",
+    a: "No. Qualifying for 50/20 (age 50+, 20+ years LPR) or 55/15 (age 55+, 15+ years LPR) waives the English test and allows an interpreter, but you must still study all 128 questions (20 asked, 12 correct to pass).",
+  },
+  {
+    q: "Are the 128 questions just the old 100 questions with 28 added?",
+    a: "Not quite. While most core civics concepts overlap, Form M-1778 reworded, split, renumbered, and replaced multiple items from the 2008 list and updated which 20 questions carry the 65/20 asterisk (*).",
+  },
+];
+
+export default function Civics128Page() {
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQS.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
+  return (
+    <PageShell
+      eyebrow="USCIS FORM M-1778 · 128-QUESTION BLUEPRINT"
+      title="USCIS 128-Question Civics Practice Test"
+      description="Built for Form N-400 applicants filing on or after October 20, 2025. Officers ask up to 20 questions orally from the 128-question bank and stop once you reach 12 right (pass) or 9 wrong (fail)."
+      breadcrumbs={[
+        { label: "Home", href: "/" },
+        { label: "U.S. Citizenship Test", href: "/us-citizenship" },
+        { label: "128-Question Civics Test", href: "/us-citizenship/128-civics-questions-test" },
+      ]}
+    >
+      <div className="space-y-12">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+
+        {/* Key Spec Strip */}
+        <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {[
+            ["128 Qs", "Official Form M-1778 Bank"],
+            ["Up to 20", "Questions Asked Orally"],
+            ["12 / 20 (60%)", "Passing Score"],
+            ["12 Right / 9 Wrong", "Early-Stop Cutoff"],
+          ].map(([val, label]) => (
+            <div key={label} className="ex-card p-4">
+              <p className="font-mono text-base font-extrabold text-[#0F172A] sm:text-lg">{val}</p>
+              <p className="mt-1 text-xs font-semibold text-slate-500">{label}</p>
+            </div>
+          ))}
+        </section>
+
+        <PracticeExamEngine
+          examId="uscis-128"
+          examTitle="USCIS 128-Question Civics Exam"
+          questions={USCIS_CIVICS_QUESTIONS}
+          passPercent={60}
+          defaultMinutes={20}
+        />
+
+        {/* What Changed in Form M-1778 */}
+        <section className="ex-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-bold text-fg">
+            What Changed Under Policy Alert PA-2025-24 (Form M-1778)
+          </h2>
+          <div className="mt-4 grid gap-4 md:grid-cols-3">
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+              <h3 className="text-sm font-bold text-fg">1. Early-Stop Restored</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                Unlike the temporary 2020 test (which forced officers to ask all 20 questions), the current 2025 test stops immediately once you hit 12 correct or 9 incorrect answers.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+              <h3 className="text-sm font-bold text-fg">2. Filing Date Controls</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                Even if your interview takes place in 2026, filing Form N-400 before October 20, 2025 keeps you on the 2008 100-question bank; filing on or after October 20, 2025 assigns the 128-question bank.
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+              <h3 className="text-sm font-bold text-fg">3. 7 Dynamic Officeholders</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                President, Vice President, House Speaker, Chief Justice, Governor, U.S. Senators, and U.S. Representative must reflect whoever holds office on your interview day.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Static Sample Questions for Crawlers & Quick Study */}
+        <section className="ex-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-bold text-fg">
+            Sample Form M-1778 Civics Questions &amp; Official Answers
+          </h2>
+          <div className="mt-5 space-y-5">
+            {USCIS_CIVICS_QUESTIONS.slice(0, 12).map((q, i) => (
+              <article key={q.id} className="border-b border-slate-100 pb-4 last:border-none last:pb-0">
+                <p className="text-xs font-extrabold uppercase text-[#1D4ED8]">{q.topic}</p>
+                <h3 className="mt-1 text-sm font-bold text-fg">
+                  {i + 1}. {q.question}
+                </h3>
+                <p className="mt-1.5 text-xs font-bold text-emerald-700">
+                  Official Answer: {q.options[q.correctIndex]}
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">{q.explanation}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="ex-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-bold text-fg">
+            USCIS 128-Question Civics Test FAQ
+          </h2>
+          <div className="mt-5 space-y-5">
+            {FAQS.map((item) => (
+              <div key={item.q} className="border-b border-slate-100 pb-4 last:border-none last:pb-0">
+                <h3 className="text-sm font-bold text-fg">{item.q}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Related Citizenship Links */}
+        <section className="ex-card flex flex-wrap items-center justify-between gap-3 p-6">
+          <div>
+            <h2 className="font-display text-lg font-bold text-fg">
+              Qualify for the 65/20 Senior Exemption?
+            </h2>
+            <p className="text-xs text-slate-600">
+              Applicants age 65+ with 20+ years as a permanent resident only study the 20 starred (*) questions.
+            </p>
+          </div>
+          <Link
+            href="/us-citizenship/65-20-exemption-practice-test"
+            className="rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold text-white hover:bg-[#1D4ED8]"
+          >
+            Go to 65/20 Practice Test →
+          </Link>
+        </section>
+      </div>
+    </PageShell>
+  );
+}

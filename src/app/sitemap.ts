@@ -8,7 +8,7 @@ const ROUTES = [
   "/real-estate",
   ...REAL_ESTATE_STATES.map((s) => `/real-estate/${s.slug}`),
   "/us-citizenship",
-  "/us-citizenship/2025-128-questions-test",
+  "/us-citizenship/128-civics-questions-test",
   "/us-citizenship/65-20-exemption-practice-test",
   "/about",
   "/changelog",
