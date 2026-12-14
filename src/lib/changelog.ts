@@ -9,6 +9,18 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-14",
+    version: "v1.2.0",
+    title: "Complete 128 Official USCIS Form M-1778 Civics Question Bank",
+    summary:
+      "Expanded the U.S. Citizenship practice bank from 40 to all 128 official public-domain USCIS Form M-1778 questions, including all 20 starred (*) 65/20 Special Consideration items.",
+    changes: [
+      "Added every single official question (Q1–Q128) across Principles of American Government, System of Government, Rights & Responsibilities, Colonial Period & Independence, 1800s & Recent U.S. History, and Symbols & Holidays.",
+      "Aligned the 65/20 Special Consideration exam directly to all 20 official starred (*) Form M-1778 questions with dynamic officeholder interview reminders.",
+      "Total free practice bank across PassCrisp now stands at 210 verified statute- and M-1778-backed questions with automatic local progress saving and Missed Bank review.",
+    ],
+  },
+  {
+    date: "2026-12-14",
     version: "v1.1.0",
     title: "Local Auto-Save, Persistent Missed-Question Bank & 142-Question Expansion",
     summary:

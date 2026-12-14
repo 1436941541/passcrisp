@@ -8,7 +8,7 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata = pageMeta({
   title: `Free USCIS 128-Question Civics Practice Test (Form M-1778) · ${SITE_NAME}`,
   description:
-    "Practice the updated USCIS 128-question naturalization civics test free online with zero signup. Covers the 12/20 passing score, early-stop rule (12 right / 9 wrong), and official M-1778 explanations.",
+    "Practice all 128 official USCIS naturalization civics questions (Form M-1778) free online with zero signup. Covers the 12/20 passing score, early-stop rule (12 right / 9 wrong), and official explanations.",
   path: "/us-citizenship/128-civics-questions-test",
   keywords: [
     "us citizenship test 128 questions",
@@ -86,7 +86,7 @@ export default function Civics128Page() {
 
         <PracticeExamEngine
           examId="uscis-128"
-          examTitle="USCIS 128-Question Civics Exam"
+          examTitle="USCIS 128-Question Civics Exam (All 128 Official Questions)"
           questions={USCIS_CIVICS_QUESTIONS}
           passPercent={60}
           defaultMinutes={20}

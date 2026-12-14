@@ -1,657 +1,139 @@
 import type { QuizQuestion } from "./stateQuestions";
 
-// 40 Authentic Public-Domain USCIS Civics Questions aligned to the 2025/2026 128-Question Bank (Form M-1778)
-// Includes dynamic officeholder guidance and mandatory keyword tips from USCIS interview standards.
+// Complete 128 Official Public-Domain USCIS Civics Questions (Form M-1778, 2025/2026 Version)
+// Includes all 20 starred (*) 65/20 Special Consideration questions and dynamic officeholder guidance.
 export const USCIS_CIVICS_QUESTIONS: QuizQuestion[] = [
-  {
-    id: "civ-1",
-    topic: "Principles of American Government",
-    question: "What is the form of government of the United States?",
-    options: [
-      "Direct parliamentary democracy",
-      "Republic / Constitution-based federal republic / Representative democracy",
-      "Constitutional monarchy",
-      "Unitary socialist state",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Form M-1778 Q1 accepts 'Republic', 'Constitution-based federal republic', or 'Representative democracy'.",
-    statuteRef: "USCIS Form M-1778 (128-Q Bank)",
-  },
-  {
-    id: "civ-2",
-    topic: "Principles of American Government",
-    question: "What is the supreme law of the land?",
-    options: [
-      "The Declaration of Independence",
-      "The U.S. Constitution",
-      "The Federalist Papers",
-      "Acts of Congress",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The U.S. Constitution (Article VI Supremacy Clause) is the supreme law of the land. Also a starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 · U.S. Const. Art. VI",
-  },
-  {
-    id: "civ-3",
-    topic: "Principles of American Government",
-    question: "What does the U.S. Constitution do?",
-    options: [
-      "Creates political parties and sets tax brackets",
-      "Forms the government, defines powers of government, defines the parts of government, and protects the rights of the people",
-      "Declares independence from Great Britain",
-      "Establishes state driver's licensing rules",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Any one of the official answers is accepted: forms the government, defines powers of government, defines the parts of government, or protects the rights of the people.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-4",
-    topic: "Principles of American Government",
-    question: "The U.S. Constitution starts with the words 'We the People.' What does 'We the People' mean?",
-    options: [
-      "Only federal judges make laws",
-      "Self-government, popular sovereignty, consent of the governed, and people should govern themselves",
-      "Only landowners may vote",
-      "Power belongs solely to the President",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Acceptable answers include self-government, popular sovereignty, consent of the governed, people should govern themselves, or (example of) social contract.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-5",
-    topic: "Principles of American Government",
-    question: "How are changes made to the U.S. Constitution?",
-    options: [
-      "By executive order of the President",
-      "Through amendments (the amendment process)",
-      "By a simple majority vote of the Supreme Court",
-      "By state governors signing a petition",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Changes to the Constitution are made through amendments (proposed by 2/3 of Congress or a convention and ratified by 3/4 of the states).",
-    statuteRef: "USCIS Form M-1778 · Art. V",
-  },
-  {
-    id: "civ-6",
-    topic: "Principles of American Government",
-    question: "What does the Bill of Rights protect?",
-    options: [
-      "Only the powers of the President",
-      "The basic rights of Americans and the basic rights of people living in the United States",
-      "Only citizens over age 21",
-      "International trade agreements",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The Bill of Rights (the first 10 amendments) protects the basic rights of Americans and people living in the United States.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-7",
-    topic: "Principles of American Government",
-    question: "How many amendments does the U.S. Constitution have?",
-    options: ["10", "21", "27", "50"],
-    correctIndex: 2,
-    explanation:
-      "The U.S. Constitution has 27 amendments (the first 10 are the Bill of Rights; the 27th was ratified in 1992). Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-8",
-    topic: "Principles of American Government",
-    question: "Why is the Declaration of Independence important?",
-    options: [
-      "It created the Supreme Court and Senate",
-      "It says America is free from British control, says all people are created equal, and identifies inherent rights",
-      "It ended the American Civil War",
-      "It established the 50 states",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Any official phrasing is accepted: says America is free from British control, says all people are created equal, identifies inherent rights, or identifies individual freedoms.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-9",
-    topic: "Principles of American Government",
-    question: "What is the economic system of the United States?",
-    options: [
-      "Command economy",
-      "Capitalism / Free market economy",
-      "Feudalism",
-      "Barter economy",
-    ],
-    correctIndex: 1,
-    explanation:
-      "USCIS accepts 'Capitalism' or 'Free market economy'. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-10",
-    topic: "Principles of American Government",
-    question: "What is the rule of law?",
-    options: [
-      "Only citizens must obey federal statutes",
-      "Everyone must follow the law; leaders and government must obey the law; no one is above the law",
-      "The President may suspend laws at will",
-      "Laws apply only inside federal courthouses",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Any one of the four official statements is accepted: everyone must follow the law, leaders must obey the law, government must obey the law, or no one is above the law.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-11",
-    topic: "System of Government",
-    question: "Name the three branches of the U.S. government.",
-    options: [
-      "Federal, state, and local",
-      "Legislative, executive, and judicial",
-      "Senate, House, and Cabinet",
-      "Military, diplomatic, and treasury",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The three branches are legislative (Congress), executive (President), and judicial (the courts). Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-12",
-    topic: "System of Government",
-    question: "What are the two parts of the U.S. Congress?",
-    options: [
-      "The Cabinet and the Supreme Court",
-      "The Senate and the House of Representatives",
-      "The Governors and the Mayors",
-      "The Federal Reserve and the Treasury",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Congress is bicameral: the Senate (100 Senators) and the House of Representatives (435 voting members). Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-13",
-    topic: "System of Government",
-    question: "How many U.S. Senators are there, and how long is a U.S. Senator's term?",
-    options: [
-      "50 Senators · 4-year term",
-      "100 Senators · 6-year term",
-      "435 Senators · 2-year term",
-      "100 Senators · 4-year term",
-    ],
-    correctIndex: 1,
-    explanation:
-      "There are 100 U.S. Senators (two per state), each elected for a 6-year term.",
-    statuteRef: "USCIS Form M-1778 · U.S. Const. Art. I, § 3",
-  },
-  {
-    id: "civ-14",
-    topic: "System of Government",
-    question: "How many voting members are in the House of Representatives, and how long is a Representative's term?",
-    options: [
-      "100 members · 6-year term",
-      "435 voting members · 2-year term",
-      "538 members · 4-year term",
-      "200 members · 2-year term",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The House of Representatives has 435 voting members, each serving a 2-year term so they stay closely accountable to voters.",
-    statuteRef: "USCIS Form M-1778",
-  },
-  {
-    id: "civ-15",
-    topic: "System of Government — Dynamic Officeholder",
-    question: "Who is the Speaker of the House of Representatives now?",
-    options: [
-      "Mike Johnson (verify current officeholder on interview day)",
-      "John Roberts",
-      "JD Vance",
-      "Marco Rubio",
-    ],
-    correctIndex: 0,
-    explanation:
-      "Per USCIS testupdates snapshots, Mike Johnson (James Michael Johnson) is Speaker of the House. Always confirm current officeholders at uscis.gov/citizenship/testupdates right before your interview. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q30*",
-  },
-  {
-    id: "civ-16",
-    topic: "System of Government — Dynamic Officeholder",
-    question: "What is the name of the President of the United States now?",
-    options: [
-      "Donald J. Trump (verify current officeholder on interview day)",
-      "JD Vance",
-      "Mike Johnson",
-      "John Roberts",
-    ],
-    correctIndex: 0,
-    explanation:
-      "Donald J. Trump (Donald Trump / Trump) is the current U.S. President. Always answer with who serves on your actual interview date. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q38*",
-  },
-  {
-    id: "civ-17",
-    topic: "System of Government — Dynamic Officeholder",
-    question: "What is the name of the Vice President of the United States now?",
-    options: [
-      "Mike Johnson",
-      "JD Vance (verify current officeholder on interview day)",
-      "John Roberts",
-      "Scott Bessent",
-    ],
-    correctIndex: 1,
-    explanation:
-      "JD Vance (Vance) is the current Vice President of the United States. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q39*",
-  },
-  {
-    id: "civ-18",
-    topic: "System of Government",
-    question: "If the President can no longer serve, who becomes President?",
-    options: [
-      "The Chief Justice of the Supreme Court",
-      "The Vice President of the United States",
-      "The Secretary of State",
-      "The President pro tempore of the Senate",
-    ],
-    correctIndex: 1,
-    explanation:
-      "If the President can no longer serve, the Vice President becomes President (25th Amendment). If both cannot serve, the Speaker of the House becomes President.",
-    statuteRef: "USCIS Form M-1778 · 25th Amendment",
-  },
-  {
-    id: "civ-19",
-    topic: "System of Government",
-    question: "Why is the Electoral College important?",
-    options: [
-      "It appoints all federal judges",
-      "It decides who is elected President and provides a compromise between the popular election of the President and congressional selection",
-      "It writes federal tax legislation",
-      "It approves state constitutions",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Newer 128-question bank item: the Electoral College decides who is elected President and represents the constitutional compromise between popular vote and congressional selection.",
-    statuteRef: "USCIS Form M-1778 Q49",
-  },
-  {
-    id: "civ-20",
-    topic: "System of Government",
-    question: "How many Supreme Court Justices are usually needed to decide a case, and how many seats are on the Supreme Court?",
-    options: [
-      "7 seats · 4 needed",
-      "9 seats · 5 needed",
-      "12 seats · 7 needed",
-      "15 seats · 8 needed",
-    ],
-    correctIndex: 1,
-    explanation:
-      "There are 9 seats on the U.S. Supreme Court, and 5 Justices are usually needed to form a majority decision. Supreme Court Justices serve for life (or until retirement).",
-    statuteRef: "USCIS Form M-1778 Q53–Q55",
-  },
-  {
-    id: "civ-21",
-    topic: "System of Government — Dynamic Officeholder",
-    question: "Who is the Chief Justice of the United States now?",
-    options: [
-      "John Roberts (John G. Roberts, Jr.)",
-      "Clarence Thomas",
-      "Sonia Sotomayor",
-      "Elena Kagan",
-    ],
-    correctIndex: 0,
-    explanation:
-      "John Roberts (John G. Roberts, Jr. / Roberts) is the Chief Justice of the United States.",
-    statuteRef: "USCIS Form M-1778 Q57",
-  },
-  {
-    id: "civ-22",
-    topic: "System of Government",
-    question: "Under the U.S. Constitution, which power belongs exclusively to the FEDERAL government?",
-    options: [
-      "Issuing driver's licenses",
-      "Printing paper money, declaring war, creating an army, and making treaties",
-      "Operating local public school districts",
-      "Enforcing city zoning codes",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Federal powers include printing paper money, minting coins, declaring war, creating an army, making treaties, and setting foreign policy. States handle schooling, police, fire, driver's licenses, and zoning.",
-    statuteRef: "USCIS Form M-1778 Q58–Q59",
-  },
-  {
-    id: "civ-23",
-    topic: "Rights & Responsibilities",
-    question: "What is the purpose of the 10th Amendment?",
-    options: [
-      "Abolishes slavery nationwide",
-      "States that powers not given to the federal government belong to the states or to the people",
-      "Grants women the right to vote",
-      "Limits the President to two terms",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The 10th Amendment reserves powers not delegated to the federal government to the states or to the people.",
-    statuteRef: "USCIS Form M-1778 Q60",
-  },
-  {
-    id: "civ-24",
-    topic: "Rights & Responsibilities",
-    question: "What are the four amendments to the U.S. Constitution about who can vote?",
-    options: [
-      "1st, 2nd, 4th, and 5th Amendments",
-      "15th (any race), 19th (women), 24th (no poll tax), and 26th (citizens 18 and older)",
-      "13th, 14th, 16th, and 18th Amendments",
-      "10th, 12th, 22nd, and 25th Amendments",
-    ],
-    correctIndex: 1,
-    explanation:
-      "On the interview, you only need to describe ONE: citizens 18 and older can vote, you don't have to pay a poll tax to vote, any citizen (women and men) can vote, or a male citizen of any race can vote.",
-    statuteRef: "USCIS Form M-1778 Q63",
-  },
-  {
-    id: "civ-25",
-    topic: "Rights & Responsibilities",
-    question: "Which of the following is a right reserved ONLY for U.S. citizens (not non-citizen residents)?",
-    options: [
-      "Freedom of speech",
-      "Voting in a federal election and running for federal office",
-      "Freedom of religion",
-      "Right to petition the government",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Voting in federal elections, running for federal office, serving on a federal jury, and applying for a U.S. passport are citizen-only rights/responsibilities. First Amendment freedoms belong to everyone living in the U.S. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q64–Q65*",
-  },
-  {
-    id: "civ-26",
-    topic: "Rights & Responsibilities",
-    question: "What is required of all men living in the United States between ages 18 and 26?",
-    options: [
-      "Serving 2 years in Congress",
-      "Registering for the Selective Service",
-      "Passing a state bar exam",
-      "Joining a political party",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Male U.S. citizens and male immigrants ages 18 through 25 (between 18 and 26) must register for the Selective Service.",
-    statuteRef: "USCIS Form M-1778 Q72",
-  },
-  {
-    id: "civ-27",
-    topic: "American History — Colonial Period",
-    question: "When was the Declaration of Independence adopted, and who wrote it?",
-    options: [
-      "July 4, 1776 · Thomas Jefferson",
-      "September 17, 1787 · James Madison",
-      "April 19, 1775 · George Washington",
-      "November 11, 1781 · Benjamin Franklin",
-    ],
-    correctIndex: 0,
-    explanation:
-      "The Declaration of Independence was written by Thomas Jefferson and adopted on July 4, 1776. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q77–Q78*",
-  },
-  {
-    id: "civ-28",
-    topic: "American History — Founding",
-    question: "The American Revolution had many important events. What happened at the Constitutional Convention in 1787?",
-    options: [
-      "The Declaration of Independence was signed",
-      "The U.S. Constitution was written",
-      "The Louisiana Purchase was approved",
-      "The Civil War ended",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The U.S. Constitution was written at the Constitutional Convention in Philadelphia in 1787. Note: James Madison is known as the 'Father of the Constitution.'",
-    statuteRef: "USCIS Form M-1778 Q81–Q83",
-  },
-  {
-    id: "civ-29",
-    topic: "American History — Founding",
-    question: "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
-    options: [
-      "Thomas Jefferson",
-      "James Madison, Alexander Hamilton, John Jay, or Publius",
-      "Abraham Lincoln",
-      "George Washington",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The Federalist Papers were written by James Madison, Alexander Hamilton, and John Jay under the pen name 'Publius.'",
-    statuteRef: "USCIS Form M-1778 Q84",
-  },
-  {
-    id: "civ-30",
-    topic: "American History — Founding",
-    question: "Why is George Washington famous?",
-    options: [
-      "He wrote the Emancipation Proclamation",
-      "He is the 'Father of Our Country' and the first President of the United States",
-      "He invented the light bulb",
-      "He led the Civil Rights Movement",
-    ],
-    correctIndex: 1,
-    explanation:
-      "USCIS accepts: 'Father of Our Country', first President of the United States, General of the Continental Army, or President of the Constitutional Convention. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q86*",
-  },
-  {
-    id: "civ-31",
-    topic: "American History — 1800s",
-    question: "What territory did the United States buy from France in 1803?",
-    options: ["Alaska", "The Louisiana Territory (Louisiana)", "Texas", "Florida"],
-    correctIndex: 1,
-    explanation:
-      "The United States bought the Louisiana Territory from France in 1803, doubling the nation's size.",
-    statuteRef: "USCIS Form M-1778 Q91",
-  },
-  {
-    id: "civ-32",
-    topic: "American History — 1800s",
-    question: "What was one important thing that Abraham Lincoln did?",
-    options: [
-      "Signed the Voting Rights Act of 1965",
-      "Freed the slaves (Emancipation Proclamation), saved/preserved the Union, and led the U.S. during the Civil War",
-      "Purchased Alaska from Russia",
-      "Wrote the U.S. Constitution",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Acceptable answers: freed the slaves (Emancipation Proclamation), saved (or preserved) the Union, led the U.S. during the Civil War, or 16th President of the U.S. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q96*",
-  },
-  {
-    id: "civ-33",
-    topic: "American History — 1800s",
-    question: "What did the Emancipation Proclamation do?",
-    options: [
-      "Gave women the right to vote",
-      "Freed the slaves (freed slaves in the Confederacy / most Southern states)",
-      "Ended World War I",
-      "Created the Federal Reserve",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Issued by President Lincoln in 1863, the Emancipation Proclamation freed enslaved people in the Confederate states.",
-    statuteRef: "USCIS Form M-1778 Q97",
-  },
-  {
-    id: "civ-34",
-    topic: "American History — 1900s",
-    question: "Who was President during the Great Depression and World War II?",
-    options: [
-      "Woodrow Wilson",
-      "Franklin D. Roosevelt",
-      "Dwight D. Eisenhower",
-      "Theodore Roosevelt",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Franklin D. Roosevelt (FDR) served as President during both the Great Depression and World War II.",
-    statuteRef: "USCIS Form M-1778 Q106",
-  },
-  {
-    id: "civ-35",
-    topic: "American History — 1900s",
-    question: "During the Cold War, what was one main concern of the United States?",
-    options: [
-      "British taxation of tea",
-      "Communism and nuclear war",
-      "The Spanish-American War",
-      "Secession of southern states",
-    ],
-    correctIndex: 1,
-    explanation:
-      "During the Cold War, the main concerns of the United States were Communism and nuclear war. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q112*",
-  },
-  {
-    id: "civ-36",
-    topic: "American History — Civil Rights",
-    question: "What did Martin Luther King, Jr. do?",
-    options: [
-      "Served as Chief Justice of the Supreme Court",
-      "Fought for civil rights and worked for equality for all Americans",
-      "Wrote the Star-Spangled Banner",
-      "Commanded Allied forces in Europe",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Martin Luther King, Jr. fought for civil rights and worked for equality for all Americans. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q115*",
-  },
-  {
-    id: "civ-37",
-    topic: "American History — Recent",
-    question: "What major event happened on September 11, 2001, in the United States?",
-    options: [
-      "The Berlin Wall fell",
-      "Terrorists attacked the United States (hijacked planes struck the World Trade Center, the Pentagon, and crashed in Pennsylvania)",
-      "The U.S. landed on the Moon",
-      "World War II ended",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The shortest official answer is 'Terrorists attacked the United States.' Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q116*",
-  },
-  {
-    id: "civ-38",
-    topic: "Symbols & Holidays",
-    question: "Why does the U.S. flag have 13 stripes? (Watch mandatory keyword!)",
-    options: [
-      "Because there are 13 states today",
-      "Because there were 13 original colonies (the stripes represent the original colonies)",
-      "Because 13 presidents signed the Constitution",
-      "Because there are 13 Supreme Court districts",
-    ],
-    correctIndex: 1,
-    explanation:
-      "Interview tip: Always include the word 'original' ('13 original colonies'). Saying just '13 states' or '13 colonies' can be marked incomplete by strict officers. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q121*",
-  },
-  {
-    id: "civ-39",
-    topic: "Symbols & Holidays",
-    question: "What is the name of the national anthem?",
-    options: [
-      "America the Beautiful",
-      "The Star-Spangled Banner",
-      "God Bless America",
-      "My Country, 'Tis of Thee",
-    ],
-    correctIndex: 1,
-    explanation:
-      "The Star-Spangled Banner (written by Francis Scott Key during the War of 1812) is the U.S. national anthem.",
-    statuteRef: "USCIS Form M-1778 Q123",
-  },
-  {
-    id: "civ-40",
-    topic: "Symbols & Holidays",
-    question: "When is Independence Day celebrated, and what is the capital of the United States?",
-    options: [
-      "July 4 · Washington, D.C.",
-      "November 11 · New York City",
-      "May 30 · Philadelphia",
-      "June 19 · Boston",
-    ],
-    correctIndex: 0,
-    explanation:
-      "Independence Day is July 4, and the capital of the United States is Washington, D.C. Starred (*) 65/20 question.",
-    statuteRef: "USCIS Form M-1778 Q120* & Q126*",
-  },
+  {"id": "civ-1", "topic": "Principles of American Government", "question": "What is the form of government of the United States?", "options": ["Republic / Constitution-based federal republic / Representative democracy", "Direct parliamentary democracy", "Constitutional monarchy", "Unitary state"], "correctIndex": 0, "explanation": "USCIS accepts 'Republic', 'Constitution-based federal republic', or 'Representative democracy'.", "statuteRef": "USCIS Form M-1778 Q1"},
+  {"id": "civ-2", "topic": "Principles of American Government", "question": "What is the supreme law of the land?", "options": ["The Declaration of Independence", "The U.S. Constitution", "The Federalist Papers", "Acts of Congress"], "correctIndex": 1, "explanation": "The U.S. Constitution (Article VI Supremacy Clause) is the supreme law of the land. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q2* (65/20)"},
+  {"id": "civ-3", "topic": "Principles of American Government", "question": "Name one thing the U.S. Constitution does.", "options": ["Establishes political parties and sets state tax rates", "Declares independence from Great Britain", "Forms the government, defines powers of government, defines the parts of government, and protects the rights of the people", "Issues driver's licenses and passports"], "correctIndex": 2, "explanation": "Any single official function is accepted: forms the government, defines powers/parts of government, or protects the rights of the people.", "statuteRef": "USCIS Form M-1778 Q3"},
+  {"id": "civ-4", "topic": "Principles of American Government", "question": "The U.S. Constitution starts with the words 'We the People.' What does 'We the People' mean?", "options": ["Only federal judges make laws", "Only property owners can vote", "Power belongs exclusively to the President", "Self-government, popular sovereignty, consent of the governed, and people should govern themselves"], "correctIndex": 3, "explanation": "Acceptable answers include self-government, popular sovereignty, consent of the governed, people should govern themselves, or (example of) social contract.", "statuteRef": "USCIS Form M-1778 Q4"},
+  {"id": "civ-5", "topic": "Principles of American Government", "question": "How are changes made to the U.S. Constitution?", "options": ["Amendments (the amendment process)", "Executive orders signed by the President", "Simple majority vote of the Supreme Court", "Petitions signed by state governors"], "correctIndex": 0, "explanation": "Changes to the U.S. Constitution are made through amendments under Article V.", "statuteRef": "USCIS Form M-1778 Q5"},
+  {"id": "civ-6", "topic": "Principles of American Government", "question": "What does the Bill of Rights protect?", "options": ["Only the powers of the President", "The (basic) rights of Americans and people living in the United States", "Only natural-born citizens over age 21", "International trade agreements"], "correctIndex": 1, "explanation": "The Bill of Rights (the first 10 amendments) protects the basic rights of Americans and people living in the United States.", "statuteRef": "USCIS Form M-1778 Q6"},
+  {"id": "civ-7", "topic": "Principles of American Government", "question": "How many amendments does the U.S. Constitution have?", "options": ["Ten (10)", "Twenty-one (21)", "Twenty-seven (27)", "Fifty (50)"], "correctIndex": 2, "explanation": "The U.S. Constitution has 27 amendments (the first 10 are the Bill of Rights; the 27th was ratified in 1992). Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q7* (65/20)"},
+  {"id": "civ-8", "topic": "Principles of American Government", "question": "Why is the Declaration of Independence important?", "options": ["It created the Supreme Court and U.S. Senate", "It ended the American Civil War", "It established the 50 states", "It says America is free from British control, says all people are created equal, and identifies inherent rights"], "correctIndex": 3, "explanation": "USCIS accepts: says America is free from British control, says all people are created equal, identifies inherent rights, or identifies individual freedoms.", "statuteRef": "USCIS Form M-1778 Q8"},
+  {"id": "civ-9", "topic": "Principles of American Government", "question": "What founding document said the American colonies were free from Britain?", "options": ["Declaration of Independence", "U.S. Constitution", "Bill of Rights", "Articles of Confederation"], "correctIndex": 0, "explanation": "The Declaration of Independence (adopted July 4, 1776) declared the American colonies free from British rule.", "statuteRef": "USCIS Form M-1778 Q9"},
+  {"id": "civ-10", "topic": "Principles of American Government", "question": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.", "options": ["Monarchy and hereditary rule", "Equality, liberty, social contract, natural rights, limited government, and self-government", "Centralized state planning and censorship", "Parliamentary supremacy and martial law"], "correctIndex": 1, "explanation": "Any two of: equality, liberty, social contract, natural rights, limited government, or self-government.", "statuteRef": "USCIS Form M-1778 Q10"},
+  {"id": "civ-11", "topic": "Principles of American Government", "question": "The words 'Life, Liberty, and the pursuit of Happiness' are in what founding document?", "options": ["U.S. Constitution", "Bill of Rights", "Declaration of Independence", "Gettysburg Address"], "correctIndex": 2, "explanation": "Thomas Jefferson wrote 'Life, Liberty and the pursuit of Happiness' in the Declaration of Independence (1776).", "statuteRef": "USCIS Form M-1778 Q11"},
+  {"id": "civ-12", "topic": "Principles of American Government", "question": "What is the economic system of the United States?", "options": ["Command socialist economy", "Feudal mercantilism", "State-owned collective economy", "Capitalism / Free market economy"], "correctIndex": 3, "explanation": "USCIS accepts 'Capitalism' or 'Free market economy'. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q12* (65/20)"},
+  {"id": "civ-13", "topic": "Principles of American Government", "question": "What is the rule of law?", "options": ["Everyone must follow the law, leaders and government must obey the law, and no one is above the law", "Only citizens must follow federal statutes", "The President can suspend laws at will", "Laws apply differently based on wealth"], "correctIndex": 0, "explanation": "Any official phrasing is accepted: everyone must follow the law, leaders must obey the law, government must obey the law, or no one is above the law.", "statuteRef": "USCIS Form M-1778 Q13"},
+  {"id": "civ-14", "topic": "Principles of American Government", "question": "Many documents influenced the U.S. Constitution. Name one.", "options": ["Treaty of Versailles", "Declaration of Independence, Articles of Confederation, Federalist Papers, Anti-Federalist Papers, Virginia Declaration of Rights, Fundamental Orders of Connecticut, Mayflower Compact, or Iroquois Great Law of Peace", "United Nations Charter", "Emancipation Proclamation"], "correctIndex": 1, "explanation": "Naming any one of these eight official founding/precursor documents satisfies USCIS M-1778 Q14.", "statuteRef": "USCIS Form M-1778 Q14"},
+  {"id": "civ-15", "topic": "Principles of American Government", "question": "There are three branches of government. Why?", "options": ["To triple federal tax collection", "To allow each political party to run one branch", "So one part does not become too powerful (checks and balances / separation of powers)", "To eliminate state legislatures"], "correctIndex": 2, "explanation": "USCIS accepts 'so one part does not become too powerful', 'checks and balances', or 'separation of powers'.", "statuteRef": "USCIS Form M-1778 Q15"},
+  {"id": "civ-16", "topic": "System of Government", "question": "Name the three branches of government.", "options": ["Federal, state, and county", "Senate, House, and Cabinet", "Military, Treasury, and State", "Legislative, executive, and judicial (or Congress, President, and the courts)"], "correctIndex": 3, "explanation": "You may say 'Legislative, executive, and judicial' or 'Congress, President, and the courts'. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q16* (65/20)"},
+  {"id": "civ-17", "topic": "System of Government", "question": "The President of the United States is in charge of which branch of government?", "options": ["Executive branch", "Legislative branch", "Judicial branch", "Congressional branch"], "correctIndex": 0, "explanation": "Article II of the U.S. Constitution vests executive power in the President of the United States.", "statuteRef": "USCIS Form M-1778 Q17"},
+  {"id": "civ-18", "topic": "System of Government", "question": "What part of the federal government writes laws?", "options": ["The Supreme Court", "(U.S.) Congress / (U.S. or national) legislature / Legislative branch", "The President's Cabinet", "State governors"], "correctIndex": 1, "explanation": "Article I vests all federal legislative power in Congress (the legislative branch).", "statuteRef": "USCIS Form M-1778 Q18"},
+  {"id": "civ-19", "topic": "System of Government", "question": "What are the two parts of the U.S. Congress?", "options": ["Executive and Judicial", "Supreme Court and Cabinet", "Senate and House (of Representatives)", "Democrats and Republicans"], "correctIndex": 2, "explanation": "The U.S. Congress is bicameral: the Senate and the House of Representatives. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q19* (65/20)"},
+  {"id": "civ-20", "topic": "System of Government", "question": "Name one power of the U.S. Congress.", "options": ["Appoints Supreme Court justices unilaterally", "Commands the military as Commander in Chief", "Issues presidential pardons", "Writes laws, declares war, and makes the federal budget"], "correctIndex": 3, "explanation": "USCIS accepts: writes laws, declares war, or makes the federal budget.", "statuteRef": "USCIS Form M-1778 Q20"},
+  {"id": "civ-21", "topic": "System of Government", "question": "How many U.S. senators are there?", "options": ["One hundred (100)", "Fifty (50)", "Four hundred thirty-five (435)", "Five hundred thirty-eight (538)"], "correctIndex": 0, "explanation": "Each of the 50 states elects 2 U.S. senators, totaling 100 senators.", "statuteRef": "USCIS Form M-1778 Q21"},
+  {"id": "civ-22", "topic": "System of Government", "question": "How long is a term for a U.S. senator?", "options": ["Two (2) years", "Six (6) years", "Four (4) years", "Lifetime appointment"], "correctIndex": 1, "explanation": "U.S. senators serve staggered 6-year terms with no federal term limit.", "statuteRef": "USCIS Form M-1778 Q22"},
+  {"id": "civ-23", "topic": "System of Government", "question": "Who is one of your state's U.S. senators now?", "options": ["Always the state Governor", "Always the Speaker of the House", "Answers vary by state (D.C. and U.S. territory residents answer that D.C. / their territory has no U.S. senators)", "Always the Chief Justice"], "correctIndex": 2, "explanation": "Dynamic officeholder question: verify both of your state's current U.S. senators at senate.gov before your interview.", "statuteRef": "USCIS Form M-1778 Q23"},
+  {"id": "civ-24", "topic": "System of Government", "question": "How many voting members are in the House of Representatives?", "options": ["One hundred (100)", "Two hundred seventy (270)", "Five hundred thirty-five (535)", "Four hundred thirty-five (435)"], "correctIndex": 3, "explanation": "There are 435 voting members in the U.S. House of Representatives, apportioned by state population.", "statuteRef": "USCIS Form M-1778 Q24"},
+  {"id": "civ-25", "topic": "System of Government", "question": "How long is a term for a member of the House of Representatives?", "options": ["Two (2) years", "Four (4) years", "Six (6) years", "Eight (8) years"], "correctIndex": 0, "explanation": "All 435 U.S. Representatives are elected every 2 years.", "statuteRef": "USCIS Form M-1778 Q25"},
+  {"id": "civ-26", "topic": "System of Government", "question": "Why do U.S. representatives serve shorter terms than U.S. senators?", "options": ["Because they are appointed by governors", "To more closely follow public opinion", "Because they cannot run for reelection", "Because the House only meets in even years"], "correctIndex": 1, "explanation": "The Framers set 2-year House terms so representatives would stay closely responsive to public opinion.", "statuteRef": "USCIS Form M-1778 Q26"},
+  {"id": "civ-27", "topic": "System of Government", "question": "How many senators does each state have?", "options": ["One (1)", "Four (4)", "Two (2)", "Based on state population"], "correctIndex": 2, "explanation": "Under the Great Compromise, every state—regardless of population—has exactly 2 U.S. senators.", "statuteRef": "USCIS Form M-1778 Q27"},
+  {"id": "civ-28", "topic": "System of Government", "question": "Why does each state have two senators?", "options": ["Because each state has two capitals", "To match the two major political parties", "Because each senator serves only half a year", "Equal representation (for small states) / The Great Compromise (Connecticut Compromise)"], "correctIndex": 3, "explanation": "USCIS accepts 'equal representation (for small states)' or 'the Great Compromise (Connecticut Compromise)'.", "statuteRef": "USCIS Form M-1778 Q28"},
+  {"id": "civ-29", "topic": "System of Government", "question": "Name your U.S. representative.", "options": ["Answers vary by congressional district (D.C. and territory residents name their non-voting Delegate or Resident Commissioner)", "Always the Vice President", "Always the state Secretary of State", "Always the Mayor of your city"], "correctIndex": 0, "explanation": "Dynamic officeholder question: look up your congressional district representative at house.gov using your ZIP code before your interview.", "statuteRef": "USCIS Form M-1778 Q29"},
+  {"id": "civ-30", "topic": "System of Government", "question": "What is the name of the Speaker of the House of Representatives now?", "options": ["John Roberts", "Mike Johnson (verify current officeholder at uscis.gov/citizenship/testupdates on interview day)", "JD Vance", "Chuck Schumer"], "correctIndex": 1, "explanation": "Dynamic officeholder question (and starred * 65/20 question). Always confirm the sitting Speaker before your interview.", "statuteRef": "USCIS Form M-1778 Q30* (65/20)"},
+  {"id": "civ-31", "topic": "System of Government", "question": "Who does a U.S. senator represent?", "options": ["Only citizens in one congressional district", "Only members of their political party", "Citizens of their state / People of their state", "Only state legislators"], "correctIndex": 2, "explanation": "A U.S. senator represents all citizens/people of their entire state.", "statuteRef": "USCIS Form M-1778 Q31"},
+  {"id": "civ-32", "topic": "System of Government", "question": "Who elects U.S. senators?", "options": ["The President", "State governors", "The U.S. House of Representatives", "Citizens from their state"], "correctIndex": 3, "explanation": "Since the 17th Amendment (1913), U.S. senators are directly elected by citizens from their state.", "statuteRef": "USCIS Form M-1778 Q32"},
+  {"id": "civ-33", "topic": "System of Government", "question": "Who does a member of the House of Representatives represent?", "options": ["Citizens in their (congressional) district / People from their district", "All citizens of the United States equally", "Only the state governor", "Foreign ambassadors"], "correctIndex": 0, "explanation": "USCIS accepts: citizens/people in their (congressional) district (or citizens/people in their state).", "statuteRef": "USCIS Form M-1778 Q33"},
+  {"id": "civ-34", "topic": "System of Government", "question": "Who elects members of the House of Representatives?", "options": ["The U.S. Senate", "Citizens from their (congressional) district", "The Electoral College", "State Supreme Court justices"], "correctIndex": 1, "explanation": "Voters within each congressional district directly elect their U.S. representative every two years.", "statuteRef": "USCIS Form M-1778 Q34"},
+  {"id": "civ-35", "topic": "System of Government", "question": "Some states have more representatives than other states. Why?", "options": ["Because they have more square miles of land", "Because they joined the Union earlier", "(Because of) the state's population / They have more people", "Because they pay higher federal tariffs"], "correctIndex": 2, "explanation": "House seats are apportioned by state population based on the U.S. Census every 10 years.", "statuteRef": "USCIS Form M-1778 Q35"},
+  {"id": "civ-36", "topic": "System of Government", "question": "The President of the United States is elected for how many years?", "options": ["Two (2) years", "Six (6) years", "Eight (8) years", "Four (4) years"], "correctIndex": 3, "explanation": "A presidential term lasts 4 years.", "statuteRef": "USCIS Form M-1778 Q36"},
+  {"id": "civ-37", "topic": "System of Government", "question": "The President of the United States can serve only two terms. Why?", "options": ["(Because of) the 22nd Amendment / To keep the president from becoming too powerful", "Because of the Bill of Rights", "Because of the 19th Amendment", "Because of an executive order by George Washington"], "correctIndex": 0, "explanation": "The 22nd Amendment (ratified 1951) limits a president to two elected 4-year terms to prevent excessive executive power.", "statuteRef": "USCIS Form M-1778 Q37"},
+  {"id": "civ-38", "topic": "System of Government", "question": "What is the name of the President of the United States now?", "options": ["JD Vance", "Donald Trump (verify current officeholder at uscis.gov/citizenship/testupdates on interview day)", "Mike Johnson", "John Roberts"], "correctIndex": 1, "explanation": "Dynamic officeholder question and starred (*) 65/20 question. You must name the sitting President on your interview date.", "statuteRef": "USCIS Form M-1778 Q38* (65/20)"},
+  {"id": "civ-39", "topic": "System of Government", "question": "What is the name of the Vice President of the United States now?", "options": ["Donald Trump", "Mike Johnson", "JD Vance (verify current officeholder at uscis.gov/citizenship/testupdates on interview day)", "Marco Rubio"], "correctIndex": 2, "explanation": "Dynamic officeholder question and starred (*) 65/20 question. Always confirm the sitting Vice President before your interview.", "statuteRef": "USCIS Form M-1778 Q39* (65/20)"},
+  {"id": "civ-40", "topic": "System of Government", "question": "If the president can no longer serve, who becomes president?", "options": ["The Speaker of the House", "The Chief Justice", "The Secretary of State", "The Vice President (of the United States)"], "correctIndex": 3, "explanation": "Under Article II and the 25th Amendment, the Vice President becomes President if the President can no longer serve.", "statuteRef": "USCIS Form M-1778 Q40"},
+  {"id": "civ-41", "topic": "System of Government", "question": "Name one power of the president.", "options": ["Signs bills into law, vetoes bills, enforces laws, Commander in Chief of the military, or Chief diplomat", "Declares war without Congress", "Writes federal tax statutes", "Rules laws unconstitutional"], "correctIndex": 0, "explanation": "Any one of: signs bills into law, vetoes bills, enforces laws, Commander in Chief (of the military), or Chief diplomat.", "statuteRef": "USCIS Form M-1778 Q41"},
+  {"id": "civ-42", "topic": "System of Government", "question": "Who is Commander in Chief of the U.S. military?", "options": ["The Secretary of Defense", "The President (of the United States)", "The Chairman of the Joint Chiefs of Staff", "The Speaker of the House"], "correctIndex": 1, "explanation": "Article II, Section 2 designates the President as Commander in Chief of the U.S. Armed Forces.", "statuteRef": "USCIS Form M-1778 Q42"},
+  {"id": "civ-43", "topic": "System of Government", "question": "Who signs bills to become laws?", "options": ["The Chief Justice", "The Vice President", "The President (of the United States)", "The Attorney General"], "correctIndex": 2, "explanation": "After a bill passes both the House and Senate, it goes to the President to be signed into law (or vetoed).", "statuteRef": "USCIS Form M-1778 Q43"},
+  {"id": "civ-44", "topic": "System of Government", "question": "Who vetoes bills?", "options": ["The Supreme Court", "The Senate Majority Leader", "State governors", "The President (of the United States)"], "correctIndex": 3, "explanation": "The President can veto bills passed by Congress; Congress can override a veto with a two-thirds vote in both chambers.", "statuteRef": "USCIS Form M-1778 Q44"},
+  {"id": "civ-45", "topic": "System of Government", "question": "Who appoints federal judges?", "options": ["The President (of the United States)", "The House of Representatives", "State legislatures", "The American Bar Association"], "correctIndex": 0, "explanation": "The President nominates/appoints federal judges, subject to Senate confirmation.", "statuteRef": "USCIS Form M-1778 Q45"},
+  {"id": "civ-46", "topic": "System of Government", "question": "The executive branch has many parts. Name one.", "options": ["Supreme Court", "President (of the United States), Cabinet, or Federal departments and agencies", "U.S. Senate", "House of Representatives"], "correctIndex": 1, "explanation": "USCIS accepts: President (of the United States), Cabinet, or Federal departments and agencies.", "statuteRef": "USCIS Form M-1778 Q46"},
+  {"id": "civ-47", "topic": "System of Government", "question": "What does the President's Cabinet do?", "options": ["Overrides presidential vetoes", "Tries impeachment cases", "Advises the President (of the United States)", "Prints state currency"], "correctIndex": 2, "explanation": "The Cabinet consists of the Vice President and heads of the 15 executive departments who advise the President.", "statuteRef": "USCIS Form M-1778 Q47"},
+  {"id": "civ-48", "topic": "System of Government", "question": "What are two Cabinet-level positions?", "options": ["Chief Justice and Speaker of the House", "U.S. Senator and State Governor", "City Mayor and County Sheriff", "Secretary of State, Secretary of Defense, Attorney General, Secretary of the Treasury (or any two of the 15 department heads / VP)"], "correctIndex": 3, "explanation": "Any two Cabinet-level roles are accepted (e.g., Secretary of State, Secretary of Defense, Attorney General, Secretary of Education, Vice President).", "statuteRef": "USCIS Form M-1778 Q48"},
+  {"id": "civ-49", "topic": "System of Government", "question": "Why is the Electoral College important?", "options": ["It decides who is elected president / It provides a compromise between popular election and congressional selection", "It accredits American universities", "It appoints Supreme Court justices", "It writes federal election laws"], "correctIndex": 0, "explanation": "USCIS accepts: 'It decides who is elected president' or 'It provides a compromise between the popular election of the president and congressional selection'.", "statuteRef": "USCIS Form M-1778 Q49"},
+  {"id": "civ-50", "topic": "System of Government", "question": "What is one part of the judicial branch?", "options": ["The Cabinet", "Supreme Court or Federal courts", "The U.S. Senate", "The Electoral College"], "correctIndex": 1, "explanation": "The judicial branch consists of the U.S. Supreme Court and the lower federal courts.", "statuteRef": "USCIS Form M-1778 Q50"},
+  {"id": "civ-51", "topic": "System of Government", "question": "What does the judicial branch do?", "options": ["Writes federal statutes and budgets", "Commands the U.S. military", "Reviews laws, explains laws, resolves disputes (disagreements) about the law, and decides if a law goes against the U.S. Constitution", "Negotiates foreign treaties"], "correctIndex": 2, "explanation": "Any single official function is accepted: reviews laws, explains laws, resolves disputes about the law, or decides if a law goes against the Constitution.", "statuteRef": "USCIS Form M-1778 Q51"},
+  {"id": "civ-52", "topic": "System of Government", "question": "What is the highest court in the United States?", "options": ["Court of Appeals", "Federal District Court", "Tax Court", "Supreme Court"], "correctIndex": 3, "explanation": "The U.S. Supreme Court is the highest court in the United States.", "statuteRef": "USCIS Form M-1778 Q52"},
+  {"id": "civ-53", "topic": "System of Government", "question": "How many seats are on the Supreme Court?", "options": ["Nine (9)", "Seven (7)", "Twelve (12)", "Fifteen (15)"], "correctIndex": 0, "explanation": "Since the Judiciary Act of 1869, Congress has set the Supreme Court at 9 seats (1 Chief Justice + 8 Associate Justices).", "statuteRef": "USCIS Form M-1778 Q53"},
+  {"id": "civ-54", "topic": "System of Government", "question": "How many Supreme Court justices are usually needed to decide a case?", "options": ["Three (3)", "Five (5)", "Seven (7)", "All nine (9) unanimously"], "correctIndex": 1, "explanation": "A majority of the 9-seat Supreme Court—5 justices—is usually needed to decide a case.", "statuteRef": "USCIS Form M-1778 Q54"},
+  {"id": "civ-55", "topic": "System of Government", "question": "How long do Supreme Court justices serve?", "options": ["Four (4) years", "Six (6) years", "(For) life / Lifetime appointment / (Until) retirement", "Ten (10) years"], "correctIndex": 2, "explanation": "Article III federal judges serve during 'good Behavior'—meaning for life or until retirement/impeachment.", "statuteRef": "USCIS Form M-1778 Q55"},
+  {"id": "civ-56", "topic": "System of Government", "question": "Supreme Court justices serve for life. Why?", "options": ["Because elections are too expensive", "Because there are too few lawyers", "Because the President cannot nominate replacements", "To be independent (of politics) / To limit outside (political) influence"], "correctIndex": 3, "explanation": "Lifetime tenure insulates justices from political pressure so they can rule independently under the Constitution.", "statuteRef": "USCIS Form M-1778 Q56"},
+  {"id": "civ-57", "topic": "System of Government", "question": "Who is the Chief Justice of the United States now?", "options": ["John Roberts (verify current officeholder at uscis.gov/citizenship/testupdates on interview day)", "Clarence Thomas", "Sonia Sotomayor", "Mike Johnson"], "correctIndex": 0, "explanation": "Dynamic officeholder question: John G. Roberts, Jr. has served as Chief Justice since 2005.", "statuteRef": "USCIS Form M-1778 Q57"},
+  {"id": "civ-58", "topic": "System of Government", "question": "Name one power that is only for the federal government.", "options": ["Give a driver's license", "Print paper money, mint coins, declare war, create an army, make treaties, or set foreign policy", "Provide schooling and education", "Approve zoning and land use"], "correctIndex": 1, "explanation": "Enumerated federal powers include printing money/minting coins, declaring war, creating an army, making treaties, and setting foreign policy.", "statuteRef": "USCIS Form M-1778 Q58"},
+  {"id": "civ-59", "topic": "System of Government", "question": "Name one power that is only for the states.", "options": ["Declare war on foreign nations", "Print U.S. currency", "Provide schooling and education, provide protection (police), provide safety (fire departments), give a driver's license, or approve zoning and land use", "Sign international treaties"], "correctIndex": 2, "explanation": "Under the 10th Amendment, powers reserved to the states include education, police, fire departments, driver's licenses, and zoning.", "statuteRef": "USCIS Form M-1778 Q59"},
+  {"id": "civ-60", "topic": "System of Government", "question": "What is the purpose of the 10th Amendment?", "options": ["It abolishes slavery nationwide", "It grants women the right to vote", "It establishes freedom of speech", "(It states that the) powers not given to the federal government belong to the states or to the people"], "correctIndex": 3, "explanation": "The 10th Amendment reserves undelegated powers to the states or to the people.", "statuteRef": "USCIS Form M-1778 Q60"},
+  {"id": "civ-61", "topic": "System of Government", "question": "Who is the governor of your state now?", "options": ["Answers vary by state (D.C. residents answer that D.C. does not have a governor)", "Always the Vice President", "Always the Speaker of the House", "Always the senior U.S. Senator"], "correctIndex": 0, "explanation": "Dynamic officeholder question and starred (*) 65/20 question. Verify your state's current governor at usa.gov/state-governor.", "statuteRef": "USCIS Form M-1778 Q61* (65/20)"},
+  {"id": "civ-62", "topic": "System of Government", "question": "What is the capital of your state?", "options": ["Always Washington, D.C.", "Answers vary by state (D.C. residents answer that D.C. is not a state and does not have a capital; territory residents name their territory's capital)", "Always the largest city in the state", "Always New York City"], "correctIndex": 1, "explanation": "Know your specific state capital (for example, Sacramento for CA, Austin for TX, Tallahassee for FL, Albany for NY).", "statuteRef": "USCIS Form M-1778 Q62"},
+  {"id": "civ-63", "topic": "Rights & Responsibilities", "question": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.", "options": ["Only property owners can vote", "Non-citizens can vote in federal elections", "Citizens 18 and older can vote (26th), no poll tax (24th), any citizen / women and men can vote (19th), or a male citizen of any race can vote (15th)", "Voters must pass a literacy test"], "correctIndex": 2, "explanation": "Naming any one of the four voting amendments (15th, 19th, 24th, or 26th) satisfies USCIS M-1778 Q63.", "statuteRef": "USCIS Form M-1778 Q63"},
+  {"id": "civ-64", "topic": "Rights & Responsibilities", "question": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?", "options": ["All U.S. residents regardless of status", "Lawful permanent residents (green card holders)", "Temporary visa holders", "Citizens / Citizens of the United States / U.S. citizens"], "correctIndex": 3, "explanation": "Voting in federal elections, running for federal office, and federal jury service are reserved exclusively for U.S. citizens.", "statuteRef": "USCIS Form M-1778 Q64* (65/20)"},
+  {"id": "civ-65", "topic": "Rights & Responsibilities", "question": "What are three rights of everyone living in the United States?", "options": ["Freedom of expression, freedom of speech, freedom of assembly, freedom to petition the government, freedom of religion, and the right to bear arms", "Vote in federal elections, run for President, and carry a U.S. passport", "Free college tuition, diplomatic immunity, and federal pension", "Exemption from state taxes, jury duty, and traffic laws"], "correctIndex": 0, "explanation": "Be ready to name three rights that apply to everyone living in the U.S. (not just citizens).", "statuteRef": "USCIS Form M-1778 Q65"},
+  {"id": "civ-66", "topic": "Rights & Responsibilities", "question": "What do we show loyalty to when we say the Pledge of Allegiance?", "options": ["The President personally", "The United States / The flag", "A specific political party", "The state governor"], "correctIndex": 1, "explanation": "When reciting the Pledge of Allegiance, we show loyalty to the United States and the flag.", "statuteRef": "USCIS Form M-1778 Q66"},
+  {"id": "civ-67", "topic": "Rights & Responsibilities", "question": "Name two promises that new citizens make in the Oath of Allegiance.", "options": ["Join a political party and donate to campaigns", "Live in the same state forever and speak only English", "Give up loyalty to other countries, defend the U.S. Constitution, obey the laws of the U.S., serve in the military (if needed), serve the nation (if needed), and be loyal to the U.S.", "Run for local office and attend town halls"], "correctIndex": 2, "explanation": "Any two promises from the Naturalization Oath of Allegiance are accepted.", "statuteRef": "USCIS Form M-1778 Q67"},
+  {"id": "civ-68", "topic": "Rights & Responsibilities", "question": "How can people become United States citizens?", "options": ["By paying a federal residency fee alone", "By owning U.S. real estate for 5 years", "By passing a state driver's exam", "Naturalization, derive citizenship, or be born in the United States"], "correctIndex": 3, "explanation": "USCIS accepts: naturalization, derive citizenship (through U.S. citizen parents), or be born in the United States.", "statuteRef": "USCIS Form M-1778 Q68"},
+  {"id": "civ-69", "topic": "Rights & Responsibilities", "question": "What are two examples of civic participation in the United States?", "options": ["Vote, run for office, join a political party, help with a campaign, join a civic/community group, give an elected official your opinion, contact elected officials, support/oppose an issue, or write to a newspaper", "Evading jury duty and ignoring census forms", "Refusing to pay federal income taxes", "Holding a foreign diplomatic passport"], "correctIndex": 0, "explanation": "Naming any two lawful ways Americans participate in democracy satisfies Q69.", "statuteRef": "USCIS Form M-1778 Q69"},
+  {"id": "civ-70", "topic": "Rights & Responsibilities", "question": "What is one way Americans can serve their country?", "options": ["Move abroad permanently", "Vote, pay taxes, obey the law, serve in the military, run for office, or work for local, state, or federal government", "Boycott the U.S. Census", "Decline all civic responsibilities"], "correctIndex": 1, "explanation": "Any one of these six official answers is accepted by USCIS.", "statuteRef": "USCIS Form M-1778 Q70"},
+  {"id": "civ-71", "topic": "Rights & Responsibilities", "question": "Why is it important to pay federal taxes?", "options": ["It is optional for citizens over 30", "It only funds private corporations", "Required by law, all people pay to fund the federal government, required by the U.S. Constitution (16th Amendment), or civic duty", "It replaces state sales taxes"], "correctIndex": 2, "explanation": "USCIS accepts: required by law, all people pay to fund the federal government, required by the 16th Amendment, or civic duty.", "statuteRef": "USCIS Form M-1778 Q71"},
+  {"id": "civ-72", "topic": "Rights & Responsibilities", "question": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.", "options": ["It automatically enrolls them in active military combat", "It is required to obtain a U.S. passport", "It waives federal income taxes", "Required by law, civic duty, or makes the draft fair (if needed)"], "correctIndex": 3, "explanation": "Selective Service registration for men ages 18–25 is required by law, a civic duty, and ensures any future draft is fair.", "statuteRef": "USCIS Form M-1778 Q72"},
+  {"id": "civ-73", "topic": "Colonial Period & Independence", "question": "The colonists came to America for many reasons. Name one.", "options": ["Freedom, political liberty, religious freedom, economic opportunity, or escape persecution", "To serve in the British Parliament", "To build the Transcontinental Railroad", "To escape the American Civil War"], "correctIndex": 0, "explanation": "Any single official reason is accepted: freedom, political liberty, religious freedom, economic opportunity, or escape persecution.", "statuteRef": "USCIS Form M-1778 Q73"},
+  {"id": "civ-74", "topic": "Colonial Period & Independence", "question": "Who lived in America before the Europeans arrived?", "options": ["British colonists", "American Indians / Native Americans", "Spanish conquistadors", "Pilgrims"], "correctIndex": 1, "explanation": "USCIS accepts 'American Indians' or 'Native Americans'.", "statuteRef": "USCIS Form M-1778 Q74"},
+  {"id": "civ-75", "topic": "Colonial Period & Independence", "question": "What group of people was taken and sold as slaves?", "options": ["European colonists", "French trappers", "Africans / People from Africa", "British soldiers"], "correctIndex": 2, "explanation": "USCIS accepts 'Africans' or 'People from Africa'.", "statuteRef": "USCIS Form M-1778 Q75"},
+  {"id": "civ-76", "topic": "Colonial Period & Independence", "question": "What war did the Americans fight to win independence from Britain?", "options": ["The Civil War", "The War of 1812", "The Mexican-American War", "American Revolution / The (American) Revolutionary War / War for (American) Independence"], "correctIndex": 3, "explanation": "Any of the three official names for the Revolutionary War (1775–1783) is accepted.", "statuteRef": "USCIS Form M-1778 Q76"},
+  {"id": "civ-77", "topic": "Colonial Period & Independence", "question": "Name one reason why the Americans declared independence from Britain.", "options": ["High taxes, taxation without representation, British soldiers stayed in Americans' houses (quartering), they did not have self-government, Boston Massacre, Boston Tea Party, Stamp Act, Sugar Act, Townshend Acts, or Intolerable Acts", "Disputes over the Louisiana Purchase", "Britain's entry into World War I", "Construction of the Panama Canal"], "correctIndex": 0, "explanation": "Any single grievance listed in Form M-1778 Q77 is accepted.", "statuteRef": "USCIS Form M-1778 Q77"},
+  {"id": "civ-78", "topic": "Colonial Period & Independence", "question": "Who wrote the Declaration of Independence?", "options": ["George Washington", "(Thomas) Jefferson", "Benjamin Franklin", "Alexander Hamilton"], "correctIndex": 1, "explanation": "Thomas Jefferson was the principal author of the Declaration of Independence (1776). Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q78* (65/20)"},
+  {"id": "civ-79", "topic": "Colonial Period & Independence", "question": "When was the Declaration of Independence adopted?", "options": ["September 17, 1787", "April 19, 1775", "July 4, 1776", "July 4, 1789"], "correctIndex": 2, "explanation": "The Second Continental Congress adopted the Declaration of Independence on July 4, 1776.", "statuteRef": "USCIS Form M-1778 Q79"},
+  {"id": "civ-80", "topic": "Colonial Period & Independence", "question": "The American Revolution had many important events. Name one.", "options": ["Battle of Gettysburg", "Attack on Pearl Harbor", "Battle of New Orleans (1815)", "(Battle of) Bunker Hill, Declaration of Independence, Washington Crossing the Delaware (Battle of Trenton), (Battle of) Saratoga, Valley Forge, or (Battle of) Yorktown"], "correctIndex": 3, "explanation": "Naming any one of these six landmark Revolutionary War events satisfies Q80.", "statuteRef": "USCIS Form M-1778 Q80"},
+  {"id": "civ-81", "topic": "Colonial Period & Independence", "question": "There were 13 original states. Name five.", "options": ["New Hampshire, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina, or Georgia (any 5)", "California, Texas, Florida, Ohio, and Illinois", "Vermont, Maine, Kentucky, Tennessee, and Alabama", "Alaska, Hawaii, Nevada, Utah, and Arizona"], "correctIndex": 0, "explanation": "Watch out: Form M-1778 Q81 asks for FIVE original states (up from three on the 2008 test). Memorize five easy ones like New York, New Jersey, Virginia, Georgia, and Maryland.", "statuteRef": "USCIS Form M-1778 Q81"},
+  {"id": "civ-82", "topic": "Colonial Period & Independence", "question": "What founding document was written in 1787?", "options": ["Declaration of Independence", "(U.S.) Constitution", "Emancipation Proclamation", "Articles of Confederation"], "correctIndex": 1, "explanation": "The U.S. Constitution was written at the Constitutional Convention in Philadelphia in 1787.", "statuteRef": "USCIS Form M-1778 Q82"},
+  {"id": "civ-83", "topic": "Colonial Period & Independence", "question": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.", "options": ["Thomas Jefferson", "George Washington", "(James) Madison, (Alexander) Hamilton, (John) Jay, or Publius", "Patrick Henry"], "correctIndex": 2, "explanation": "James Madison, Alexander Hamilton, and John Jay wrote the Federalist Papers under the pen name 'Publius'.", "statuteRef": "USCIS Form M-1778 Q83"},
+  {"id": "civ-84", "topic": "Colonial Period & Independence", "question": "Why were the Federalist Papers important?", "options": ["They declared independence from Britain", "They ended the Civil War", "They created the Bill of Rights", "They helped people understand the (U.S.) Constitution and supported passing the (U.S.) Constitution"], "correctIndex": 3, "explanation": "The 85 essays persuaded states (especially New York) to ratify the proposed U.S. Constitution.", "statuteRef": "USCIS Form M-1778 Q84"},
+  {"id": "civ-85", "topic": "Colonial Period & Independence", "question": "Benjamin Franklin is famous for many things. Name one.", "options": ["Founded the first free public libraries, first Postmaster General of the U.S., helped write the Declaration of Independence, inventor, or U.S. diplomat", "First President of the United States", "Wrote the Star-Spangled Banner", "Commander of the Union Army"], "correctIndex": 0, "explanation": "Any single official achievement from M-1778 Q85 is accepted.", "statuteRef": "USCIS Form M-1778 Q85"},
+  {"id": "civ-86", "topic": "Colonial Period & Independence", "question": "George Washington is famous for many things. Name one.", "options": ["Author of the Declaration of Independence", "'Father of Our Country', first president of the United States, general of the Continental Army, or president of the Constitutional Convention", "First Chief Justice of the Supreme Court", "Author of the Federalist Papers"], "correctIndex": 1, "explanation": "Any of the four official answers is accepted. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q86* (65/20)"},
+  {"id": "civ-87", "topic": "Colonial Period & Independence", "question": "Thomas Jefferson is famous for many things. Name one.", "options": ["General of the Continental Army", "First Postmaster General", "Writer of the Declaration of Independence, third president of the U.S., doubled the size of the U.S. (Louisiana Purchase), first Secretary of State, founded the University of Virginia, or writer of the Virginia Statute on Religious Freedom", "President during the Civil War"], "correctIndex": 2, "explanation": "Any one of these six official accomplishments satisfies Q87.", "statuteRef": "USCIS Form M-1778 Q87"},
+  {"id": "civ-88", "topic": "Colonial Period & Independence", "question": "James Madison is famous for many things. Name one.", "options": ["First President of the United States", "Author of the Emancipation Proclamation", "Negotiated the Treaty of Paris (1783)", "'Father of the Constitution', fourth president of the U.S., president during the War of 1812, or one of the writers of the Federalist Papers"], "correctIndex": 3, "explanation": "James Madison is best known as 'Father of the Constitution' and the 4th U.S. President.", "statuteRef": "USCIS Form M-1778 Q88"},
+  {"id": "civ-89", "topic": "Colonial Period & Independence", "question": "Alexander Hamilton is famous for many things. Name one.", "options": ["First Secretary of the Treasury, one of the writers of the Federalist Papers, helped establish the First Bank of the U.S., aide to General George Washington, or member of the Continental Congress", "Second President of the United States", "Chief Justice of the Supreme Court", "Author of the Declaration of Independence"], "correctIndex": 0, "explanation": "Any single official answer from M-1778 Q89 is accepted (note: Hamilton was never President).", "statuteRef": "USCIS Form M-1778 Q89"},
+  {"id": "civ-90", "topic": "1800s U.S. History", "question": "What territory did the United States buy from France in 1803?", "options": ["Alaska", "Louisiana Territory / Louisiana", "Florida", "Texas"], "correctIndex": 1, "explanation": "President Thomas Jefferson bought the Louisiana Territory from France in 1803, doubling U.S. territory.", "statuteRef": "USCIS Form M-1778 Q90"},
+  {"id": "civ-91", "topic": "1800s U.S. History", "question": "Name one war fought by the United States in the 1800s.", "options": ["Revolutionary War", "World War I", "War of 1812, Mexican-American War, Civil War, or Spanish-American War", "Korean War"], "correctIndex": 2, "explanation": "The four official 1800s U.S. wars are the War of 1812, Mexican-American War, Civil War, and Spanish-American War.", "statuteRef": "USCIS Form M-1778 Q91"},
+  {"id": "civ-92", "topic": "1800s U.S. History", "question": "Name the U.S. war between the North and the South.", "options": ["The Revolutionary War", "The War of 1812", "The Cold War", "The Civil War"], "correctIndex": 3, "explanation": "The American Civil War (1861–1865) was fought between the Northern Union states and the Southern Confederacy.", "statuteRef": "USCIS Form M-1778 Q92"},
+  {"id": "civ-93", "topic": "1800s U.S. History", "question": "The Civil War had many important events. Name one.", "options": ["(Battle of) Fort Sumter, Emancipation Proclamation, (Battle of) Vicksburg, (Battle of) Gettysburg, Sherman's March, (Surrender at) Appomattox, (Battle of) Antietam/Sharpsburg, or Lincoln was assassinated", "Battle of Yorktown", "D-Day invasion", "Boston Tea Party"], "correctIndex": 0, "explanation": "Naming any single landmark Civil War event listed in M-1778 Q93 is accepted.", "statuteRef": "USCIS Form M-1778 Q93"},
+  {"id": "civ-94", "topic": "1800s U.S. History", "question": "Abraham Lincoln is famous for many things. Name one.", "options": ["Wrote the U.S. Constitution", "Freed the slaves (Emancipation Proclamation), saved (or preserved) the Union, led the U.S. during the Civil War, 16th president of the U.S., or delivered the Gettysburg Address", "Purchased the Louisiana Territory", "Led the U.S. during World War II"], "correctIndex": 1, "explanation": "Any of the five official answers is accepted. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q94* (65/20)"},
+  {"id": "civ-95", "topic": "1800s U.S. History", "question": "What did the Emancipation Proclamation do?", "options": ["Granted women the right to vote", "Ended the Revolutionary War", "Freed the slaves / Freed slaves in the Confederacy / Freed slaves in the Confederate states / Freed slaves in most Southern states", "Established the Federal Reserve"], "correctIndex": 2, "explanation": "Issued by Lincoln in 1863, the Emancipation Proclamation freed enslaved people in the Confederate states.", "statuteRef": "USCIS Form M-1778 Q95"},
+  {"id": "civ-96", "topic": "1800s U.S. History", "question": "What U.S. war ended slavery?", "options": ["The Revolutionary War", "The War of 1812", "World War I", "The Civil War"], "correctIndex": 3, "explanation": "Union victory in the Civil War led directly to the 13th Amendment abolishing slavery nationwide.", "statuteRef": "USCIS Form M-1778 Q96"},
+  {"id": "civ-97", "topic": "1800s U.S. History", "question": "What amendment gives citizenship to all persons born in the United States?", "options": ["14th Amendment", "13th Amendment", "15th Amendment", "19th Amendment"], "correctIndex": 0, "explanation": "The 14th Amendment (1868) guarantees birthright citizenship and equal protection under the law.", "statuteRef": "USCIS Form M-1778 Q97"},
+  {"id": "civ-98", "topic": "1800s U.S. History", "question": "When did all men get the right to vote?", "options": ["1776 with the Declaration of Independence", "After the Civil War / During Reconstruction / (With the) 15th Amendment / 1870", "1920 with the 19th Amendment", "1971 with the 26th Amendment"], "correctIndex": 1, "explanation": "The 15th Amendment (ratified 1870, during Reconstruction after the Civil War) prohibited denying male citizens the vote based on race.", "statuteRef": "USCIS Form M-1778 Q98"},
+  {"id": "civ-99", "topic": "1800s U.S. History", "question": "Name one leader of the women's rights movement in the 1800s.", "options": ["Eleanor Roosevelt", "Sandra Day O'Connor", "Susan B. Anthony, Elizabeth Cady Stanton, Sojourner Truth, Harriet Tubman, Lucretia Mott, or Lucy Stone", "Rosa Parks"], "correctIndex": 2, "explanation": "Any one of these six 19th-century women's rights leaders satisfies M-1778 Q99.", "statuteRef": "USCIS Form M-1778 Q99"},
+  {"id": "civ-100", "topic": "Recent American History", "question": "Name one war fought by the United States in the 1900s.", "options": ["Civil War", "War of 1812", "Spanish-American War", "World War I, World War II, Korean War, Vietnam War, or (Persian) Gulf War"], "correctIndex": 3, "explanation": "Any one of the five major 20th-century U.S. wars is accepted.", "statuteRef": "USCIS Form M-1778 Q100"},
+  {"id": "civ-101", "topic": "Recent American History", "question": "Why did the United States enter World War I?", "options": ["Because Germany attacked U.S. (civilian) ships, to support the Allied Powers (England, France, Italy, and Russia), or to oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria)", "Because of the attack on Pearl Harbor", "To stop the spread of communism in Vietnam", "Because of the Cuban Missile Crisis"], "correctIndex": 0, "explanation": "The U.S. entered WWI in 1917 after German submarine attacks on U.S. ships and to support the Allied Powers.", "statuteRef": "USCIS Form M-1778 Q101"},
+  {"id": "civ-102", "topic": "Recent American History", "question": "When did all women get the right to vote?", "options": ["1870 with the 15th Amendment", "1920 / After World War I / (With the) 19th Amendment", "1787 with the U.S. Constitution", "1964 with the Civil Rights Act"], "correctIndex": 1, "explanation": "The 19th Amendment (ratified August 1920, after WWI) guaranteed women's right to vote nationwide.", "statuteRef": "USCIS Form M-1778 Q102"},
+  {"id": "civ-103", "topic": "Recent American History", "question": "What was the Great Depression?", "options": ["A conflict between the North and South", "The Cold War arms race", "Longest economic recession in modern history", "A 1970s energy embargo"], "correctIndex": 2, "explanation": "The Great Depression began with the 1929 stock market crash and was the longest economic downturn in modern U.S. history.", "statuteRef": "USCIS Form M-1778 Q103"},
+  {"id": "civ-104", "topic": "Recent American History", "question": "When did the Great Depression start?", "options": ["1914 at the start of World War I", "1941 after Pearl Harbor", "1973 during the oil crisis", "The Great Crash (1929) / Stock market crash of 1929"], "correctIndex": 3, "explanation": "The Great Depression began with the stock market crash of October 1929.", "statuteRef": "USCIS Form M-1778 Q104"},
+  {"id": "civ-105", "topic": "Recent American History", "question": "Who was president during the Great Depression and World War II?", "options": ["(Franklin) Roosevelt", "Woodrow Wilson", "Dwight Eisenhower", "Harry Truman"], "correctIndex": 0, "explanation": "Franklin D. Roosevelt (FDR) served from 1933 to 1945 through the Great Depression and most of WWII.", "statuteRef": "USCIS Form M-1778 Q105"},
+  {"id": "civ-106", "topic": "Recent American History", "question": "Why did the United States enter World War II?", "options": ["The sinking of the Lusitania", "(Bombing of) Pearl Harbor, Japanese attacked Pearl Harbor, to support the Allied Powers, or to oppose the Axis Powers (Germany, Italy, and Japan)", "The Berlin Wall construction", "The Gulf of Tonkin incident"], "correctIndex": 1, "explanation": "The U.S. formally entered WWII in December 1941 immediately after Japan bombed Pearl Harbor.", "statuteRef": "USCIS Form M-1778 Q106"},
+  {"id": "civ-107", "topic": "Recent American History", "question": "Dwight Eisenhower is famous for many things. Name one.", "options": ["President during World War I", "First man to walk on the Moon", "General during World War II, president at the end of (during) the Korean War, 34th president of the U.S., or signed the Federal-Aid Highway Act of 1956 (created the Interstate System)", "Author of the Marshall Plan"], "correctIndex": 2, "explanation": "Any single official answer from M-1778 Q107 is accepted.", "statuteRef": "USCIS Form M-1778 Q107"},
+  {"id": "civ-108", "topic": "Recent American History", "question": "Who was the United States' main rival during the Cold War?", "options": ["Great Britain", "Germany", "Japan", "Soviet Union / USSR / Russia"], "correctIndex": 3, "explanation": "The Soviet Union (USSR) was the primary U.S. rival during the Cold War. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q108* (65/20)"},
+  {"id": "civ-109", "topic": "Recent American History", "question": "During the Cold War, what was one main concern of the United States?", "options": ["Communism / Nuclear war", "British taxation", "Secession of Southern states", "Pirates in the Caribbean"], "correctIndex": 0, "explanation": "USCIS accepts either 'Communism' or 'Nuclear war'.", "statuteRef": "USCIS Form M-1778 Q109"},
+  {"id": "civ-110", "topic": "Recent American History", "question": "Why did the United States enter the Korean War?", "options": ["To acquire new Pacific colonies", "To stop the spread of communism", "In response to Pearl Harbor", "To protect the Panama Canal"], "correctIndex": 1, "explanation": "The U.S. entered the Korean War (1950–1953) to stop the spread of communism.", "statuteRef": "USCIS Form M-1778 Q110"},
+  {"id": "civ-111", "topic": "Recent American History", "question": "Why did the United States enter the Vietnam War?", "options": ["To defeat Nazi Germany", "To end British colonial rule", "To stop the spread of communism", "To secure the Suez Canal"], "correctIndex": 2, "explanation": "Like the Korean War, U.S. involvement in Vietnam was aimed at stopping the spread of communism.", "statuteRef": "USCIS Form M-1778 Q111"},
+  {"id": "civ-112", "topic": "Recent American History", "question": "What did the civil rights movement do?", "options": ["Created the Electoral College", "Established the Federal Reserve", "Ended World War II", "Fought to end racial discrimination"], "correctIndex": 3, "explanation": "The civil rights movement (1950s–1960s) fought to end racial segregation and discrimination.", "statuteRef": "USCIS Form M-1778 Q112"},
+  {"id": "civ-113", "topic": "Recent American History", "question": "Martin Luther King, Jr. is famous for many things. Name one.", "options": ["Fought for civil rights / Worked for equality for all Americans / Worked to ensure that people would 'not be judged by the color of their skin, but by the content of their character'", "Served as the 35th U.S. President", "Served as Chief Justice of the Supreme Court", "Wrote the 14th Amendment"], "correctIndex": 0, "explanation": "Any of the three official answers is accepted. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q113* (65/20)"},
+  {"id": "civ-114", "topic": "Recent American History", "question": "Why did the United States enter the Persian Gulf War?", "options": ["To stop the spread of communism in Korea", "To force the Iraqi military from Kuwait", "To reopen the Berlin Airlift", "To respond to the September 11 attacks"], "correctIndex": 1, "explanation": "In 1991, the U.S. led a coalition in the Persian Gulf War to expel Iraqi forces from Kuwait.", "statuteRef": "USCIS Form M-1778 Q114"},
+  {"id": "civ-115", "topic": "Recent American History", "question": "What major event happened on September 11, 2001 in the United States?", "options": ["The Berlin Wall fell", "The United States entered World War II", "Terrorists attacked the United States (World Trade Center in NYC, Pentagon in VA, and United Flight 93 in PA)", "The stock market crashed starting the Great Depression"], "correctIndex": 2, "explanation": "USCIS accepts 'Terrorists attacked the United States' (or naming the Twin Towers, Pentagon, or Shanksville, PA). Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q115* (65/20)"},
+  {"id": "civ-116", "topic": "Recent American History", "question": "Name one U.S. military conflict after the September 11, 2001 attacks.", "options": ["Korean War", "Vietnam War", "Spanish-American War", "(Global) War on Terror, War in Afghanistan, or War in Iraq"], "correctIndex": 3, "explanation": "Any one of: (Global) War on Terror, War in Afghanistan, or War in Iraq.", "statuteRef": "USCIS Form M-1778 Q116"},
+  {"id": "civ-117", "topic": "Recent American History", "question": "Name one American Indian tribe in the United States.", "options": ["Apache, Blackfeet, Cayuga, Cherokee, Cheyenne, Chippewa, Choctaw, Creek, Crow, Hopi, Huron, Inupiat, Lakota, Mohawk, Mohegan, Navajo, Oneida, Onondaga, Pueblo, Seminole, Seneca, Shawnee, Sioux, Teton, or Tuscarora", "Aztec, Maya, or Inca", "Celtic, Saxon, or Viking", "Maori, Zulu, or Bantu"], "correctIndex": 0, "explanation": "Any federally recognized American Indian tribe (such as Cherokee, Navajo, Sioux, Apache, or Seminole) is accepted.", "statuteRef": "USCIS Form M-1778 Q117"},
+  {"id": "civ-118", "topic": "Recent American History", "question": "Name one example of an American innovation.", "options": ["The printing press (1440)", "Light bulb, automobile (cars, internal combustion engine), skyscrapers, airplane, assembly line, landing on the moon, or integrated circuit (IC)", "The steam locomotive (Britain)", "Gunpowder and paper"], "correctIndex": 1, "explanation": "Any one of the seven official examples in Form M-1778 Q118 is accepted.", "statuteRef": "USCIS Form M-1778 Q118"},
+  {"id": "civ-119", "topic": "Symbols & Holidays", "question": "What is the capital of the United States?", "options": ["New York City", "Philadelphia", "Washington, D.C.", "Boston"], "correctIndex": 2, "explanation": "Washington, D.C. is the federal capital of the United States. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q119* (65/20)"},
+  {"id": "civ-120", "topic": "Symbols & Holidays", "question": "Where is the Statue of Liberty?", "options": ["Washington, D.C.", "Boston Harbor", "San Francisco Bay", "New York (Harbor) / Liberty Island (also acceptable: New Jersey, near New York City, or on the Hudson River)"], "correctIndex": 3, "explanation": "USCIS accepts New York (Harbor), Liberty Island, New Jersey, near NYC, or on the Hudson River. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q120* (65/20)"},
+  {"id": "civ-121", "topic": "Symbols & Holidays", "question": "Why does the flag have 13 stripes?", "options": ["(Because there were) 13 original colonies / (Because the stripes) represent the original colonies", "Because there were 13 original presidents", "Because there are 13 Supreme Court justices", "Because there were 13 amendments in the Bill of Rights"], "correctIndex": 0, "explanation": "Include the word 'original'—'13 original colonies'—to avoid incomplete-answer deductions. Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q121* (65/20)"},
+  {"id": "civ-122", "topic": "Symbols & Holidays", "question": "Why does the flag have 50 stars?", "options": ["Because there are 50 senators", "(Because there is) one star for each state / Each star represents a state / (Because there are) 50 states", "Because the Constitution has 50 articles", "Because there were 50 founding fathers"], "correctIndex": 1, "explanation": "Each of the 50 stars on the U.S. flag represents one of the 50 states.", "statuteRef": "USCIS Form M-1778 Q122"},
+  {"id": "civ-123", "topic": "Symbols & Holidays", "question": "What is the name of the national anthem?", "options": ["America the Beautiful", "God Bless America", "The Star-Spangled Banner", "My Country, 'Tis of Thee"], "correctIndex": 2, "explanation": "Written by Francis Scott Key during the War of 1812, 'The Star-Spangled Banner' is the U.S. national anthem.", "statuteRef": "USCIS Form M-1778 Q123"},
+  {"id": "civ-124", "topic": "Symbols & Holidays", "question": "The Nation's first motto was 'E Pluribus Unum.' What does that mean?", "options": ["In God We Trust", "Liberty and Justice for All", "Live Free or Die", "Out of many, one / We all become one"], "correctIndex": 3, "explanation": "'E Pluribus Unum' (Latin) means 'Out of many, one'—reflecting the union of the original colonies into one nation.", "statuteRef": "USCIS Form M-1778 Q124"},
+  {"id": "civ-125", "topic": "Symbols & Holidays", "question": "What is Independence Day?", "options": ["A holiday to celebrate U.S. independence (from Britain) / The country's birthday", "A day to honor fallen military service members", "A day to celebrate the signing of the Constitution", "The day the Civil War ended"], "correctIndex": 0, "explanation": "Independence Day celebrates the adoption of the Declaration of Independence from Britain.", "statuteRef": "USCIS Form M-1778 Q125"},
+  {"id": "civ-126", "topic": "Symbols & Holidays", "question": "Name three national U.S. holidays.", "options": ["Valentine's Day, Halloween, and Easter", "New Year's Day, Martin Luther King, Jr. Day, Presidents' Day (Washington's Birthday), Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving Day, or Christmas Day (any 3)", "Super Bowl Sunday, Earth Day, and April Fools' Day", "Mother's Day, Father's Day, and Flag Day"], "correctIndex": 1, "explanation": "Form M-1778 Q126 asks for THREE national U.S. holidays (and includes Juneteenth). Starred (*) 65/20 question.", "statuteRef": "USCIS Form M-1778 Q126* (65/20)"},
+  {"id": "civ-127", "topic": "Symbols & Holidays", "question": "What is Memorial Day?", "options": ["A holiday to honor all living and retired veterans", "A holiday to celebrate American workers", "A holiday to honor soldiers who died in military service", "A holiday to celebrate U.S. independence"], "correctIndex": 2, "explanation": "Do not confuse Memorial Day (honors soldiers who DIED in military service) with Veterans Day (honors all who served).", "statuteRef": "USCIS Form M-1778 Q127"},
+  {"id": "civ-128", "topic": "Symbols & Holidays", "question": "What is Veterans Day?", "options": ["A holiday exclusively for fallen soldiers", "A holiday celebrating the end of the Revolutionary War", "A holiday honoring U.S. presidents", "A holiday to honor people in the (U.S.) military / A holiday to honor people who have served (in the U.S. military)"], "correctIndex": 3, "explanation": "Veterans Day (November 11) honors all people who have served in the U.S. Armed Forces.", "statuteRef": "USCIS Form M-1778 Q128"},
 ];
 
 // Complete 20-Question 65/20 Special Consideration Pool (10 asked orally in native language, 6 correct to pass)
-export const USCIS_65_20_QUESTIONS: QuizQuestion[] = [
-  USCIS_CIVICS_QUESTIONS[1],  // Supreme law of the land
-  USCIS_CIVICS_QUESTIONS[6],  // How many amendments (27)
-  USCIS_CIVICS_QUESTIONS[8],  // Economic system (Capitalism / Free market)
-  USCIS_CIVICS_QUESTIONS[10], // Three branches of government
-  USCIS_CIVICS_QUESTIONS[11], // Two parts of Congress
-  USCIS_CIVICS_QUESTIONS[14], // Current Speaker of the House
-  USCIS_CIVICS_QUESTIONS[15], // Current President
-  USCIS_CIVICS_QUESTIONS[16], // Current Vice President
-  USCIS_CIVICS_QUESTIONS[24], // Right only for U.S. citizens
-  USCIS_CIVICS_QUESTIONS[26], // Declaration of Independence date/author
-  USCIS_CIVICS_QUESTIONS[29], // George Washington
-  USCIS_CIVICS_QUESTIONS[31], // Abraham Lincoln
-  USCIS_CIVICS_QUESTIONS[34], // Cold War main concern
-  USCIS_CIVICS_QUESTIONS[35], // Martin Luther King, Jr.
-  USCIS_CIVICS_QUESTIONS[36], // September 11, 2001
-  USCIS_CIVICS_QUESTIONS[37], // 13 stripes = 13 original colonies
-  USCIS_CIVICS_QUESTIONS[39], // Independence Day & Capital
-  {
-    id: "civ65-18",
-    topic: "65/20 Special Consideration — Dynamic Officeholder",
-    question: "Who is the Governor of your state now?",
-    options: [
-      "Answers vary by state (D.C. residents answer: 'D.C. does not have a Governor')",
-      "Always the Vice President",
-      "Always the Speaker of the House",
-      "Always the Chief Justice",
-    ],
-    correctIndex: 0,
-    explanation:
-      "65/20 applicants must name the current Governor of their state of residence on interview day. Verify at usa.gov/state-governor before your interview.",
-    statuteRef: "USCIS Form M-1778 Q61* (65/20)",
-  },
-  {
-    id: "civ65-19",
-    topic: "65/20 Special Consideration — Voting",
-    question: "In what month do Americans vote for President?",
-    options: ["January", "July", "November", "December"],
-    correctIndex: 2,
-    explanation:
-      "Americans vote for President in November (the first Tuesday after the first Monday in November).",
-    statuteRef: "USCIS Form M-1778 (65/20)",
-  },
-  {
-    id: "civ65-20",
-    topic: "65/20 Special Consideration — Geography",
-    question: "Where is the Statue of Liberty located?",
-    options: [
-      "Washington, D.C.",
-      "New York Harbor / Liberty Island (also acceptable: New Jersey, near New York City, or on the Hudson River)",
-      "Boston Harbor",
-      "San Francisco Bay",
-    ],
-    correctIndex: 1,
-    explanation:
-      "USCIS accepts 'New York (Harbor)' or 'Liberty Island' (and also accepts New Jersey, near New York City, or on the Hudson River).",
-    statuteRef: "USCIS Form M-1778 Q120* (65/20)",
-  },
-];
+export const USCIS_65_20_QUESTIONS: QuizQuestion[] = USCIS_CIVICS_QUESTIONS.filter((q) =>
+  Boolean(q.statuteRef?.includes("*")),
+);

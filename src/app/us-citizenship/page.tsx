@@ -9,7 +9,7 @@ import { SITE_NAME } from "@/lib/site";
 export const metadata = pageMeta({
   title: `Free U.S. Citizenship Practice Test (2025/2026 128 Questions) · ${SITE_NAME}`,
   description:
-    "Prepare for the USCIS naturalization civics test free online with zero signup. Includes the Oct 20, 2025 128-question vs 2008 filing-date router, 40-question mock exam, dynamic officeholders, and 65/20 exemption prep.",
+    "Prepare for the USCIS naturalization civics test free online with zero signup. Practice all 128 official Form M-1778 questions, Oct 20, 2025 filing-date router, dynamic officeholders, and 65/20 exemption prep.",
   path: "/us-citizenship",
   keywords: [
     "us citizenship practice test",
@@ -57,7 +57,7 @@ export default function UsCitizenshipHubPage() {
     <PageShell
       eyebrow="USCIS NATURALIZATION PREP · POLICY ALERT PA-2025-24"
       title="Free U.S. Citizenship Civics Practice Test"
-      description="Practice 40 official public-domain USCIS civics questions free with instant explanations and zero paywall. Covers the 2025 128-question naturalization blueprint (Form M-1778) plus 65/20 senior exemption rules."
+      description="Practice all 128 official public-domain USCIS Form M-1778 civics questions free with instant explanations and zero paywall. Covers the 2025/2026 naturalization blueprint plus 65/20 senior exemption rules."
       breadcrumbs={[
         { label: "Home", href: "/" },
         { label: "U.S. Citizenship Test", href: "/us-citizenship" },
@@ -121,7 +121,7 @@ export default function UsCitizenshipHubPage() {
 
         <PracticeExamEngine
           examId="us-citizenship-hub"
-          examTitle="USCIS Civics Practice Test (40 Questions)"
+          examTitle="USCIS Civics Practice Test (All 128 Questions)"
           questions={USCIS_CIVICS_QUESTIONS}
           passPercent={60}
           defaultMinutes={20}
