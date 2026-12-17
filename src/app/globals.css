@@ -100,3 +100,31 @@ body {
   width: 100%;
   background: linear-gradient(90deg, #1d4ed8 0%, #cbd5e1 45%, transparent 100%);
 }
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  main > div:first-of-type {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    display: block !important;
+  }
+}

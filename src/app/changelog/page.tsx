@@ -1,3 +1,4 @@
+import Link from "next/link";
 import PageShell from "@/components/shell/PageShell";
 import { CHANGELOG } from "@/lib/changelog";
 import { pageMeta } from "@/lib/meta";
@@ -43,6 +44,16 @@ export default function ChangelogPage() {
                 </li>
               ))}
             </ul>
+            {entry.href && (
+              <p className="mt-4">
+                <Link
+                  href={entry.href}
+                  className="text-xs font-extrabold text-[#1D4ED8] hover:underline"
+                >
+                  {entry.linkLabel ?? entry.href}
+                </Link>
+              </p>
+            )}
           </article>
         ))}
       </div>

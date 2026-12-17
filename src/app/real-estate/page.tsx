@@ -152,6 +152,19 @@ export default function RealEstateHubPage() {
               </div>
             ))}
           </div>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-blue-200 bg-blue-50/60 p-4">
+            <div>
+              <p className="text-sm font-extrabold text-fg">
+                Need dedicated math drills, trap breakdowns &amp; printable worksheets?
+              </p>
+              <p className="mt-0.5 text-xs text-slate-600">
+                Practice 40 verified problems across 7 formula families with a built-in basic calculator and 360/365-day proration sandbox.
+              </p>
+            </div>
+            <Link href="/real-estate/math-practice-test" className="ex-btn-primary text-xs">
+              Take the 40-Question Real Estate Math Practice Test <ArrowRight size={14} />
+            </Link>
+          </div>
         </section>
 
         {/* Frequently Asked Questions */}

@@ -152,6 +152,30 @@ export default function HomePage() {
                 </span>
               </Link>
             ))}
+            <Link
+              href="/real-estate/math-practice-test"
+              className="ex-card ex-card-hover flex flex-col justify-between border-blue-200 bg-blue-50/40 p-4"
+            >
+              <div>
+                <div className="flex items-center justify-between">
+                  <span className="rounded-md bg-[#1D4ED8] px-2 py-0.5 font-mono text-xs font-bold text-white">
+                    MATH
+                  </span>
+                  <span className="font-mono text-[11px] font-semibold text-slate-500">
+                    40 Qs · 7 Topics
+                  </span>
+                </div>
+                <h3 className="mt-2.5 text-base font-extrabold text-fg">
+                  Real Estate Math Practice Test
+                </h3>
+                <p className="mt-0.5 text-xs text-fg-muted">
+                  T-chart hints, trap autopsy, calculators &amp; printable PDF
+                </p>
+              </div>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
+                Drill Math Free <ArrowRight size={13} />
+              </span>
+            </Link>
           </div>
         </section>
 

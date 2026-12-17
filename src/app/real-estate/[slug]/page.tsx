@@ -116,6 +116,16 @@ export default async function StateRealEstatePage({
               {st.examFormat}
             </p>
             <p className="mt-2.5 text-sm leading-relaxed text-slate-700">{st.examDayNote}</p>
+            <p className="mt-3 text-xs text-slate-700">
+              Want to isolate calculation formulas (prorations, LTV, commissions, cap rate)? Try our{" "}
+              <Link
+                href="/real-estate/math-practice-test"
+                className="font-bold text-[#1D4ED8] hover:underline"
+              >
+                Real Estate Math Practice Test
+              </Link>{" "}
+              with step-by-step T-chart hints and printable worksheets.
+            </p>
             <p className="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">
               Independent study tool — PassCrisp is not affiliated with {st.agency} or {st.testingVendor}. Always confirm current fees and ID rules in your official candidate handbook before exam day.
             </p>

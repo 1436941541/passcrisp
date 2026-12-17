@@ -5,6 +5,7 @@
 ## Core Pages
 - [PassCrisp Home](https://passcrisp.com/): Browse free U.S. real estate license exams and USCIS citizenship practice tests.
 - [Real Estate License Exam Hub](https://passcrisp.com/real-estate): 20-question national real estate practice exam, math formula sheet, and state-by-state exam table.
+- [Real Estate Math Practice Test](https://passcrisp.com/real-estate/math-practice-test): 40 verified real estate math questions across 7 formula families, T-chart setup hints, wrong-answer trap breakdowns, 4-tab scratchpad calculators, and zero-email-gate printable worksheets.
 - [U.S. Citizenship Civics Test Hub](https://passcrisp.com/us-citizenship): Official Form M-1778 128-question USCIS civics practice test, filing-date router, and 65/20 exemption prep.
 - [About PassCrisp](https://passcrisp.com/about): Methodology, public-domain blueprint sourcing, and editorial review policy.
 - [Changelog](https://passcrisp.com/changelog): Recent exam launches and blueprint updates.

@@ -4,9 +4,25 @@ export interface ChangelogEntry {
   title: string;
   summary: string;
   changes: string[];
+  href?: string;
+  linkLabel?: string;
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+  {
+    date: "2026-12-17",
+    version: "v1.3.0",
+    title: "Launched Free 40-Question Real Estate Math Practice Test & Scratchpad Calculators",
+    summary:
+      "Added /real-estate/math-practice-test with 40 verified calculation problems across 7 formula families, two-step T-chart setup hints, wrong-answer trap diagnostics, a basic 4-function calculator with history tape, and zero-email-gate printable worksheets.",
+    href: "/real-estate/math-practice-test",
+    linkLabel: "Open Real Estate Math Practice Test →",
+    changes: [
+      "Added Topic Drill (7 formula families) and Timed Exam presets (7 Qs, 20 Qs, 40 Qs) with per-formula-family score breakdown.",
+      "Added Trap-Distractor Autopsy explaining the exact setup or arithmetic mistake behind every wrong option.",
+      "Added 4-tab Step-by-Step Scratchpad Calculators (360 vs. 365-day proration with closing-day owner toggle, Commission & Net-to-Seller, Cap Rate & GRM, and Property Tax & Mills) plus instant Print / Save as PDF worksheets and personal Missed Bank printing.",
+    ],
+  },
   {
     date: "2026-12-14",
     version: "v1.2.0",
