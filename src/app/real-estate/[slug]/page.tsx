@@ -29,6 +29,15 @@ export async function generateMetadata({
   });
 }
 
+const STATE_WEIGHT_SOURCE: Record<string, string> = {
+  "florida-practice-test": "DBPR / FREC Candidate Information Booklet (19 official exam areas)",
+  "texas-practice-test": "TREC / Pearson VUE Candidate Handbook (80 National + 40 State scored separately)",
+  "california-practice-test": "CA DRE RE 425 Salesperson Exam Content (approximate official percentages)",
+  "new-york-practice-test": "Estimated from NY DOS 77-hour pre-licensing curriculum (NY DOS does not publish official exam percentage weights or numeric pass cutoff)",
+  "georgia-practice-test": "GREC / PSI Georgia Real Estate Candidate Information Bulletin (National + GA State)",
+  "north-carolina-practice-test": "NCREC / Pearson VUE Broker Examination Handbook (80 National + 60 State scored separately)",
+};
+
 export default async function StateRealEstatePage({
   params,
 }: {
@@ -40,11 +49,28 @@ export default async function StateRealEstatePage({
 
   const fullQuestions = [...st.stateSpecificQuestions, ...NATIONAL_RE_QUESTIONS];
   const otherStates = REAL_ESTATE_STATES.filter((x) => x.slug !== st.slug);
+  const statuteList = Array.from(
+    new Set(st.stateSpecificQuestions.map((q) => q.statuteRef).filter(Boolean)),
+  ).join("; ");
+  const weightSource =
+    STATE_WEIGHT_SOURCE[st.slug] || `${st.agency} (${st.testingVendor}) published examination outline`;
+
+  const allFaqs = [
+    ...st.faq,
+    {
+      q: `Can I drill ${st.stateName} state-law questions separately without creating an account?`,
+      a: `Yes. Click "${st.stateCode} State-Law Only (${st.stateSpecificQuestions.length})" in the toolbar above to isolate ${st.stateName}-specific statute questions, or switch between Study Mode, Timed Exam, Missed Bank, and watermark-free printing with $0 cost, no login, and no email wall.`,
+    },
+    {
+      q: `Are PassCrisp's ${st.stateName} explanations tied to real state statutes and official rules?`,
+      a: `Yes. Every ${st.stateName}-specific question cites its governing statute or commission rule (${statuteList || st.agency}). Because state licensing statutes and fees can change, always verify final exam-day rules in the official ${st.agency} / ${st.testingVendor} candidate handbook.`,
+    },
+  ];
 
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: st.faq.map((item) => ({
+    mainEntity: allFaqs.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -90,7 +116,74 @@ export default async function StateRealEstatePage({
           questions={fullQuestions}
           passPercent={st.passPercentNum}
           defaultMinutes={35}
+          stateOnlyCount={st.stateSpecificQuestions.length}
+          stateOnlyLabel={`${st.stateCode} State-Law Only`}
+          printLabel={`Print ${st.stateCode} Sheet`}
         />
+
+        {/* Static HTML Quick Specs Table (SEO + ChatGPT GEO) */}
+        <section className="ex-card overflow-hidden">
+          <div className="border-b border-slate-200 bg-slate-50 px-5 py-4">
+            <h2 className="font-display text-xl font-bold text-fg">
+              {`${st.stateName} Real Estate Practice Exam — Quick Specs`}
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[540px] text-left text-sm">
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <th className="w-52 bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Regulator &amp; Vendor
+                  </th>
+                  <td className="px-5 py-3 text-xs font-semibold text-slate-800">
+                    {st.agency} · Testing vendor: {st.testingVendor}
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Official Exam Structure
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    {st.officialQuestions} · {st.timeLimitLabel} · Passing: {st.passingScore} · {st.examFormat}
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Free Bank &amp; Modes
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    {fullQuestions.length} free questions ({st.stateSpecificQuestions.length} {st.stateName} state-law +{" "}
+                    {NATIONAL_RE_QUESTIONS.length} national drills) · Study Mode, Timed Exam, {st.stateCode} State-Law Only,
+                    auto-saved Missed Bank, Large Text (A+), and watermark-free Print Sheet
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Statute &amp; Rule Citations
+                  </th>
+                  <td className="px-5 py-3 font-mono text-[11px] text-slate-700">
+                    {statuteList || st.agency}
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Blueprint Weight Source
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">{weightSource}</td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Account, Cost &amp; Verified
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
+                    in browser) · Last verified December 18, 2026
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* State-Specific High-Fail Topics & Exam-Day Rules */}
         <section className="grid gap-6 md:grid-cols-2">
@@ -193,7 +286,7 @@ export default async function StateRealEstatePage({
             {`${st.stateName} Real Estate Exam FAQ`}
           </h2>
           <div className="mt-5 space-y-5">
-            {st.faq.map((item) => (
+            {allFaqs.map((item) => (
               <div key={item.q} className="border-b border-slate-100 pb-4 last:border-none last:pb-0">
                 <h3 className="text-sm font-bold text-fg">{item.q}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{item.a}</p>

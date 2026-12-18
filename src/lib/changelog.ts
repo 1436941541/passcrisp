@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-18",
+    version: "v1.5.0",
+    title: "Upgraded 6 State Real Estate Exams & USCIS 128 / 65-20 Simulators",
+    summary:
+      "Added State-Law Only isolated drill mode, official USCIS oral early-stop simulation (12-right/9-wrong & 6-right/5-wrong), browser Read Aloud (1.0x/0.85x slow), Large Text (A+) default for 65/20 seniors, watermark-free 2025 Large-Print sheets, and static Quick Specs tables across all 8 exam pages.",
+    href: "/us-citizenship/65-20-exemption-practice-test",
+    linkLabel: "Try 65/20 Senior Large-Print & Audio Mode →",
+    changes: [
+      "USCIS 65/20 Exemption: enabled Large Text (A+) by default, added 0.85x slow browser Read Aloud audio, 10-question 6-right/5-wrong early-stop mock exam, and a 2025 Large-Print Sheet with Governor write-in lines.",
+      "USCIS 128-Question Civics Test: combined 20-question randomized early-stop simulation (stops at 12 right or 9 wrong) with one-click browser Read Aloud audio on the same zero-login page.",
+      "6 State Real Estate Exams (FL, TX, CA, NY, GA, NC): added one-click State-Law Only drill buttons, watermark-free Print Sheets, static Quick Specs tables with governing statute citations, and transparent NY DOS weight disclosure.",
+    ],
+  },
+  {
+    date: "2026-12-18",
     version: "v1.4.0",
     title: "Launched Free 200-Term Real Estate Vocabulary Quiz & 50 Exam Scenarios",
     summary:

@@ -6,9 +6,13 @@ import {
   Bookmark,
   CheckCircle2,
   Clock,
+  Printer,
   RotateCcw,
   ShieldCheck,
   Trash2,
+  Type,
+  Volume2,
+  VolumeX,
   XCircle,
 } from "lucide-react";
 import { trackPvuvEvent } from "@/components/shell/UxProbe";
@@ -49,20 +53,48 @@ function persistState(examId: string, state: SavedExamState) {
   }
 }
 
+export interface OralInterviewConfig {
+  drawCount: number;
+  passAt: number;
+  failAt: number;
+  label?: string;
+}
+
+function shuffleQuestions(list: QuizQuestion[]): QuizQuestion[] {
+  const arr = [...list];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 export default function PracticeExamEngine({
   examId,
   examTitle,
   questions,
   passPercent = 75,
   defaultMinutes = 15,
+  stateOnlyCount = 0,
+  stateOnlyLabel = "State-Law Only",
+  enableAudio = false,
+  defaultLargeText = false,
+  oralInterview,
+  printLabel = "Print Study Sheet",
 }: {
   examId: string;
   examTitle: string;
   questions: QuizQuestion[];
   passPercent?: number;
   defaultMinutes?: number;
+  stateOnlyCount?: number;
+  stateOnlyLabel?: string;
+  enableAudio?: boolean;
+  defaultLargeText?: boolean;
+  oralInterview?: OralInterviewConfig;
+  printLabel?: string;
 }) {
-  const [mode, setMode] = useState<"study" | "exam" | "missed" | "flagged">("study");
+  const [mode, setMode] = useState<"study" | "exam" | "missed" | "flagged" | "state">("study");
   const [pool, setPool] = useState<QuizQuestion[]>(questions);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -70,6 +102,10 @@ export default function PracticeExamEngine({
   const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [earlyStopReason, setEarlyStopReason] = useState<"pass" | "fail" | null>(null);
+  const [largeText, setLargeText] = useState(defaultLargeText);
+  const [slowAudio, setSlowAudio] = useState(defaultLargeText);
+  const [speaking, setSpeaking] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(defaultMinutes * 60);
   const startedRef = useRef(false);
   const completedRef = useRef(false);
@@ -137,16 +173,50 @@ export default function PracticeExamEngine({
     return { correct, total: pool.length, pct, passed: pct >= passPercent, missed, byTopic };
   }, [answers, passPercent, pool]);
 
-  const isStudyLike = mode === "study" || mode === "missed" || mode === "flagged";
+  useEffect(() => {
+    return () => {
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
+  }, []);
+
+  const stopSpeech = () => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    setSpeaking(false);
+  };
+
+  const speakText = (text: string) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "en-US";
+    utter.rate = slowAudio ? 0.85 : 1.0;
+    utter.onend = () => setSpeaking(false);
+    utter.onerror = () => setSpeaking(false);
+    setSpeaking(true);
+    window.speechSynthesis.speak(utter);
+  };
+
+  const handlePrint = () => {
+    trackPvuvEvent("tool_export", { tool: examId, format: "print" });
+    if (typeof window !== "undefined") window.print();
+  };
+
+  const isStudyLike = mode === "study" || mode === "missed" || mode === "flagged" || mode === "state";
 
   const selectOption = (optIdx: number) => {
     if (!current || submitted) return;
     if (isStudyLike && answers[current.id] !== undefined) return;
+    if (mode === "exam" && oralInterview && answers[current.id] !== undefined) return;
     if (!startedRef.current) {
       startedRef.current = true;
       trackPvuvEvent("tool_input", { tool: examId, mode });
     }
-    setAnswers((prev) => ({ ...prev, [current.id]: optIdx }));
+    const nextAnswers = { ...answers, [current.id]: optIdx };
+    setAnswers(nextAnswers);
 
     // Update persistent missed-question bank automatically
     if (optIdx !== current.correctIndex) {
@@ -154,6 +224,25 @@ export default function PracticeExamEngine({
     } else if (isStudyLike) {
       // Clear from missed bank once answered correctly in study/review mode
       setMissedIds((prev) => prev.filter((id) => id !== current.id));
+    }
+
+    // Enforce official USCIS oral early-stop cutoff (e.g., 12 right / 9 wrong or 6 right / 5 wrong)
+    if (mode === "exam" && oralInterview) {
+      let c = 0;
+      let w = 0;
+      for (const q of pool) {
+        if (nextAnswers[q.id] !== undefined) {
+          if (nextAnswers[q.id] === q.correctIndex) c += 1;
+          else w += 1;
+        }
+      }
+      if (c >= oralInterview.passAt) {
+        setEarlyStopReason("pass");
+        setSubmitted(true);
+      } else if (w >= oralInterview.failAt) {
+        setEarlyStopReason("fail");
+        setSubmitted(true);
+      }
     }
   };
 
@@ -181,17 +270,33 @@ export default function PracticeExamEngine({
 
   const resetRound = (
     nextPool: QuizQuestion[] = questions,
-    nextMode: "study" | "exam" | "missed" | "flagged" = "study",
+    nextMode: "study" | "exam" | "missed" | "flagged" | "state" = "study",
     clearAnswers = true,
   ) => {
+    stopSpeech();
     setMode(nextMode);
     setPool(nextPool);
     setIdx(0);
     if (clearAnswers) setAnswers({});
     setSubmitted(false);
+    setEarlyStopReason(null);
     setSecondsLeft(defaultMinutes * 60);
     startedRef.current = false;
     completedRef.current = false;
+  };
+
+  const startExamMode = () => {
+    if (oralInterview) {
+      const drawn = shuffleQuestions(questions).slice(0, Math.min(oralInterview.drawCount, questions.length));
+      resetRound(drawn, "exam", true);
+    } else {
+      resetRound(questions, "exam", true);
+    }
+  };
+
+  const startStateOnly = () => {
+    if (stateOnlyCount <= 0) return;
+    resetRound(questions.slice(0, stateOnlyCount), "state", false);
   };
 
   const clearAllSaved = () => {
@@ -271,15 +376,28 @@ export default function PracticeExamEngine({
           </button>
           <button
             type="button"
-            onClick={() => resetRound(questions, "exam", true)}
+            onClick={startExamMode}
             className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors ${
               mode === "exam"
                 ? "bg-[#1D4ED8] text-white"
                 : "border border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
             }`}
           >
-            Timed Exam
+            {oralInterview?.label || "Timed Exam"}
           </button>
+          {stateOnlyCount > 0 && (
+            <button
+              type="button"
+              onClick={startStateOnly}
+              className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors ${
+                mode === "state"
+                  ? "bg-emerald-700 text-white"
+                  : "border border-emerald-200 bg-emerald-50 text-emerald-900 hover:bg-emerald-100"
+              }`}
+            >
+              {stateOnlyLabel} ({stateOnlyCount})
+            </button>
+          )}
           <button
             type="button"
             onClick={openMissedBank}
@@ -309,7 +427,40 @@ export default function PracticeExamEngine({
           )}
         </div>
 
-        <div className="flex items-center gap-2.5 text-xs font-bold text-slate-600">
+        <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-slate-600">
+          {enableAudio && (
+            <button
+              type="button"
+              onClick={() => setSlowAudio((s) => !s)}
+              title="Toggle slower 0.85x speech speed"
+              className={`rounded-md border px-2 py-1 text-[11px] font-bold ${
+                slowAudio
+                  ? "border-blue-300 bg-blue-50 text-[#1D4ED8]"
+                  : "border-slate-200 bg-white text-slate-600"
+              }`}
+            >
+              {slowAudio ? "0.85× Slow" : "1.0× Speed"}
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => setLargeText((v) => !v)}
+            title="Toggle large text mode"
+            className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-bold ${
+              largeText
+                ? "border-[#0F172A] bg-[#0F172A] text-white"
+                : "border-slate-200 bg-white text-slate-600 hover:bg-slate-100"
+            }`}
+          >
+            <Type size={12} /> A+
+          </button>
+          <button
+            type="button"
+            onClick={handlePrint}
+            className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-bold text-slate-600 hover:border-[#1D4ED8] hover:text-[#1D4ED8] print:hidden"
+          >
+            <Printer size={12} /> {printLabel}
+          </button>
           <span className="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono">
             Q {Math.min(idx + 1, Math.max(1, pool.length))} / {pool.length}
           </span>
@@ -363,9 +514,20 @@ export default function PracticeExamEngine({
                     <ShieldCheck size={15} /> {examTitle} Result
                   </span>
                   <h2 className="mt-1 font-display text-3xl font-bold text-slate-900">
-                    {scoreStats.pct}% ({scoreStats.correct}/{scoreStats.total}) —{" "}
-                    {scoreStats.passed ? "Passing Score" : `Target ${passPercent}%`}
+                    {earlyStopReason === "pass" && oralInterview
+                      ? `Early-Stop PASS (${scoreStats.correct} Correct)`
+                      : earlyStopReason === "fail" && oralInterview
+                        ? `Early-Stop Cutoff (${oralInterview.failAt} Wrong)`
+                        : `${scoreStats.pct}% (${scoreStats.correct}/${scoreStats.total}) — ${
+                            scoreStats.passed ? "Passing Score" : `Target ${passPercent}%`
+                          }`}
                   </h2>
+                  {earlyStopReason && oralInterview && (
+                    <p className="mt-1 text-xs font-medium text-slate-700">
+                      Official USCIS oral cutoff rule: stops immediately at {oralInterview.passAt} correct (pass) or{" "}
+                      {oralInterview.failAt} incorrect (fail).
+                    </p>
+                  )}
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {scoreStats.missed.length > 0 && (
@@ -434,7 +596,29 @@ export default function PracticeExamEngine({
                 )}
               </div>
 
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2.5">
+                {enableAudio && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      speaking
+                        ? stopSpeech()
+                        : speakText(
+                            isStudyLike && answers[current.id] !== undefined
+                              ? `${current.question}. Correct answer: ${current.options[current.correctIndex]}.`
+                              : current.question,
+                          )
+                    }
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors ${
+                      speaking
+                        ? "border-[#1D4ED8] bg-blue-50 text-[#1D4ED8]"
+                        : "border-slate-200 bg-white text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+                    }`}
+                  >
+                    {speaking ? <VolumeX size={13} /> : <Volume2 size={13} />}
+                    {speaking ? "Stop Audio" : "Read Aloud"}
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => toggleFlag(current.id)}
@@ -453,7 +637,11 @@ export default function PracticeExamEngine({
               </div>
             </div>
 
-            <h2 className="font-display text-xl font-bold leading-snug text-slate-900 sm:text-2xl">
+            <h2
+              className={`font-display font-bold leading-snug text-slate-900 ${
+                largeText ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"
+              }`}
+            >
               {current.question}
             </h2>
 
@@ -461,7 +649,7 @@ export default function PracticeExamEngine({
               {current.options.map((opt, oi) => {
                 const picked = answers[current.id];
                 const isPicked = picked === oi;
-                const reveal = isStudyLike && picked !== undefined;
+                const reveal = (isStudyLike || Boolean(oralInterview)) && picked !== undefined;
                 const isRight = oi === current.correctIndex;
 
                 let cls =
@@ -479,7 +667,9 @@ export default function PracticeExamEngine({
                     key={opt}
                     type="button"
                     onClick={() => selectOption(oi)}
-                    className={`flex w-full items-center justify-between gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm transition-all ${cls}`}
+                    className={`flex w-full items-center justify-between gap-3 rounded-xl border-2 px-4 py-3.5 text-left transition-all ${
+                      largeText ? "text-base sm:text-lg" : "text-sm"
+                    } ${cls}`}
                   >
                     <span className="flex items-center gap-3">
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-slate-100 font-mono text-xs font-bold text-slate-700">

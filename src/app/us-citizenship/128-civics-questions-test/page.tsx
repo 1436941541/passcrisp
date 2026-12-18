@@ -39,6 +39,10 @@ const FAQS = [
     q: "Are the 128 questions just the old 100 questions with 28 added?",
     a: "Not quite. While most core civics concepts overlap, Form M-1778 reworded, split, renumbered, and replaced multiple items from the 2008 list and updated which 20 questions carry the 65/20 asterisk (*).",
   },
+  {
+    q: "Does PassCrisp simulate both spoken audio questions and the 12-right / 9-wrong early stop?",
+    a: "Yes. Click '20-Q Early-Stop Exam' to draw 20 randomized questions from all 128 official items—the test stops immediately at 12 correct (pass) or 9 incorrect (fail), matching Policy Alert PA-2025-24. Use 'Read Aloud' (1.0x or 0.85x slow) to practice listening like the real oral interview with $0 cost and no login.",
+  },
 ];
 
 export default function Civics128Page() {
@@ -90,7 +94,73 @@ export default function Civics128Page() {
           questions={USCIS_CIVICS_QUESTIONS}
           passPercent={60}
           defaultMinutes={20}
+          enableAudio
+          oralInterview={{ drawCount: 20, passAt: 12, failAt: 9, label: "20-Q Early-Stop Exam" }}
+          printLabel="Print Study Sheet"
         />
+
+        {/* Static HTML Quick Specs Table (SEO + ChatGPT GEO) */}
+        <section className="ex-card overflow-hidden">
+          <div className="border-b border-slate-200 bg-slate-50 px-5 py-4">
+            <h2 className="font-display text-xl font-bold text-fg">
+              USCIS 128-Question Civics Practice Test — Quick Specs
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[540px] text-left text-sm">
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <th className="w-52 bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Official Blueprint
+                  </th>
+                  <td className="px-5 py-3 text-xs font-semibold text-slate-800">
+                    All 128 official USCIS Form M-1778 (2025) civics questions under Policy Alert PA-2025-24 (for Form N-400 filed on or after Oct 20, 2025)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Early-Stop Simulation
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Built-in 20-question randomized mock exam that stops immediately at 12 correct (PASS) or 9 incorrect (FAIL), plus full 128-question Study Mode and auto-saved Missed Bank
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Oral Audio &amp; Accessibility
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    One-click browser Web Speech Read Aloud (1.0× normal &amp; 0.85× slow speeds) for oral interview listening practice, Large Text (A+) toggle, and watermark-free Print Sheet
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Dynamic Officeholders
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Flags the 7 changing-answer items (President, Vice President, Speaker of the House, Chief Justice, Governor, U.S. Senators, U.S. Representative) to verify at uscis.gov before interview day
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Account, Ads &amp; Cost
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    $0 forever — no login, no email wall, no app download, and no pop-up ads (progress auto-saves locally in browser localStorage)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Last Verified
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    December 18, 2026 · Independent study tool (not affiliated with USCIS or DHS)
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* What Changed in Form M-1778 */}
         <section className="ex-card p-6 sm:p-8">

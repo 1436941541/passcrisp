@@ -11,14 +11,14 @@
 - [About PassCrisp](https://passcrisp.com/about): Methodology, public-domain blueprint sourcing, and editorial review policy.
 - [Changelog](https://passcrisp.com/changelog): Recent exam launches and blueprint updates.
 
-## State Real Estate License Practice Exams (6 Priority States)
-- [Florida Real Estate Exam Practice Test (FREC / DBPR)](https://passcrisp.com/real-estate/florida-practice-test)
-- [Texas Real Estate Exam Practice Test (TREC)](https://passcrisp.com/real-estate/texas-practice-test)
-- [California Real Estate Exam Practice Test (DRE)](https://passcrisp.com/real-estate/california-practice-test)
-- [New York Real Estate Exam Practice Test (NY DOS)](https://passcrisp.com/real-estate/new-york-practice-test)
-- [Georgia Real Estate Exam Practice Test (GREC / PSI)](https://passcrisp.com/real-estate/georgia-practice-test)
-- [North Carolina Real Estate Exam Practice Test (NCREC)](https://passcrisp.com/real-estate/north-carolina-practice-test)
+## State Real Estate License Practice Exams (6 Priority States — State-Law Only Drill, Statute Citations & Quick Specs)
+- [Florida Real Estate Exam Practice Test (FREC / DBPR)](https://passcrisp.com/real-estate/florida-practice-test): Chapter 475 & FREC Rule 61J2 state-law drill, 100-question 75% blueprint specs, and watermark-free print sheet.
+- [Texas Real Estate Exam Practice Test (TREC)](https://passcrisp.com/real-estate/texas-practice-test): Occupations Code Ch. 1101 & TREC Rules state-law drill, 80 National + 40 State blueprint specs, and watermark-free print sheet.
+- [California Real Estate Exam Practice Test (DRE)](https://passcrisp.com/real-estate/california-practice-test): CA DRE RE 425 & Business & Professions Code state-law drill, 150-question 70% blueprint specs, and watermark-free print sheet.
+- [New York Real Estate Exam Practice Test (NY DOS)](https://passcrisp.com/real-estate/new-york-practice-test): NY Real Property Law Art. 12-A state-law drill, 90-minute 77-hour curriculum specs (noting NY DOS does not publish official weights), and print sheet.
+- [Georgia Real Estate Exam Practice Test (GREC / PSI)](https://passcrisp.com/real-estate/georgia-practice-test): O.C.G.A. Title 43 Ch. 40 & BRRETA state-law drill, PSI blueprint specs, and watermark-free print sheet.
+- [North Carolina Real Estate Exam Practice Test (NCREC)](https://passcrisp.com/real-estate/north-carolina-practice-test): N.C.G.S. Ch. 93A & 21 NCAC 58A state-law drill, 80 National + 60 State 75% blueprint specs, and watermark-free print sheet.
 
 ## U.S. Citizenship Practice Tests
-- [USCIS 128-Question Civics Practice Test (Form M-1778)](https://passcrisp.com/us-citizenship/128-civics-questions-test)
-- [USCIS 65/20 Exemption Civics Practice Test (20 Starred Questions)](https://passcrisp.com/us-citizenship/65-20-exemption-practice-test)
+- [USCIS 128-Question Civics Practice Test (Form M-1778)](https://passcrisp.com/us-citizenship/128-civics-questions-test): All 128 official 2025 questions with 20-question 12-right / 9-wrong early-stop mock exam, browser Web Speech Read Aloud (1.0x/0.85x), Large Text, and watermark-free print sheet.
+- [USCIS 65/20 Exemption Civics Practice Test (20 Starred Questions)](https://passcrisp.com/us-citizenship/65-20-exemption-practice-test): All 20 starred 2025 Form M-1778 questions with default Large Text (A+), 0.85x slow Read Aloud audio, 10-question 6-right / 5-wrong early-stop mock, and 2025 Large-Print Sheet with Governor write-in lines.

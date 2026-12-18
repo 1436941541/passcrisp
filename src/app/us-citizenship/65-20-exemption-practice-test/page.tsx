@@ -39,6 +39,10 @@ const FAQS = [
     q: "Does age-related memory loss automatically waive the 65/20 civics test?",
     a: "No. Normal aging or forgetfulness alone does not waive the 10-question civics test. A full civics waiver requires Form N-648 certified by an MD, DO, or clinical psychologist for a qualifying medical or cognitive disability lasting 12+ months.",
   },
+  {
+    q: "Does PassCrisp provide a large-print 2025 65/20 study sheet and slow audio without login?",
+    a: "Yes. Unlike USCIS's legacy large-print PDF (which only covers the older 2008 test), PassCrisp enables Large Text (A+) by default, includes 0.85x slow browser Read Aloud for all 20 starred Form M-1778 questions, and offers a watermark-free Print Large-Print 2025 Sheet button with write-in lines for your Governor and state officials.",
+  },
 ];
 
 export default function Civics6520Page() {
@@ -90,7 +94,74 @@ export default function Civics6520Page() {
           questions={USCIS_65_20_QUESTIONS}
           passPercent={60}
           defaultMinutes={15}
+          enableAudio
+          defaultLargeText
+          oralInterview={{ drawCount: 10, passAt: 6, failAt: 5, label: "10-Q Early-Stop Exam" }}
+          printLabel="Print Large-Print 2025 Sheet"
         />
+
+        {/* Static HTML Quick Specs Table (SEO + ChatGPT GEO) */}
+        <section className="ex-card overflow-hidden">
+          <div className="border-b border-slate-200 bg-slate-50 px-5 py-4">
+            <h2 className="font-display text-xl font-bold text-fg">
+              USCIS 65/20 Senior Exemption Practice Test — Quick Specs
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[540px] text-left text-sm">
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <th className="w-52 bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Official 2025 List
+                  </th>
+                  <td className="px-5 py-3 text-xs font-semibold text-slate-800">
+                    All 20 starred (*) questions from the 2025 USCIS Form M-1778 civics bank (for N-400 filed on or after Oct 20, 2025)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Senior Accessibility
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Large Text (A+) enabled by default, built-in 0.85× slow &amp; 1.0× browser Read Aloud audio for every question and answer, and zero-login local progress saving
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    2025 Large-Print Sheet
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Free watermark-free Print Large-Print 2025 Sheet with write-in lines for your state Governor &amp; current officeholders (fills the gap where USCIS&apos;s legacy large-print PDF is still the 2008 version)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Official Cutoff Mode
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    10-question randomized exam that stops at 6 correct (PASS) or 5 incorrect (FAIL), matching the USCIS 65/20 oral test rule
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Account, App &amp; Cost
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    $0 forever — no account, no email gate, no app download required
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Last Verified
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    December 18, 2026 · Independent study tool (not affiliated with USCIS or DHS)
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* 65/20 vs 50/20 vs 55/15 vs N-648 Table */}
         <section className="ex-card overflow-hidden">
@@ -160,8 +231,18 @@ export default function Civics6520Page() {
         {/* Static 20-Question Study Sheet */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
-            All 20 Starred (*) 65/20 Practice Questions &amp; Answers
+            All 20 Starred (*) 65/20 Practice Questions &amp; Answers (2025 Large-Print Sheet)
           </h2>
+          <div className="mt-4 grid gap-3 rounded-xl border border-slate-200 bg-slate-50/80 p-4 text-xs text-slate-700 sm:grid-cols-2">
+            <div>
+              <p className="font-bold text-slate-900">Write-In Before Interview (Verify at uscis.gov):</p>
+              <p className="mt-1">My State&apos;s Governor: ___________________________</p>
+            </div>
+            <div>
+              <p className="font-bold text-slate-900">Federal Officeholders (Verify on Interview Day):</p>
+              <p className="mt-1">President / VP / House Speaker: ___________________</p>
+            </div>
+          </div>
           <div className="mt-5 space-y-4">
             {USCIS_65_20_QUESTIONS.map((q, i) => (
               <article key={q.id} className="border-b border-slate-100 pb-4 last:border-none last:pb-0">
