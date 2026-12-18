@@ -55,6 +55,10 @@ const MATH_FAQS = [
     q: "Do I need an account, and where is my quiz progress saved?",
     a: "No account, email, or file upload is required. Your answers, bookmarked questions, and Missed Bank are stored locally in your browser's localStorage so you can close the tab and resume later, or use the Printable Resources bar (1-Page Formula Sheet, 20-Q Worksheet + Answer Key, or Print My Missed Questions) anytime with zero email gate.",
   },
+  {
+    q: "Does PassCrisp include an explicit T-chart teaching mode and wrong-answer trap breakdown?",
+    a: "Yes. Unlike standard multiple-choice banks that only show the final equation, every question on PassCrisp lets you reveal the T-chart setup (top vs. bottom multiply/divide direction) before checking your answer and explains exactly which calculation error produces each wrong multiple-choice distractor—paired with a 1-page printable formula sheet on the same page.",
+  },
 ];
 
 const RELATED_EXAMS = [
@@ -128,6 +132,69 @@ export default function RealEstateMathPracticePage() {
 
         {/* M1. Interactive Math Engine + Calculator + Zero-Gate Print */}
         <RealEstateMathEngine />
+
+        {/* Static HTML Quick Specs Table (SEO + ChatGPT GEO) */}
+        <section className="ex-card overflow-hidden no-print">
+          <div className="border-b border-slate-200 bg-slate-50 px-5 py-4">
+            <h2 className="font-display text-xl font-bold text-fg">
+              Real Estate Math Practice Test — Quick Specs
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[540px] text-left text-sm">
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <th className="w-52 bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Question Bank &amp; Topics
+                  </th>
+                  <td className="px-5 py-3 text-xs font-semibold text-slate-800">
+                    40 verified real estate math questions across 7 core licensing-exam formula families (Commissions &amp; Splits, Seller Net-to-Gross, 360/365 Prorations, Property Tax &amp; Mills, LTV &amp; Points, Cap Rate &amp; GRM, Area &amp; Acreage)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    T-Chart &amp; Trap Teaching
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Explicit step-by-step T-chart setup toggle (multiply vs. divide direction) before revealing answers, plus distractor trap breakdowns explaining why common wrong choices occur
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Built-In Calculators
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    Exam-style Basic 4-Function Calculator with calculation tape, plus 4 interactive scratch-paper calculators (Commission, Proration 360/365, Cap Rate/GRM, Property Tax Mills)
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Printable Formula &amp; Sheets
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    All-in-one watermark-free printing with zero email gate: 1-Page Formula Cheat Sheet, 20-Question Practice Worksheet + Worked Answer Key, and personal Missed Questions sheet
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Account, Cost &amp; Storage
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    $0 forever — no login, no email wall, no paywall; progress &amp; Missed Bank auto-saved locally in browser localStorage
+                  </td>
+                </tr>
+                <tr>
+                  <th className="bg-slate-50/70 px-5 py-3 text-xs font-extrabold uppercase tracking-wide text-slate-600">
+                    Last Verified
+                  </th>
+                  <td className="px-5 py-3 text-xs text-slate-700">
+                    December 18, 2026 · Independent study tool (verify state-specific transfer taxes and rounding rules in your official state candidate handbook)
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* M2. Compact 3-Step How-to */}
         <section className="ex-card p-6 sm:p-7 no-print">
