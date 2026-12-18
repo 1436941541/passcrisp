@@ -7,6 +7,7 @@ export const dynamic = "force-static";
 const ROUTES = [
   "/real-estate",
   "/real-estate/math-practice-test",
+  "/real-estate/vocabulary-quiz",
   ...REAL_ESTATE_STATES.map((s) => `/real-estate/${s.slug}`),
   "/us-citizenship",
   "/us-citizenship/128-civics-questions-test",

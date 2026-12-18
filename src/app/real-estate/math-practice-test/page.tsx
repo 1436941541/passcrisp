@@ -65,6 +65,12 @@ const RELATED_EXAMS = [
     desc: "20 national scenario & law questions plus the 6-state official requirements table.",
   },
   {
+    href: "/real-estate/vocabulary-quiz",
+    badge: "VOCAB",
+    title: "Real Estate Vocabulary Quiz (200 Terms)",
+    desc: "50 scenario traps, Reverse Flashcards, Timed Match, Type Spelling & 12 confusing pairs.",
+  },
+  {
     href: "/real-estate/florida-practice-test",
     badge: "FL",
     title: "Florida Real Estate Practice Test",

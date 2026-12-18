@@ -165,6 +165,19 @@ export default function RealEstateHubPage() {
               Take the 40-Question Real Estate Math Practice Test <ArrowRight size={14} />
             </Link>
           </div>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+            <div>
+              <p className="text-sm font-extrabold text-fg">
+                Struggling with legal terminology &amp; confusing look-alike terms?
+              </p>
+              <p className="mt-0.5 text-xs text-slate-600">
+                Drill 200 national terms across 8 Pearson VUE domains with 50 Exam Scenario trap questions, Reverse Flashcards, Timed Match, and Type Spelling.
+              </p>
+            </div>
+            <Link href="/real-estate/vocabulary-quiz" className="ex-btn-secondary text-xs">
+              Open 200-Term Real Estate Vocabulary Quiz <ArrowRight size={14} />
+            </Link>
+          </div>
         </section>
 
         {/* Frequently Asked Questions */}

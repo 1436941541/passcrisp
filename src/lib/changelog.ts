@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-18",
+    version: "v1.4.0",
+    title: "Launched Free 200-Term Real Estate Vocabulary Quiz & 50 Exam Scenarios",
+    summary:
+      "Added /real-estate/vocabulary-quiz with 200 verified national terms across all 8 Pearson VUE content domains, 50 long-stem Exam Scenario trap questions with distractor diagnostics, Flashcards with Reverse Mode, Timed Match, Type Spelling, and watermark-free printable study sheets.",
+    href: "/real-estate/vocabulary-quiz",
+    linkLabel: "Open Real Estate Vocabulary Quiz →",
+    changes: [
+      "Unlocked all 5 study modes free with zero login: Quiz (Recall), Exam Scenario (50 Qs), Flashcards (+ Reverse Mode), Timed Match, and active Type Spelling.",
+      "Added a side-by-side 12 High-Trap Confusing Term Pairs reference matrix (Steering vs. Blockbusting vs. Redlining, Easement vs. Encroachment, Novation vs. Assignment, etc.) plus 3 clearly labeled post-August 2024 industry practice notes.",
+      "Added local Missed Bank persistence and watermark-free printing for the 12 Confusing Pairs sheet, active domain glossary, and personal Missed Terms list.",
+    ],
+  },
+  {
     date: "2026-12-17",
     version: "v1.3.0",
     title: "Launched Free 40-Question Real Estate Math Practice Test & Scratchpad Calculators",

@@ -176,6 +176,30 @@ export default function HomePage() {
                 Drill Math Free <ArrowRight size={13} />
               </span>
             </Link>
+            <Link
+              href="/real-estate/vocabulary-quiz"
+              className="ex-card ex-card-hover flex flex-col justify-between border-amber-200 bg-amber-50/40 p-4"
+            >
+              <div>
+                <div className="flex items-center justify-between">
+                  <span className="rounded-md bg-[#EA580C] px-2 py-0.5 font-mono text-xs font-bold text-white">
+                    VOCAB
+                  </span>
+                  <span className="font-mono text-[11px] font-semibold text-slate-500">
+                    200 Terms · 5 Modes
+                  </span>
+                </div>
+                <h3 className="mt-2.5 text-base font-extrabold text-fg">
+                  Real Estate Vocabulary Quiz
+                </h3>
+                <p className="mt-0.5 text-xs text-fg-muted">
+                  50 scenario traps, Reverse Flashcards, Match, Type &amp; clean print
+                </p>
+              </div>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
+                Drill Terms Free <ArrowRight size={13} />
+              </span>
+            </Link>
           </div>
         </section>
 
