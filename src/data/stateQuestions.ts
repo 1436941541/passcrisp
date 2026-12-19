@@ -1,3 +1,5 @@
+import { PA_STATE_QUESTIONS } from "./paQuestions";
+
 export interface QuizQuestion {
   id: string;
   topic: string;
@@ -1234,4 +1236,5 @@ export const STATE_QUESTIONS: Record<string, QuizQuestion[]> = {
       statuteRef: "NCREC / Pearson VUE NC Booklet",
     },
   ],
+  "pennsylvania-practice-test": PA_STATE_QUESTIONS,
 };

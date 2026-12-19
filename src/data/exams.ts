@@ -29,6 +29,10 @@ export interface StateExamSpec {
   examDayNote: string;
   stateSpecificQuestions: QuizQuestion[];
   faq: { q: string; a: string }[];
+  enableDomainFilter?: boolean;
+  hardNumbers?: { number: string; rule: string; statute: string }[];
+  recentUpdates?: { title: string; summary: string }[];
+  officialLinks?: { label: string; href: string }[];
 }
 
 export const REAL_ESTATE_STATES: StateExamSpec[] = [
@@ -335,6 +339,135 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       {
         q: "Does Designated Dual Agency eliminate firm-level dual agency in North Carolina?",
         a: "No. Even when different agents in the same firm are designated to represent buyer and seller, the firm itself remains a dual agent requiring informed written consent—and a BIC cannot be designated if a provisional broker under their supervision represents the other side.",
+      },
+    ],
+  },
+  {
+    slug: "pennsylvania-practice-test",
+    stateCode: "PA",
+    stateName: "Pennsylvania",
+    agency: "Pennsylvania State Real Estate Commission (BPOA / DOS)",
+    testingVendor: "Pearson VUE (not PSI)",
+    officialQuestions: "120 scored (+10–20 pretest)",
+    examFormat: "Two-Part Exam: 80 National (150m) + 40 State (60m), scored separately",
+    timeLimitLabel: "3.5 hrs (150m + 60m)",
+    passingScore: "75% each portion",
+    passPercentNum: 75,
+    examFee: "$52 combined",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Pennsylvania Real Estate Exam Practice Test",
+    seoDescription:
+      "Practice 48 Pennsylvania state-law real estate questions plus 20 national drills free with no signup. Aligned to PA Real Estate Commission & Pearson VUE.",
+    keywords: [
+      "pennsylvania real estate exam practice test",
+      "pennsylvania real estate exam practice test free",
+      "pa real estate exam practice test quizlet",
+      "pa real estate license practice test",
+      "pearson vue pa real estate exam practice test",
+    ],
+    enableDomainFilter: true,
+    topicWeights: [
+      { topic: "IV. Regulations Governing Activities of Licensees (11 Qs)", percent: 27.5 },
+      { topic: "III. Agency and Disclosure (10 Qs)", percent: 25 },
+      { topic: "II. Licensure & Qualifications (8 Qs)", percent: 20 },
+      { topic: "V. Miscellaneous: Disclosures, Contracts, PHRA & Leases (6 Qs)", percent: 15 },
+      { topic: "I. Real Estate Commission & Recovery Fund (5 Qs)", percent: 12.5 },
+    ],
+    highFailTopics: [
+      "Unscored pretest shock (40 vs. 50 questions): Pearson VUE embeds 5–10 unscored pretest items into the PA State portion (and 5–10 into National). Seeing 45–50 questions on the state screen is normal—treat every item as scored.",
+      "Written Consumer Notice timing (49 Pa. Code § 35.336): Must be delivered at the initial interview and covers 5 business relationships (Seller Agent, Buyer Agent, Dual Agent with written consent, Designated Agent where the supervising broker becomes a dual agent, and Transaction Licensee).",
+      "Real Estate Recovery Fund limits (63 P.S. §§ 455.802–803): $10 one-time initial fee; payouts capped at $20,000 per claim and $100,000 aggregate per licensee (excluding punitive damages, interest, and attorney fees), triggering automatic suspension until repaid.",
+      "Escrow deposit deadline & disputes (49 Pa. Code §§ 35.321, 35.324, 35.326): Deposit earnest money by end of the next business day after receipt; brokers cannot unilaterally release disputed escrow funds without mutual written consent or a court order.",
+      "Advertising & self-dealing disclosure (49 Pa. Code §§ 35.288, 35.304–35.305): Every ad must include the employing broker's business name and phone in equal prominence; licensees selling or leasing personal property without a broker must disclose licensed status in ads and prior to contract.",
+    ],
+    examDayNote:
+      "Pearson VUE—not PSI—administers the Pennsylvania Salesperson exam across 210 total minutes (150 min National + 60 min State). Both portions require a 75% scaled score independently; passing one part locks it in so you only retake the failed section. Booking both portions in one transaction costs $52 combined, whereas booking separately costs $52 National + $49 State ($101 total). Passing scores remain valid for 3 years to apply for licensure (initial DOS fees total $107 including the $10 Recovery Fund fee, plus $22 PATCH background check).",
+    officialLinks: [
+      {
+        label: "Pearson VUE Pennsylvania Real Estate Exams",
+        href: "https://www.pearsonvue.com/us/en/pa/realestate.html",
+      },
+      {
+        label: "PA State Real Estate Commission (BPOA / DOS)",
+        href: "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/real-estate-commission.html",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "75 hours (5 credits)",
+        rule: "Pre-licensing education required (age 18+, high school diploma/equivalent; JD or real estate degree may qualify for waiver)",
+        statute: "63 P.S. § 455.521; Pearson VUE 093900",
+      },
+      {
+        number: "$52 combined ($52 / $49)",
+        rule: "Pearson VUE exam fee when booked in one transaction; separate bookings cost $52 National + $49 State with no retroactive discount",
+        statute: "Pearson VUE Handbook 093900 (rev 10/2026)",
+      },
+      {
+        number: "$20,000 / $100,000",
+        rule: "Real Estate Recovery Fund payout caps per claim / aggregate per licensee ($10 one-time initial fee; excludes punitive damages & attorney fees)",
+        statute: "63 P.S. §§ 455.802–803",
+      },
+      {
+        number: "End of next business day",
+        rule: "Deadline for employing broker to deposit earnest money into a brokerage escrow account after receipt",
+        statute: "49 Pa. Code § 35.324",
+      },
+      {
+        number: "3 years",
+        rule: "Broker transaction record retention period AND passing exam score validity window to submit a license application",
+        statute: "49 Pa. Code § 35.286; Pearson VUE 093900",
+      },
+      {
+        number: "5 years",
+        rule: "Minimum wait before applying to reinstate a revoked license; also the inactive re-exam threshold and course-to-exam window",
+        statute: "63 P.S. § 455.501; Pearson VUE 093900",
+      },
+      {
+        number: "May 31 (even years)",
+        rule: "Biennial PA license renewal deadline ($96 renewal fee + 14 hours CE; first-time licensees exempt from CE on initial renewal)",
+        statute: "63 P.S. § 455.404a; 49 Pa. Code § 35.382",
+      },
+      {
+        number: "1 to 4 dwelling units",
+        rule: "Residential transfers covered by the Pennsylvania Real Estate Seller Disclosure Law (RESDL)",
+        statute: "68 Pa. C.S. Ch. 73",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "Act 52 of 2024 (Real Estate Wholesaling · Effective Jan 2025)",
+        summary:
+          "Signed July 8, 2024 (P.L. 545, No. 52). Brings 1–4 unit residential wholesaling under RELRA licensure, requires written wholesale disclosure, and grants consumers a 30-day cancellation right (or prior to conveyance, whichever comes first) with full refund within 10 business days.",
+      },
+      {
+        title: "Acts 64 & 67 of 2026 (Rental Parking & Application Fees · Reported Effective Dec 21, 2026)",
+        summary:
+          "Per Pennsylvania Association of Realtors (PAR) legislative updates, Act 64 requires leases to disclose parking availability and fees, while Act 67 ties rental application fees to reasonable actual processing costs.",
+      },
+      {
+        title: "Act 99 of 2026 (AI Advertising Disclosure) & Oct 2026 Telemarketer DNC Update",
+        summary:
+          "Reported by PAR for licensee marketing compliance (Telemarketer Registration Act update effective Oct 18, 2026; Act 99 reported effective Dec 21, 2026). Pearson VUE has not publicly confirmed whether these late-2026 enactments are live on the 03/2026 exam outline.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["pennsylvania-practice-test"],
+    faq: [
+      {
+        q: "Why did my Pennsylvania state real estate exam have 50 questions instead of 40?",
+        a: "Pearson VUE embeds 5 to 10 unscored pretest questions on the Pennsylvania state portion alongside the 40 scored questions (and 5–10 pretest items on the 80-question national portion). Because pretest items are unmarked, answer every question carefully and pace yourself for the full 60-minute state clock.",
+      },
+      {
+        q: "Is the Pennsylvania real estate exam administered by Pearson VUE or PSI?",
+        a: "Pearson VUE administers the Pennsylvania Salesperson and Broker exams on behalf of the PA State Real Estate Commission (BPOA / DOS). Do not buy PSI-branded prep packages that mislabel Pennsylvania as a PSI state.",
+      },
+      {
+        q: "Why does booking both portions together save money on the PA exam?",
+        a: "Pearson VUE charges $52 when you schedule the National and Pennsylvania State portions in a single combined transaction. If you book them in separate transactions, you pay $52 for National plus $49 for State ($101 total), and Pearson VUE does not refund the difference afterward.",
+      },
+      {
+        q: "Why do candidates warn against relying solely on Quizlet decks or ChatGPT for PA state law?",
+        a: "Crowd-sourced Quizlet sets and general AI chats often confuse Pennsylvania's RELRA rules with other states' statutes—misstating escrow deadlines, Recovery Fund caps, or agency roles. PassCrisp ties all 48 PA state-law questions directly to 63 P.S. and 49 Pa. Code citations and lets you filter by the 5 official state blueprint domains.",
       },
     ],
   },

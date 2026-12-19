@@ -36,6 +36,7 @@ const STATE_WEIGHT_SOURCE: Record<string, string> = {
   "new-york-practice-test": "Estimated from NY DOS 77-hour pre-licensing curriculum (NY DOS does not publish official exam percentage weights or numeric pass cutoff)",
   "georgia-practice-test": "GREC / PSI Georgia Real Estate Candidate Information Bulletin (National + GA State)",
   "north-carolina-practice-test": "NCREC / Pearson VUE Broker Examination Handbook (80 National + 60 State scored separately)",
+  "pennsylvania-practice-test": "PA State Real Estate Commission / Pearson VUE Content Outline 093901 (State outline 03/2026, 40 scored items across 5 domains)",
 };
 
 export default async function StateRealEstatePage({
@@ -119,6 +120,7 @@ export default async function StateRealEstatePage({
           stateOnlyCount={st.stateSpecificQuestions.length}
           stateOnlyLabel={`${st.stateCode} State-Law Only`}
           printLabel={`Print ${st.stateCode} Sheet`}
+          enableDomainFilter={st.enableDomainFilter}
         />
 
         {/* Static HTML Quick Specs Table (SEO + ChatGPT GEO) */}
@@ -177,7 +179,7 @@ export default async function StateRealEstatePage({
                   </th>
                   <td className="px-5 py-3 text-xs text-slate-700">
                     $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
-                    in browser) · Last verified December 18, 2026
+                    in browser) · Last verified {st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
                   </td>
                 </tr>
               </tbody>
@@ -218,7 +220,35 @@ export default async function StateRealEstatePage({
                 Real Estate Math Practice Test
               </Link>{" "}
               with step-by-step T-chart hints and printable worksheets.
+              {st.slug === "pennsylvania-practice-test" && (
+                <>
+                  {" "}
+                  Drilling legal terms? Open our{" "}
+                  <Link
+                    href="/real-estate/vocabulary-quiz"
+                    className="font-bold text-[#1D4ED8] hover:underline"
+                  >
+                    200-Term Real Estate Vocabulary Quiz
+                  </Link>
+                  .
+                </>
+              )}
             </p>
+            {st.officialLinks && st.officialLinks.length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-3 text-xs">
+                {st.officialLinks.map((ol) => (
+                  <a
+                    key={ol.href}
+                    href={ol.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#1D4ED8] hover:underline"
+                  >
+                    Official Source: {ol.label} ↗
+                  </a>
+                ))}
+              </div>
+            )}
             <p className="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">
               Independent study tool — PassCrisp is not affiliated with {st.agency} or {st.testingVendor}. Always confirm current fees and ID rules in your official candidate handbook before exam day.
             </p>
@@ -251,6 +281,46 @@ export default async function StateRealEstatePage({
           </div>
         </section>
 
+        {/* Optional State Hard-Number Statutory Cheat Sheet */}
+        {st.hardNumbers && st.hardNumbers.length > 0 && (
+          <section className="ex-card overflow-hidden">
+            <div className="border-b border-slate-200 bg-slate-50 px-5 py-4">
+              <h2 className="font-display text-xl font-bold text-fg">
+                {`${st.stateName} Real Estate Law Hard-Number Cheat Sheet`}
+              </h2>
+              <p className="mt-1 text-xs text-slate-600">
+                Statute-verified thresholds and deadlines to memorize before exam day (sourced from official statutes and candidate handbooks, not unverified crowd decks).
+              </p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[560px] text-left text-sm">
+                <thead className="border-b border-slate-200 bg-white text-xs font-extrabold uppercase text-slate-500">
+                  <tr>
+                    <th className="w-48 px-5 py-3">Key Figure</th>
+                    <th className="px-5 py-3">Statutory Rule / Threshold</th>
+                    <th className="w-56 px-5 py-3">Source Citation</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {st.hardNumbers.map((hn) => (
+                    <tr key={hn.number} className="hover:bg-slate-50">
+                      <td className="px-5 py-3 font-mono text-xs font-extrabold text-[#0F172A]">
+                        {hn.number}
+                      </td>
+                      <td className="px-5 py-3 text-xs leading-relaxed text-slate-700">
+                        {hn.rule}
+                      </td>
+                      <td className="px-5 py-3 font-mono text-[11px] text-slate-500">
+                        {hn.statute}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
         {/* Static HTML Sample Questions with Statute Explanations (SEO + GEO crawlable) */}
         <section className="ex-card p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-fg">
@@ -279,6 +349,29 @@ export default async function StateRealEstatePage({
             ))}
           </div>
         </section>
+
+        {/* Optional Recent Practice Updates (Beyond Current Exam Outline) */}
+        {st.recentUpdates && st.recentUpdates.length > 0 && (
+          <section className="ex-card p-6 sm:p-8">
+            <h2 className="font-display text-xl font-bold text-fg">
+              {`Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
+            </h2>
+            <p className="mt-1 text-xs text-slate-600">
+              Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms.
+            </p>
+            <div className="mt-4 space-y-3">
+              {st.recentUpdates.map((upd) => (
+                <div
+                  key={upd.title}
+                  className="rounded-xl border border-slate-200 bg-slate-50/70 p-4"
+                >
+                  <h3 className="text-xs font-extrabold text-fg">{upd.title}</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">{upd.summary}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* State-Specific FAQ */}
         <section className="ex-card p-6 sm:p-8">

@@ -81,6 +81,7 @@ export default function PracticeExamEngine({
   defaultLargeText = false,
   oralInterview,
   printLabel = "Print Study Sheet",
+  enableDomainFilter = false,
 }: {
   examId: string;
   examTitle: string;
@@ -93,8 +94,10 @@ export default function PracticeExamEngine({
   defaultLargeText?: boolean;
   oralInterview?: OralInterviewConfig;
   printLabel?: string;
+  enableDomainFilter?: boolean;
 }) {
   const [mode, setMode] = useState<"study" | "exam" | "missed" | "flagged" | "state">("study");
+  const [activeDomain, setActiveDomain] = useState<string | null>(null);
   const [pool, setPool] = useState<QuizQuestion[]>(questions);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -272,9 +275,11 @@ export default function PracticeExamEngine({
     nextPool: QuizQuestion[] = questions,
     nextMode: "study" | "exam" | "missed" | "flagged" | "state" = "study",
     clearAnswers = true,
+    nextDomain: string | null = null,
   ) => {
     stopSpeech();
     setMode(nextMode);
+    setActiveDomain(nextDomain);
     setPool(nextPool);
     setIdx(0);
     if (clearAnswers) setAnswers({});
@@ -336,6 +341,25 @@ export default function PracticeExamEngine({
     const m = Math.floor(sec / 60);
     const s = sec % 60;
     return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  };
+
+  const stateDomains = useMemo(() => {
+    if (!enableDomainFilter || stateOnlyCount <= 0) return [];
+    const counts = new Map<string, number>();
+    for (const q of questions.slice(0, stateOnlyCount)) {
+      counts.set(q.topic, (counts.get(q.topic) || 0) + 1);
+    }
+    return Array.from(counts.entries()).map(([topic, count]) => ({ topic, count }));
+  }, [enableDomainFilter, stateOnlyCount, questions]);
+
+  const selectDomain = (topic: string | null) => {
+    if (!topic) {
+      resetRound(questions, "study", false, null);
+      return;
+    }
+    const filtered = questions.slice(0, stateOnlyCount).filter((q) => q.topic === topic);
+    if (!filtered.length) return;
+    resetRound(filtered, "state", false, topic);
   };
 
   const showResult =
@@ -481,6 +505,40 @@ export default function PracticeExamEngine({
           )}
         </div>
       </div>
+
+      {/* Optional State Blueprint Domain Filter Row */}
+      {stateDomains.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5 border-b border-slate-200 bg-white px-4 py-2.5 sm:px-5 print:hidden">
+          <span className="mr-1 text-[11px] font-extrabold uppercase tracking-wide text-slate-500">
+            Filter State Domain:
+          </span>
+          <button
+            type="button"
+            onClick={() => selectDomain(null)}
+            className={`rounded-full px-2.5 py-1 text-[11px] font-bold transition-colors ${
+              activeDomain === null
+                ? "bg-[#0F172A] text-white"
+                : "border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100"
+            }`}
+          >
+            All ({questions.length})
+          </button>
+          {stateDomains.map((d) => (
+            <button
+              key={d.topic}
+              type="button"
+              onClick={() => selectDomain(d.topic)}
+              className={`rounded-full px-2.5 py-1 text-[11px] font-bold transition-colors ${
+                activeDomain === d.topic
+                  ? "bg-[#1D4ED8] text-white"
+                  : "border border-slate-200 bg-slate-50 text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+              }`}
+            >
+              {d.topic} ({d.count})
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Auto-save confirmation strip */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 bg-white px-5 py-2 text-[11px] font-semibold text-slate-500">

@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-19",
+    version: "v1.6.0",
+    title: "Launched Free Pennsylvania Real Estate Exam Practice Test (48 PA State-Law Qs)",
+    summary:
+      "Added /real-estate/pennsylvania-practice-test with 48 statute-cited PA state-law questions plus 20 national drills, 5-domain PA blueprint filtering, verified Pearson VUE 2026 specs ($52 combined fee, 210 min, 10–20 unscored pretest explanation), and a PA hard-number statutory cheat sheet.",
+    href: "/real-estate/pennsylvania-practice-test",
+    linkLabel: "Open Pennsylvania Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Pennsylvania state-law scenario questions aligned to the PA State Real Estate Commission / Pearson VUE 03/2026 outline (RELRA 63 P.S., 49 Pa. Code Ch. 35, RESDL 68 Pa. C.S. Ch. 73, PHRA, and Act 52 of 2024).",
+      "Added one-click 5-Domain PA Blueprint Filter capsules inside the simulator alongside PA State-Law Only (48), Timed Exam, auto-saved Missed Bank, and watermark-free Print PA Sheet.",
+      "Added a statute-verified 8-item PA Hard-Number Cheat Sheet plus a clearly labeled non-outline recent PA legislation watch box.",
+    ],
+  },
+  {
     date: "2026-12-18",
     version: "v1.5.0",
     title: "Upgraded 6 State Real Estate Exams & USCIS 128 / 65-20 Simulators",
