@@ -1,4 +1,5 @@
 import { PA_STATE_QUESTIONS } from "./paQuestions";
+import { OH_STATE_QUESTIONS } from "./ohQuestions";
 
 export interface QuizQuestion {
   id: string;
@@ -1237,4 +1238,5 @@ export const STATE_QUESTIONS: Record<string, QuizQuestion[]> = {
     },
   ],
   "pennsylvania-practice-test": PA_STATE_QUESTIONS,
+  "ohio-practice-test": OH_STATE_QUESTIONS,
 };

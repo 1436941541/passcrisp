@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-20",
+    version: "v1.7.0",
+    title: "Launched Free Ohio Real Estate Exam Practice Test (48 OH State-Law Qs & HB 238)",
+    summary:
+      "Added /real-estate/ohio-practice-test with 48 statute-cited Ohio state-law questions plus 20 national drills, 4-domain ODRE/PSI blueprint filtering, HB 238 100-hour pre-licensing & Broker reform updates, ODRE online retake workflow guidance, and an 8-item Ohio hard-number statutory cheat sheet.",
+    href: "/real-estate/ohio-practice-test",
+    linkLabel: "Open Ohio Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Ohio state-law scenario questions aligned to the 4 official ODRE/PSI state domains (License Law & Commission Rules 16/40, Brokerage Relationships & Agency 14/40, Licensing Requirements 6/40, State Governance 4/40) citing ORC Ch. 4735, ORC § 4112.02(H), ORC § 5302.30, and OAC 1301:5.",
+      "Added HB 238 (effective April 9, 2025) statutory updates correcting outdated 120-hour salesperson rules to 100 hours and detailing Ohio Broker licensing changes (eliminated 90-college-credit mandate, 75+40 exam at 75% pass).",
+      "Added an 8-item Ohio Hard-Number Statutory Cheat Sheet (Recovery Fund $40k/$250k/$10, 9 Fair Housing classes, 3-business-day/30-day disclosure rescission cutoff, 3-year record retention, 20h post-licensing & 30h CE) plus one-click 4-domain filters and watermark-free Print OH Sheet.",
+    ],
+  },
+  {
     date: "2026-12-19",
     version: "v1.6.0",
     title: "Launched Free Pennsylvania Real Estate Exam Practice Test (48 PA State-Law Qs)",

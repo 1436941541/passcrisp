@@ -37,6 +37,7 @@ const STATE_WEIGHT_SOURCE: Record<string, string> = {
   "georgia-practice-test": "GREC / PSI Georgia Real Estate Candidate Information Bulletin (National + GA State)",
   "north-carolina-practice-test": "NCREC / Pearson VUE Broker Examination Handbook (80 National + 60 State scored separately)",
   "pennsylvania-practice-test": "PA State Real Estate Commission / Pearson VUE Content Outline 093901 (State outline 03/2026, 40 scored items across 5 domains)",
+  "ohio-practice-test": "ODRE / PSI Ohio Real Estate Salesperson Examination Content Outline (40 scored state items across 4 domains)",
 };
 
 export default async function StateRealEstatePage({
@@ -179,7 +180,7 @@ export default async function StateRealEstatePage({
                   </th>
                   <td className="px-5 py-3 text-xs text-slate-700">
                     $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
-                    in browser) · Last verified {st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
+                    in browser) · Last verified {st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
                   </td>
                 </tr>
               </tbody>
@@ -220,7 +221,7 @@ export default async function StateRealEstatePage({
                 Real Estate Math Practice Test
               </Link>{" "}
               with step-by-step T-chart hints and printable worksheets.
-              {st.slug === "pennsylvania-practice-test" && (
+              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test") && (
                 <>
                   {" "}
                   Drilling legal terms? Open our{" "}
@@ -350,14 +351,18 @@ export default async function StateRealEstatePage({
           </div>
         </section>
 
-        {/* Optional Recent Practice Updates (Beyond Current Exam Outline) */}
+        {/* Optional Recent Practice Updates */}
         {st.recentUpdates && st.recentUpdates.length > 0 && (
           <section className="ex-card p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-fg">
-              {`Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
+              {st.slug === "ohio-practice-test"
+                ? "HB 238 (Effective April 9, 2025) & Recent Ohio Licensing Updates"
+                : `Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
             </h2>
             <p className="mt-1 text-xs text-slate-600">
-              Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms.
+              {st.slug === "ohio-practice-test"
+                ? "Key Ohio statutory and exam-process updates verified against ORC Chapter 4735 and ODRE guidance so you do not study outdated 120-hour rules."
+                : "Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms."}
             </p>
             <div className="mt-4 space-y-3">
               {st.recentUpdates.map((upd) => (

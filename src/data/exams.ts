@@ -471,6 +471,134 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "ohio-practice-test",
+    stateCode: "OH",
+    stateName: "Ohio",
+    agency: "Ohio Division of Real Estate and Professional Licensing (ODRE)",
+    testingVendor: "PSI Services",
+    officialQuestions: "120 scored (+ pretest)",
+    examFormat: "Two-Part Exam: 80 National (120m) + 40 State (60m), scored separately",
+    timeLimitLabel: "3 hrs (120m + 60m)",
+    passingScore: "70% each portion",
+    passPercentNum: 70,
+    examFee: "$81 ODRE app (+ PSI)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Ohio Real Estate Exam Practice Test",
+    seoDescription:
+      "Practice 48 Ohio state-law real estate questions (ORC 4735 & HB 238) plus 20 national drills free with no signup. Aligned to ODRE & PSI blueprints.",
+    keywords: [
+      "ohio real estate exam practice test",
+      "ohio real estate exam practice test free",
+      "ohio real estate license practice test",
+      "ohio real estate exam practice questions",
+      "ohio real estate broker exam practice test",
+    ],
+    enableDomainFilter: true,
+    topicWeights: [
+      { topic: "III. License Law & Rules of the Commission (16 Qs)", percent: 40 },
+      { topic: "IV. Brokerage Relationships & Agency Law (14 Qs)", percent: 35 },
+      { topic: "II. Licensing Requirements (6 Qs)", percent: 15 },
+      { topic: "I. State Governance of the Real Estate Profession (4 Qs)", percent: 10 },
+    ],
+    highFailTopics: [
+      "HB 238 100-hour pre-licensing rule (ORC § 4735.09, effective April 9, 2025): Outdated guides still quote 120 hours. Salesperson education is now 100 hours—Principles (40h), Ohio Law (40h), Finance (10h, down from 20h), and Appraisal (10h, down from 20h)—at an associate-degree or higher institution.",
+      "Written agency agreement vs. Agency Disclosure Statement (ORC §§ 4735.55–4735.58): Written agency agreements are required before marketing/showing a residential listing or submitting a buyer offer (or residential lease > 18 months). The separate Agency Disclosure Statement has strict transaction delivery timing (prior to presenting a written offer to the seller).",
+      "Real Estate Recovery Fund limits (ORC § 4735.12): Aggregate liability is capped at $40,000 per licensee (no separate per-transaction cap; claims prorate if combined judgments exceed $40,000). If the July 1 balance drops below $250,000, ODRE levies up to $10/license year at renewal.",
+      "Ohio Fair Housing adds 2 protected classes (ORC § 4112.02(H)): Beyond the 7 federal classes, Ohio explicitly protects ancestry and military status (9 protected classes total), enforced by the Ohio Civil Rights Commission (OCRC).",
+      "Residential Property Disclosure rescission cutoff (ORC § 5302.30): If a seller delivers the form or an amendment after contract signing, the buyer's 3-business-day written rescission right expires at the earliest of closing, 30 days after seller acceptance, or 3 business days after receipt.",
+    ],
+    examDayNote:
+      "PSI Services administers the Ohio Salesperson exam across 180 total minutes (120 min for 80 scored National questions + 60 min for 40 scored Ohio State questions). You must earn at least 70% on each portion separately (56/80 National and 28/40 State); PSI may also include unmarked unscored pretest or warm-up items. Passing scores stay valid during your 12-month eligibility window from the initial PSI Bulletin label date. If you fail only one portion, you cannot book the retake directly on PSI first—you must submit an online Retake Application and fee to ODRE and wait for ODRE to re-authorize PSI. Confirm current PSI exam fees, ID rules, and calculator policies in the official ODRE / PSI Candidate Information Bulletin before test day.",
+    officialLinks: [
+      {
+        label: "ODRE / PSI Candidate Information Bulletin",
+        href: "https://com.ohio.gov/divisions-and-programs/real-estate-and-professional-licensing/salespersons-and-brokers/guides-and-resources/salesperson-and-broker-candidate-information-bulletin",
+      },
+      {
+        label: "Ohio Revised Code Chapter 4735",
+        href: "https://codes.ohio.gov/ohio-revised-code/chapter-4735",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "100 hours (HB 238)",
+        rule: "Salesperson pre-licensing education effective April 9, 2025: Principles (40h), Ohio Law (40h), Finance (10h), Appraisal (10h) at an associate-degree+ institution",
+        statute: "ORC § 4735.09 (HB 238)",
+      },
+      {
+        number: "5 members",
+        rule: "Ohio Real Estate Commission composition (appointed by the Governor with Ohio Senate advice and consent)",
+        statute: "ORC § 4735.03",
+      },
+      {
+        number: "$40,000 / $250,000",
+        rule: "Real Estate Recovery Fund aggregate cap per licensee ($40,000) and July 1 minimum balance ($250,000; up to $10/yr renewal assessment if below)",
+        statute: "ORC § 4735.12",
+      },
+      {
+        number: "9 protected classes",
+        rule: "Ohio Fair Housing protected classes: the 7 federal classes plus ancestry and military status (enforced by OCRC)",
+        statute: "ORC § 4112.02(H)",
+      },
+      {
+        number: "3 business days / 30 days",
+        rule: "Buyer's statutory rescission window for a late or amended Residential Property Disclosure Form (expires at earliest of closing, 30 days post-acceptance, or 3 business days post-receipt)",
+        statute: "ORC § 5302.30",
+      },
+      {
+        number: "3 years",
+        rule: "Minimum brokerage retention period for listings, offers, earnest money receipts, trust account ledgers, and closing records",
+        statute: "ORC § 4735.18(A)(24); OAC 1301:5-5-09",
+      },
+      {
+        number: "20 hrs / 30 hrs CE",
+        rule: "20 hours Post-Licensing due within 12 months of licensure; 30 hours CE every 3 years by birthday (incl. 3h Core Law, 3h Civil Rights, 3h Ethics)",
+        statute: "ORC § 4735.141; ODRE",
+      },
+      {
+        number: "2 yrs + 20 transactions",
+        rule: "Ohio Broker experience minimum within past 5 years (plus four 30-hour business courses; HB 238 eliminated the 90-college-credit mandate; $135 ODRE application fee)",
+        statute: "ORC § 4735.07 (HB 238)",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "HB 238 Salesperson Pre-Licensing Cut: 120 Hours → 100 Hours (Effective April 9, 2025)",
+        summary:
+          "Amended ORC § 4735.09 to reduce Real Estate Finance and Appraisal from 20 hours each to 10 hours each while keeping Principles & Practices (40h) and Ohio Real Estate Law (40h) unchanged. Earlier 20-hour courses completed within the 10-year validity window remain accepted.",
+      },
+      {
+        title: "HB 238 Broker Licensing Reform & Exam Structure (75 National + 40 State, 75% Pass)",
+        summary:
+          "Eliminated Ohio's prior 90-college-credit mandate for broker applicants. Applicants still complete four 30-hour business courses (Financial Management, Business Law, HR/Personnel Management, Business Economics), hold 2 years active salesperson experience within the past 5 years, and verify 20 closed transactions (qualifying 1+ year leases count as 0.5 each).",
+      },
+      {
+        title: "ODRE Online Retake Workflow & 12-Month Eligibility Window",
+        summary:
+          "Candidates have 12 months from their initial PSI Candidate Information Bulletin label date to pass both portions. Passing one portion locks it in for that window, but retaking a failed portion requires submitting an online Retake Application to ODRE before PSI allows re-scheduling.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["ohio-practice-test"],
+    faq: [
+      {
+        q: "Did Ohio reduce its real estate pre-licensing requirement from 120 hours to 100 hours?",
+        a: "Yes. Under House Bill 238 (effective April 9, 2025, amending ORC § 4735.09), Ohio cut salesperson pre-licensing from 120 hours to 100 hours by reducing Real Estate Finance and Appraisal from 20 hours each to 10 hours each (Principles & Practices and Ohio Law remain 40 hours each). Many older online guides still cite the outdated 120-hour rule.",
+      },
+      {
+        q: "If I pass the National portion but fail the Ohio State portion, can I reschedule directly on PSI?",
+        a: "No. While your passing National score stays valid within your 12-month eligibility window, you cannot book the State retake directly through PSI first. You must submit an online Retake Application and fee to ODRE (paper applications are not accepted) and wait for ODRE to notify PSI before scheduling.",
+      },
+      {
+        q: "How does the Ohio Real Estate Broker exam differ from the Salesperson exam?",
+        a: "The Ohio Salesperson exam has 80 scored National + 40 scored State questions with a 70% passing score on each portion ($81 ODRE application fee). The Ohio Broker exam has 75 scored National + 40 scored State questions requiring 75% on each portion ($135 ODRE application fee), plus 2 years active experience within the past 5 years, 20 closed transactions, and four 30-hour business courses (HB 238 removed the old 90-college-credit mandate).",
+      },
+      {
+        q: "Why do candidates pass the National exam yet fail the 40-question Ohio State portion?",
+        a: "Generic national prep decks miss Ohio-specific statutory mechanics—especially License Law & Rules (16/40 items) and Brokerage Relationships / Agency Law (14/40 items), which together make up 75% of the state score. Click 'OH State-Law Only (48)' above and use the 4-domain blueprint capsules to drill ORC Chapter 4735, ORC § 4112.02(H), ORC § 5302.30, and OAC 1301:5 directly.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
