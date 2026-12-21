@@ -7,6 +7,7 @@ export const IS_PREVIEW_HOST = SITE_URL !== CANONICAL_ORIGIN;
 export const SITE_NAME = "PassCrisp";
 export const SITE_NAME_EN = "PassCrisp";
 export const SITE_LANG = "en";
+export const CONTACT_EMAIL = "hello@passcrisp.com";
 
 export const SITE_DESCRIPTION =
   "Free, no-signup U.S. license and certification practice exams with official exam blueprints, timed simulations, and statute-backed answer explanations. Start practicing Real Estate and 2025/2026 U.S. Citizenship tests instantly.";
