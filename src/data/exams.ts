@@ -599,6 +599,133 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "washington-practice-test",
+    stateCode: "WA",
+    stateName: "Washington",
+    agency: "Washington State Department of Licensing (WA DOL)",
+    testingVendor: "PSI Services",
+    officialQuestions: "130 scored (+ pretest)",
+    examFormat: "Two-Part Broker Exam: 100 National + 30 WA State, scored separately",
+    timeLimitLabel: "3.5–4 hrs (confirm PSI CIB)",
+    passingScore: "70 scaled each",
+    passPercentNum: 70,
+    examFee: "$210 exam / $233 lic",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Washington Real Estate Exam Practice Test",
+    seoDescription:
+      "Practice 48 Washington state-law real estate questions (SB 5191, Form 17, REET) plus 20 national drills free with no signup. Aligned to WA DOL & PSI specs.",
+    keywords: [
+      "washington real estate exam practice test",
+      "wa real estate exam practice test",
+      "washington real estate license practice test",
+      "washington real estate exam practice questions",
+      "real estate license wa practice test",
+    ],
+    enableDomainFilter: true,
+    topicWeights: [
+      { topic: "I. Statutes & Rules Governing Licensee Activity", percent: 43 },
+      { topic: "II. Licensing Requirements", percent: 27 },
+      { topic: "III. General Rules (REET, Community Property & Supervision)", percent: 15 },
+      { topic: "IV. Brokerage Relationships & Agency (SB 5191 / RCW 18.86)", percent: 15 },
+    ],
+    highFailTopics: [
+      "SB 5191 agency law overhaul (RCW 18.86, effective Jan 1, 2024): Written Brokerage Services Agreements are required for buyers as well as sellers (60-day default if unspecified); 'dual agent' is renamed 'limited dual agent' requiring separately initialed consent; and RCW 18.86.110 makes broker duties strictly statutory, NOT common-law fiduciary.",
+      "Banking Day vs. Business Day traps (WAC 308-124E-105 & 308-124C): Cash earnest money has NO delayed-deposit exception and must be deposited by the next banking day (excluding weekends/holidays), whereas transaction contracts go to the designated/managing broker within 2 business days and new-broker (<2 yrs) files require supervisory review within 5 business days.",
+      "Form 17 Seller Disclosure misconceptions (RCW 64.06): Listing a home 'as-is' does NOT waive Form 17; the seller has 5 business days after mutual acceptance to deliver it, the buyer has 3 business days to rescind in writing (silence = acceptance), and disclosures reflect actual knowledge only—never a warranty.",
+      "Graduated WA REET math & 2027 threshold shift (RCW 82.45.060): State REET is marginal/tiered (1.10% / 1.28% / 2.75% / 3.00%), NOT a flat cliff rate on the entire price, and real estate is exempt from WA's 7% capital gains tax. Agricultural and timberland pay a flat 1.28%.",
+      "Entry-level 'Broker' terminology & 90-hour first renewal CE (WAC 308-124A-785): Washington has no 'salesperson' license—entry level is Broker (90h pre-licensing), and your first 2-year renewal requires 90 hours of CE (dropping to 30 hours for subsequent renewals), which older blogs frequently misstate as 30 hours.",
+    ],
+    examDayNote:
+      "PSI Services administers the Washington Real Estate Broker exam with 100 scored National questions and 30 scored Washington State questions (plus unmarked unscored pretest items). You must achieve a scaled score of at least 70 independently on EACH portion (75 each for Managing Broker)—an average of 70 across both parts does not pass. Under WAC 308-124A-760 and WA DOL rules, passing one portion stays valid for 6 months (no extensions) to pass the other; pre-licensing course completion is valid for 2 years; and passing both portions gives you 1 year to apply for licensure (fingerprints via IdentoGo are taken after passing). Because prep guides conflict on total testing time (210 min / 3.5 hrs vs. 240 min / 4 hrs split 150m + 90m), confirm the exact current timing, ID rules (2 unexpired signed IDs, 1 with photo), and $210 exam fee in your PSI Candidate Information Bulletin before exam day.",
+    officialLinks: [
+      {
+        label: "WA DOL Broker Exam Official Page",
+        href: "https://dol.wa.gov/professional-licenses/real-estate-brokers/exam-real-estate-brokers",
+      },
+      {
+        label: "RCW Chapter 18.86 (SB 5191 Agency Law)",
+        href: "https://app.leg.wa.gov/rcw/default.aspx?cite=18.86",
+      },
+      {
+        label: "WA DOR Real Estate Excise Tax (REET)",
+        href: "https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "Next banking day",
+        rule: "Deadline to deposit earnest money / trust funds into the firm's trust bank account (excludes weekends & legal holidays; cash has no delayed-deposit exception)",
+        statute: "WAC 308-124E-105",
+      },
+      {
+        number: "2 / 5 business days",
+        rule: "Affiliated brokers deliver contracts to the designated/managing broker within 2 business days of mutual acceptance; brokers licensed < 2 years require supervisory review within 5 business days",
+        statute: "WAC 308-124C-140; WAC 308-124C-125",
+      },
+      {
+        number: "5 / 3 business days",
+        rule: "Form 17 Seller Disclosure delivery within 5 business days after mutual acceptance; buyer has 3 business days from delivery to rescind via separately signed written notice",
+        statute: "RCW 64.06.030",
+      },
+      {
+        number: "$10,000 pooled trust",
+        rule: "Sales trust funds of $10,000 or less must be held in a pooled interest-bearing housing trust fund account (net interest to the state); funds > $10,000 require written disclosure of separate-account option",
+        statute: "RCW 18.85.285; WAC 308-124E-110",
+      },
+      {
+        number: "3 years",
+        rule: "Minimum retention period for brokerage transaction folders, brokerage service agreements, and monthly three-way trust reconciliations for WA DOL inspection",
+        statute: "WAC 308-124C-110",
+      },
+      {
+        number: "60-day default",
+        rule: "Statutory default term for a written buyer Brokerage Services Agreement under SB 5191 if no custom expiration date is specified",
+        statute: "RCW 18.86.020",
+      },
+      {
+        number: "6 mos / 1 yr / 2 yrs",
+        rule: "6 months to pass the remaining exam portion (no extensions); 1 year after passing both portions to apply for licensure; 2-year validity for 90-hour pre-licensing education",
+        statute: "WAC 308-124A-760; WA DOL",
+      },
+      {
+        number: "90h / 30h CE",
+        rule: "Broker licenses renew every 2 years: 90 hours of CE required for the FIRST active renewal, dropping to 30 hours for each subsequent renewal ($233 on-time; $273 late)",
+        statute: "WAC 308-124A-785; RCW 18.85.211",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "SB 5191 Agency Law Reforms — RCW Chapter 18.86 (Effective January 1, 2024)",
+        summary:
+          "Enacted as Chapter 318, Laws of 2023, SB 5191 mandates written Brokerage Services Agreements for buyers as soon as reasonably practical (60-day default if unspecified), renames 'dual agent' to 'limited dual agent' requiring separately initialed consent under RCW 18.86.020(2)(b)(iv), replaces the agency pamphlet with 'Real Estate Brokerage in Washington,' and requires written disclosure of firm-to-firm compensation offers.",
+      },
+      {
+        title: "2027 Washington State REET Threshold Adjustment — RCW 82.45.060 (Effective January 1, 2027)",
+        summary:
+          "Under WA DOR's statutory 4-year inflation adjustment, graduated state REET brackets shift on January 1, 2027: 1.10% up to $551,000 (up from $525,000 through Dec 31, 2026), 1.28% from $551,000.01–$1,551,000 (was $1,525,000), 2.75% from $1,551,000.01–$3,051,000 (was $3,025,000), and 3.00% above $3,051,000. Because PSI has not publicly announced the exact date live exam forms switch to 2027 thresholds, candidates testing around the transition should know both sets of figures.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["washington-practice-test"],
+    faq: [
+      {
+        q: "Does the $29.99 PSI Online Store Washington Broker Practice Test include Washington state-law questions?",
+        a: "No. Despite its title, the PSI Online Store's Washington Real Estate Broker Practice Test covers only the National portion and contains zero Washington state-law questions. Use 'WA State-Law Only (48)' above to drill RCW 18.85, RCW 18.86 (SB 5191), Form 17, trust account deadlines, and REET directly for $0.",
+      },
+      {
+        q: "How does Washington's 6-month retake rule work if I pass one portion and fail the other?",
+        a: "Under WAC 308-124A-760, you must score at least 70 scaled independently on both National (100 Qs) and State (30 Qs). If you pass one part, you have exactly 6 months—with no extensions—to pass the other part, paying $210 per retake. If 6 months elapse without passing the second part, your passing score expires and you must retake both portions.",
+      },
+      {
+        q: "What changed under Washington SB 5191 (RCW 18.86) that shows up on the state exam?",
+        a: "Effective January 1, 2024, SB 5191 requires written Brokerage Services Agreements for buyers (not just sellers), renames dual agency to 'limited dual agent' with separately initialed consent, introduces the 'Real Estate Brokerage in Washington' pamphlet, and reinforces that WA broker duties are statutory rather than common-law fiduciary.",
+      },
+      {
+        q: "What is the difference between a Washington Broker and Managing Broker license?",
+        a: "Washington does not issue a 'salesperson' license. The entry-level license is a Real Estate Broker (90 hours pre-licensing, 70 scaled passing score on each portion, practicing under a Managing Broker's supervision). A Managing Broker holds supervisory authority over a firm or branch office and must earn a 75 scaled score on each portion of the Managing Broker exam ($330 license fee vs. $233 for Broker).",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(

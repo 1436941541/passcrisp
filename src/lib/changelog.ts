@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-21",
+    version: "v1.8.0",
+    title: "Launched Free Washington Real Estate Exam Practice Test (48 WA State-Law Qs, SB 5191 & 2027 REET)",
+    summary:
+      "Added /real-estate/washington-practice-test with 48 statute-cited Washington state-law questions plus 20 national drills, 4-domain WA state filtering, SB 5191 agency law (RCW 18.86) and 2027-01-01 REET threshold updates, PSI store national-only warning, and an 8-item Washington hard-number statutory cheat sheet.",
+    href: "/real-estate/washington-practice-test",
+    linkLabel: "Open Washington Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Washington state-law scenario questions aligned to the 4 WA DOL / PSI state content areas (Licensee Activity & Trust Accounts, Licensing Requirements, General Rules & WA REET, Brokerage Relationships & Agency) citing RCW 18.85, RCW 18.86 (SB 5191), RCW 64.06 (Form 17), RCW 82.45 (REET), and WAC 308-124A/C/E.",
+      "Added SB 5191 (effective Jan 1, 2024) agency reforms and WA Department of Revenue's Jan 1, 2027 graduated REET threshold adjustment ($525k→$551k, $1.525M→$1.551M, $3.025M→$3.051M) so candidates master both 2026 and 2027 brackets.",
+      "Added an 8-item Washington Hard-Number Statutory Cheat Sheet (Next Banking Day vs. 2/5 Business Days, Form 17 5/3 Business Days, $10,000 pooled housing trust fund, 3-year records, 60-day buyer agreement default, 6-month retake window, and 90h first-renewal CE) plus one-click 4-domain filters and watermark-free Print WA Sheet.",
+    ],
+  },
+  {
     date: "2026-12-20",
     version: "v1.7.0",
     title: "Launched Free Ohio Real Estate Exam Practice Test (48 OH State-Law Qs & HB 238)",
