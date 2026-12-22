@@ -39,6 +39,7 @@ const STATE_WEIGHT_SOURCE: Record<string, string> = {
   "pennsylvania-practice-test": "PA State Real Estate Commission / Pearson VUE Content Outline 093901 (State outline 03/2026, 40 scored items across 5 domains)",
   "ohio-practice-test": "ODRE / PSI Ohio Real Estate Salesperson Examination Content Outline (40 scored state items across 4 domains)",
   "washington-practice-test": "WA DOL / PSI Broker State Examination Content Areas (30 scored state items; approximate weights—confirm latest percentages in your PSI CIB)",
+  "illinois-practice-test": "IDFPR / PSI Illinois Real Estate Candidate Information Booklet (June 24, 2026; 40 scored state items across 4 domains)",
 };
 
 export default async function StateRealEstatePage({
@@ -181,7 +182,7 @@ export default async function StateRealEstatePage({
                   </th>
                   <td className="px-5 py-3 text-xs text-slate-700">
                     $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
-                    in browser) · Last verified {st.slug === "washington-practice-test" ? "December 21, 2026" : st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
+                    in browser) · Last verified {st.slug === "illinois-practice-test" ? "December 22, 2026" : st.slug === "washington-practice-test" ? "December 21, 2026" : st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
                   </td>
                 </tr>
               </tbody>
@@ -222,7 +223,7 @@ export default async function StateRealEstatePage({
                 Real Estate Math Practice Test
               </Link>{" "}
               with step-by-step T-chart hints and printable worksheets.
-              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test" || st.slug === "washington-practice-test") && (
+              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test" || st.slug === "washington-practice-test" || st.slug === "illinois-practice-test") && (
                 <>
                   {" "}
                   Drilling legal terms? Open our{" "}
@@ -356,14 +357,18 @@ export default async function StateRealEstatePage({
         {st.recentUpdates && st.recentUpdates.length > 0 && (
           <section className="ex-card p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-fg">
-              {st.slug === "washington-practice-test"
+              {st.slug === "illinois-practice-test"
+                ? "2025–2026 Illinois Licensing, Fee & PSI Rule Updates"
+                : st.slug === "washington-practice-test"
                 ? "SB 5191 Agency Law (2024) & 2027 Washington REET Threshold Updates"
                 : st.slug === "ohio-practice-test"
                 ? "HB 238 (Effective April 9, 2025) & Recent Ohio Licensing Updates"
                 : `Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
             </h2>
             <p className="mt-1 text-xs text-slate-600">
-              {st.slug === "washington-practice-test"
+              {st.slug === "illinois-practice-test"
+                ? "Key Illinois statutory, fee, and exam-process updates verified against 68 Ill. Adm. Code 1450.130, IDFPR DRE guidance, and the June 24, 2026 PSI Candidate Information Booklet."
+                : st.slug === "washington-practice-test"
                 ? "Key Washington statutory and tax updates verified against RCW Chapter 18.86 (SB 5191) and WA Department of Revenue (REET) guidance. Always confirm exact live exam-form cutovers in your PSI Candidate Information Bulletin."
                 : st.slug === "ohio-practice-test"
                 ? "Key Ohio statutory and exam-process updates verified against ORC Chapter 4735 and ODRE guidance so you do not study outdated 120-hour rules."

@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-22",
+    version: "v1.9.0",
+    title: "Launched Free Illinois Real Estate Exam Practice Test (48 IL State-Law Qs & 2026 IDFPR/PSI Rules)",
+    summary:
+      "Added /real-estate/illinois-practice-test with 48 statute-cited Illinois state-law questions plus 20 national drills, 4-domain 6/24/2026 PSI blueprint filtering, $150 fee & 2026 Endorsement updates, PSI $15 national-only warning, and an 8-item Illinois hard-number statutory cheat sheet.",
+    href: "/real-estate/illinois-practice-test",
+    linkLabel: "Open Illinois Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Illinois state-law scenario questions aligned to the June 24, 2026 PSI Illinois Broker outline (License Act 40%, Additional IL Laws 25%, Disclosures & Agency 25%, Licensing Requirements 10%) citing 225 ILCS 454, 68 Ill. Adm. Code 1450, 765 ILCS 77, 775 ILCS 5, 420 ILCS 46, and 35 ILCS 200/31-10.",
+      "Added verified 2025–2026 Illinois updates correcting outdated $121/$125 fee guides to $150 initial Broker application (68 Ill. Adm. Code 1450.130, eff. July 7, 2025), noting IDFPR's Jan 1, 2026 switch from Reciprocity to Endorsement, and clarifying PSI's 70% National (= scaled 75) / 75% State independent scoring across 240 minutes.",
+      "Added an 8-item Illinois Hard-Number Statutory Cheat Sheet (next-business-day escrow deposit, $0.50/$500 state transfer tax, 1–4 unit disclosure, 4-attempt/2-year cliff, 75h/45h/12h education cycle, April 30 even-year renewal, and 5-year record retention) plus one-click 4-domain filters and watermark-free Print IL Sheet.",
+    ],
+  },
+  {
     date: "2026-12-21",
     version: "v1.8.0",
     title: "Launched Free Washington Real Estate Exam Practice Test (48 WA State-Law Qs, SB 5191 & 2027 REET)",

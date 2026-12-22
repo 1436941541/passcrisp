@@ -11,7 +11,7 @@
 - [About PassCrisp](https://passcrisp.com/about): Methodology, public-domain blueprint sourcing, and editorial review policy.
 - [Changelog](https://passcrisp.com/changelog): Recent exam launches and blueprint updates.
 
-## State Real Estate License Practice Exams (9 Priority States — State-Law Only Drill, Statute Citations & Quick Specs)
+## State Real Estate License Practice Exams (10 Priority States — State-Law Only Drill, Statute Citations & Quick Specs)
 - [Florida Real Estate Exam Practice Test (FREC / DBPR)](https://passcrisp.com/real-estate/florida-practice-test): Chapter 475 & FREC Rule 61J2 state-law drill, 100-question 75% blueprint specs, and watermark-free print sheet.
 - [Texas Real Estate Exam Practice Test (TREC)](https://passcrisp.com/real-estate/texas-practice-test): Occupations Code Ch. 1101 & TREC Rules state-law drill, 80 National + 40 State blueprint specs, and watermark-free print sheet.
 - [California Real Estate Exam Practice Test (DRE)](https://passcrisp.com/real-estate/california-practice-test): CA DRE RE 425 & Business & Professions Code state-law drill, 150-question 70% blueprint specs, and watermark-free print sheet.
@@ -21,6 +21,7 @@
 - [Pennsylvania Real Estate Exam Practice Test (PA Real Estate Commission / Pearson VUE)](https://passcrisp.com/real-estate/pennsylvania-practice-test): 48 PA state-law questions (63 P.S. RELRA, 49 Pa. Code Ch. 35, 68 Pa. C.S. Ch. 73) + 20 national drills, 5-domain PA blueprint filter, 80 National (150m) + 40 State (60m) + 10–20 pretest specs ($52 combined), PA hard-number cheat sheet, and watermark-free print sheet.
 - [Ohio Real Estate Exam Practice Test (ODRE / PSI)](https://passcrisp.com/real-estate/ohio-practice-test): 48 Ohio state-law questions (ORC Ch. 4735, ORC § 4112.02(H), ORC § 5302.30, OAC 1301:5) + 20 national drills, 4-domain ODRE/PSI blueprint filter, 80 National (120m) + 40 State (60m) 70% specs, HB 238 100-hour & Broker reform updates, 8-item Ohio hard-number cheat sheet, and watermark-free print sheet.
 - [Washington Real Estate Exam Practice Test (WA DOL / PSI)](https://passcrisp.com/real-estate/washington-practice-test): 48 Washington state-law questions (RCW 18.85, SB 5191 / RCW 18.86, Form 17 / RCW 64.06, WA REET / RCW 82.45, WAC 308-124C/E) + 20 national drills, 4-domain WA state filter, 100 National + 30 State independent 70 scaled score specs, SB 5191 & 2027-01-01 REET threshold updates, 8-item WA hard-number cheat sheet, and watermark-free print sheet.
+- [Illinois Real Estate Exam Practice Test (IDFPR / PSI)](https://passcrisp.com/real-estate/illinois-practice-test): 48 Illinois state-law questions (225 ILCS 454, 68 Ill. Adm. Code 1450, 765 ILCS 77, 775 ILCS 5, 420 ILCS 46, 35 ILCS 200/31-10) + 20 national drills, 4-domain 6/24/2026 PSI blueprint filter, 100 National (150m, 70% = scaled 75) + 40 IL State (90m, 75%) specs, $150 fee & 2026 Endorsement updates, 8-item IL hard-number cheat sheet, and watermark-free print sheet.
 
 ## U.S. Citizenship Practice Tests
 - [USCIS 128-Question Civics Practice Test (Form M-1778)](https://passcrisp.com/us-citizenship/128-civics-questions-test): All 128 official 2025 questions with 20-question 12-right / 9-wrong early-stop mock exam, browser Web Speech Read Aloud (1.0x/0.85x), Large Text, and watermark-free print sheet.

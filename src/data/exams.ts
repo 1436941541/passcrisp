@@ -726,6 +726,132 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "illinois-practice-test",
+    stateCode: "IL",
+    stateName: "Illinois",
+    agency: "Illinois Department of Financial and Professional Regulation (IDFPR / DRE)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "140 scored (100+40)",
+    examFormat: "Two-Part Exam: 100 National (150m) + 40 IL State (90m) — Independently Scored",
+    timeLimitLabel: "4 hrs (150m + 90m)",
+    passingScore: "70% Nat / 75% State",
+    passPercentNum: 75,
+    examFee: "$58",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Illinois Real Estate Exam Practice Test (IDFPR 2026)",
+    seoDescription:
+      "Free Illinois IDFPR / PSI real estate broker practice test with 48 statute-cited IL state questions, 20 national drills, 4-domain filters, and zero login.",
+    keywords: [
+      "illinois real estate exam practice test",
+      "illinois real estate exam practice test free",
+      "illinois real estate license practice test",
+      "illinois real estate exam practice questions",
+      "illinois real estate broker exam sample questions",
+    ],
+    topicWeights: [
+      { topic: "Illinois Real Estate License Act — 225 ILCS 454 (16/40 Qs)", percent: 40 },
+      { topic: "Additional Illinois Laws & Regulations (10/40 Qs)", percent: 25 },
+      { topic: "Disclosures & Agency Relationships (10/40 Qs)", percent: 25 },
+      { topic: "Licensing Requirements (4/40 Qs)", percent: 10 },
+    ],
+    highFailTopics: [
+      "Independent split scoring (70% National / 75% State): passing the 100-question National portion (70/100, equivalent to the previously reported scaled score of 75) cannot rescue a 29/40 (72.5%) Illinois State score—you must score at least 30/40 on State.",
+      "4-attempt cliff within the 2-year pre-licensing window: Illinois Broker candidates get a maximum of 4 attempts to pass before being required to retake the entire 75-hour pre-license curriculum (60h Topics + 15h Interactive).",
+      "Designated Agency vs. Dual Agency & prohibited facilitator status: Illinois allows different designated agents within the same firm without creating dual agency (225 ILCS 454/15-50), prohibits transactional brokers/facilitators (225 ILCS 454/15-10), and enforces Chicago Bar Ass'n v. Quinlan & Tyson limits on contract drafting.",
+      "Illinois-specific statutory traps: next-business-day escrow deposits (68 Ill. Adm. Code 1450.750), 1–4 unit Residential Real Property Disclosure Act (765 ILCS 77), Radon Awareness Act (420 ILCS 46), $0.50/$500 Illinois STATE transfer tax (35 ILCS 200/31-10), and expanded Illinois Human Rights Act protected classes (775 ILCS 5, including source of income and immigration status).",
+    ],
+    examDayNote:
+      "Per the June 24, 2026 PSI Illinois Candidate Information Booklet, the Broker exam has 140 scored items (100 National in 150 min + 40 IL State in 90 min = 240 min total, plus unscored experimental questions) and costs $58 per attempt (non-refundable, 1-year validity, 2-day cancellation notice). Warning: the $15 PSI Online Store IL/SD practice test contains 100 national questions only—0 Illinois state-law questions and no explanations. Criminal background disclosure is required on the IDFPR CORE application; confirm whether Live Scan fingerprinting applies to your application category on IDFPR CORE.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "IDFPR Division of Real Estate",
+        href: "https://idfpr.illinois.gov/dre.html",
+      },
+      {
+        label: "PSI Illinois Real Estate Exam Portal (ILREP)",
+        href: "https://test-takers.psiexams.com/ilrep",
+      },
+      {
+        label: "Illinois Real Estate License Act of 2000 (225 ILCS 454)",
+        href: "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1364&ChapterID=24",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "Next business day",
+        rule: "Deadline for sponsoring brokers to deposit escrow/earnest money following contract or lease acceptance (or receipt per contract terms); next banking day after weekends/holidays",
+        statute: "68 Ill. Adm. Code 1450.750",
+      },
+      {
+        number: "$0.50 / $500",
+        rule: "Illinois STATE real estate transfer tax rate ($1.00 per $1,000 of value); county transfer tax (commonly $0.25/$500) and municipal taxes (e.g., Chicago) are separate",
+        statute: "35 ILCS 200/31-10",
+      },
+      {
+        number: "1–4 units",
+        rule: "Residential dwellings covered by the Residential Real Property Disclosure Act (includes condos, co-ops, and 2–4 unit buildings; 3-business-day termination if delivered post-signing with material defect)",
+        statute: "765 ILCS 77/5; 765 ILCS 77/40",
+      },
+      {
+        number: "4 attempts / 2 yrs",
+        rule: "Maximum Broker exam attempts within the 2-year pre-license validity period before retaking all 75 hours (Broker Endorsement candidates have unlimited attempts during their 2-year window)",
+        statute: "PSI IL Booklet (6/24/2026) p.3",
+      },
+      {
+        number: "75h / 45h / 12h",
+        rule: "75 hours Broker pre-licensing (60h Topics + 15h Interactive); 45 hours post-licensing for FIRST renewal (three 15h courses); 12 hours CE for each subsequent renewal",
+        statute: "225 ILCS 454/5-27, 5-50, 5-70",
+      },
+      {
+        number: "$58 exam / $150 app",
+        rule: "PSI Broker exam fee is $58 per sitting (1-year validity, 2-day reschedule notice); IDFPR initial Broker license application fee is $150 (effective July 7, 2025; renewal $200)",
+        statute: "PSI IL Booklet p.3; 68 Ill. Adm. Code 1450.130",
+      },
+      {
+        number: "April 30 (even yrs)",
+        rule: "Biennial expiration date for Illinois Real Estate Broker licenses (Managing Broker licenses expire April 30 of odd-numbered years)",
+        statute: "225 ILCS 454/5-50",
+      },
+      {
+        number: "5 years (2 yrs on-site)",
+        rule: "Minimum retention period for escrow and transaction records; the most recent 2 years must be readily accessible at the office or electronically for IDFPR inspection, with monthly 3-way escrow reconciliation within 10 days of bank statement",
+        statute: "68 Ill. Adm. Code 1450.750(i), 1450.755",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "IDFPR Broker Fee Increase to $150 — 68 Ill. Adm. Code 1450.130 (Effective July 7, 2025)",
+        summary:
+          "Many older online guides still quote outdated $121 or $125 Illinois license fees. Under 68 Ill. Adm. Code 1450.130 (effective July 7, 2025), the IDFPR initial Broker license application fee is $150 (renewal $200, late fee $75 within 2 years), Managing Broker initial is $175 (renewal $250), and Residential Leasing Agent initial is $100 (renewal $150)—paid separately from the $58 PSI exam fee.",
+      },
+      {
+        title: "Endorsement Replaces Reciprocity (Effective Jan 1, 2026) & PSI 70% = Scaled 75 Clarification",
+        summary:
+          "Effective January 1, 2026, IDFPR replaced Illinois's legacy state-by-state Reciprocity process with the Endorsement process for out-of-state Brokers and Managing Brokers (with unlimited exam attempts during the 2-year endorsement eligibility window per the June 24, 2026 PSI Booklet, p.3). The same PSI Booklet (p.11) confirms that the 70% National passing score is equivalent to the previously reported scaled score of 75, while the Illinois State portion remains 75% (30/40) across a 240-minute (4-hour) combined window.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["illinois-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Illinois real estate exam and what score do you need to pass?",
+        a: "Per the June 24, 2026 PSI Illinois Candidate Information Booklet, the Broker exam has 140 scored questions split into two independently graded portions: 100 National questions (150 minutes, 70% / 70 correct to pass—equivalent to the previously reported scaled score of 75) and 40 Illinois State questions (90 minutes, 75% / 30 correct to pass), plus unscored experimental items.",
+      },
+      {
+        q: "Does the $15 PSI Online Store Illinois practice test include Illinois state-law questions?",
+        a: "No. The $15 PSI Online Store sample test for IL/SD contains 100 national-only questions, zero Illinois state-law questions, and no answer explanations. Click 'IL State-Law Only (48)' above to drill 225 ILCS 454, 68 Ill. Adm. Code 1450, 765 ILCS 77, 775 ILCS 5, and 420 ILCS 46 with full statute rationales for $0.",
+      },
+      {
+        q: "What happens if you fail the Illinois real estate exam 4 times?",
+        a: "Illinois Broker candidates have up to 4 attempts within their 2-year pre-licensing validity period. If you pass one portion, you only retake the failed portion ($58 per attempt). However, if you fail on your 4th attempt, you must retake and complete the entire 75-hour pre-license curriculum before reapplying to test.",
+      },
+      {
+        q: "Can you take the Illinois real estate exam online, and how did Reciprocity change in 2026?",
+        a: "Yes—PSI Services LLC offers both in-person test center appointments and live online remote proctoring for the Illinois Broker exam (schedule at test-takers.psiexams.com/ilrep). For out-of-state licensees, IDFPR replaced Reciprocity with the Endorsement process effective January 1, 2026.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
