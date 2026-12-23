@@ -26,7 +26,7 @@ export default function HomePage() {
   const popularStates = POPULAR_STATE_SLUGS.map((slug) =>
     REAL_ESTATE_STATES.find((st) => st.slug === slug),
   ).filter((st): st is NonNullable<typeof st> => Boolean(st));
-  const latestStates = [...REAL_ESTATE_STATES].reverse().slice(0, 6);
+  const latestStates = [...REAL_ESTATE_STATES].reverse().slice(0, 4);
 
   return (
     <>
@@ -244,7 +244,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Latest Practice Exams (fixed 6-item horizontal scroll strip for fast discovery) */}
+        {/* Latest Practice Exams (fixed 4-card grid matching Top States above) */}
         <section className="mt-16" data-latest-strip>
           <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
             <div>
@@ -255,20 +255,17 @@ export default function HomePage() {
                 Latest Practice Exams
               </h2>
             </div>
-            <div className="flex items-center gap-4 text-xs font-semibold text-slate-500">
-              <span>Scroll →</span>
-              <Link href="/real-estate" className="font-bold text-[#1D4ED8] hover:underline">
-                All Exams →
-              </Link>
-            </div>
+            <Link href="/real-estate" className="text-xs font-bold text-[#1D4ED8] hover:underline">
+              All {REAL_ESTATE_STATES.length} State Exams →
+            </Link>
           </div>
 
-          <div className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {latestStates.map((st, idx) => (
               <Link
                 key={st.slug}
                 href={`/real-estate/${st.slug}`}
-                className="ex-card ex-card-hover flex w-[256px] shrink-0 snap-start flex-col justify-between p-4"
+                className="ex-card ex-card-hover flex flex-col justify-between p-4"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
