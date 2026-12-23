@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-23",
+    version: "v1.10.0",
+    title: "Launched Free Massachusetts Real Estate Exam Practice Test (48 MA State-Law Qs & 2025 Law Updates)",
+    summary:
+      "Added /real-estate/massachusetts-practice-test with 48 statute-cited Massachusetts state-law questions plus 20 national diagnostic drills, 9-domain PSI state-outline filtering, 2024–2026 MA statutory updates (rental broker fee ban, 760 CMR 74.00 home inspection waiver ban, $1M Homestead), and an 8-item Massachusetts hard-number statutory cheat sheet.",
+    href: "/real-estate/massachusetts-practice-test",
+    linkLabel: "Open Massachusetts Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Massachusetts state-law scenario questions aligned to all 9 PSI MA Salesperson state domains citing M.G.L. c. 112, 254 CMR 3.00, M.G.L. c. 151B, M.G.L. c. 93A, M.G.L. c. 186 § 15B, Title 5 (310 CMR 15.000), M.G.L. c. 148 § 26F/26F½ (Nicole's Law), M.G.L. c. 64D § 1, and M.G.L. c. 188.",
+      "Added verified 2024–2026 Massachusetts statutory updates covering the Aug 1, 2025 residential rental broker fee ban (M.G.L. c. 112 § 87DDD½), the Oct 15, 2025 home inspection waiver ban and 7 statutory exemptions (760 CMR 74.00 / 74.04), and the $1,000,000 declared Homestead doubling (G.L. c. 188).",
+      "Added an 8-item Massachusetts Hard-Number Statutory Cheat Sheet (§ 15B 10d/15d/30d/5%/3x, Ch. 93A 30d/4yr/2x–3x, c. 151B 15 classes/300d, $2.28/$500 vs. Barnstable $6.48/$1,000 deed excise, Title 5 2yr/3yr, Nicole's Law 10ft/60d, 254 CMR 3.00 3-year retention, and Homestead $125k/$1M/$2M) plus one-click 9-domain filters and watermark-free Print MA Sheet.",
+    ],
+  },
+  {
     date: "2026-12-22",
     version: "v1.9.0",
     title: "Launched Free Illinois Real Estate Exam Practice Test (48 IL State-Law Qs & 2026 IDFPR/PSI Rules)",

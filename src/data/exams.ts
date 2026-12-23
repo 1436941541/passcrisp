@@ -852,6 +852,142 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "massachusetts-practice-test",
+    stateCode: "MA",
+    stateName: "Massachusetts",
+    agency: "Massachusetts Board of Registration of Real Estate Brokers and Salespersons (DOL)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "120 scored (80+40)",
+    examFormat: "Two-Part Exam: 80 National (150m) + 40 MA State (90m) — Independently Scored",
+    timeLimitLabel: "4 hrs (150m + 90m)",
+    passingScore: "70% (56/80 & 28/40)",
+    passPercentNum: 70,
+    examFee: "$85 initial ($54 retake)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Massachusetts Real Estate Exam Practice Test (MA PSI 2026)",
+    seoDescription:
+      "Free Massachusetts Board / PSI real estate practice test with 48 statute-cited MA state questions, 20 national drills, 9-domain filters, and zero login.",
+    keywords: [
+      "massachusetts real estate exam practice test",
+      "massachusetts real estate exam practice test free",
+      "mass real estate exam practice test",
+      "massachusetts real estate license practice test",
+      "massachusetts real estate exam practice questions",
+    ],
+    topicWeights: [
+      { topic: "Requirements Governing Licensees — 254 CMR 3.00 & c. 112 (12/40 Qs)", percent: 30 },
+      { topic: "Massachusetts Fair Housing Law — M.G.L. c. 151B (6/40 Qs)", percent: 15 },
+      { topic: "Consumer Protection Laws — M.G.L. c. 93A (5/40 Qs)", percent: 12.5 },
+      { topic: "Landlord-Tenant Law — M.G.L. c. 186 § 15B (4/40 Qs)", percent: 10 },
+      { topic: "Requirements for Licensing — 254 CMR 2.00 & 5.00 (3/40 Qs)", percent: 7.5 },
+      { topic: "Contracts & Conveyancing (3/40 Qs)", percent: 7.5 },
+      { topic: "Environmental & Hazardous Materials — Title 5, Lead, 26F (3/40 Qs)", percent: 7.5 },
+      { topic: "Duties and Powers of the Board — M.G.L. c. 13 § 54 (2/40 Qs)", percent: 5 },
+      { topic: "Additional Massachusetts Topics — Deed Excise & Homestead (2/40 Qs)", percent: 5 },
+    ],
+    highFailTopics: [
+      "Independent 70% split scoring (56/80 National & 28/40 MA State): passing the 40-question Massachusetts state section cannot rescue a 55/80 National score—both portions must independently reach 70%, and many MA candidates fail the wordy PSI National section more often than the State section.",
+      "M.G.L. c. 186, § 15B security deposit deadlines: mixing up the 10-day Statement of Condition, 15-day tenant response, 30-day MA bank receipt, 30-day post-move-out return, 5% (or lower bank rate) annual interest on both security deposits and last month's rent, and treble-damages penalties.",
+      "Massachusetts environmental & fire-safety transfer rules: Title 5 septic inspections (within 2 years before transfer, or 3 years with documented annual pumping), pre-1978 Lead Paint Notification & 10-day inspection window, and M.G.L. c. 148 § 26F / § 26F½ (Nicole's Law) local fire-department smoke & CO compliance certificates.",
+      "Expanded MA Fair Housing (c. 151B, 15 protected classes incl. source of income/Section 8 & 300-day MCAD filing window), Ch. 93A (30-Day Demand Letter, 4-year SOL, 2x–3x willful damages), and major 2024–2026 enactments (rental broker fee ban, home inspection waiver ban, $1M Homestead).",
+    ],
+    examDayNote:
+      "Per Mass.gov and the PSI Massachusetts Candidate Information Bulletin (CIB), the Salesperson exam has 120 scored items (80 National in 150 min + 40 MA State in 90 min = 240 min total, plus unscored pretest items) and requires 70% independently on each section. Initial Salesperson exam & application fee is $85 ($106 Broker; $54 retake for either, valid 1 year—confirm current fees on Mass.gov/PSI at booking). Practical exam-day notes: education certificates are valid for 2 years (partial-pass credit stays within that 2-year window); PSI online remote proctors enforce strict desk checks (including lifting desk/mouse pads); and after passing, PSI typically transmits results to the Board within 24–48 hours for electronic issuance via eLIPSE (no paper license printed at the test center).",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "MA Board of Registration of Real Estate Brokers & Salespersons (Mass.gov)",
+        href: "https://www.mass.gov/orgs/board-of-registration-of-real-estate-brokers-and-salespersons",
+      },
+      {
+        label: "PSI Massachusetts Real Estate Exam Portal",
+        href: "https://test-takers.psiexams.com/mare",
+      },
+      {
+        label: "Massachusetts General Laws — Chapter 112 (Real Estate Licensing)",
+        href: "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "10d / 15d / 30d / 5% / 3x",
+        rule: "Security deposit cap is 1 month's rent in a separate interest-bearing MA bank account: 10d Statement of Condition (15d tenant/15d landlord response), 30d bank receipt, 5% (or lower bank rate) annual interest after 1 yr, 30d return/itemized list after move-out, up to 3x damages + fees for violations",
+        statute: "M.G.L. c. 186, § 15B",
+      },
+      {
+        number: "30d letter / 4 yrs / 2x–3x",
+        rule: "Consumer Protection Act (§ 9): consumers must send a 30-Day Demand Letter before suing (not required for § 11 business-to-business claims); 4-year statute of limitations; willful/knowing violations trigger 2x–3x damages + attorney's fees",
+        statute: "M.G.L. c. 93A, § 9 & § 11; c. 260, § 5A",
+      },
+      {
+        number: "15 classes / 300 days",
+        rule: "Massachusetts Fair Housing Law expands beyond federal classes to protect age (40+), ancestry, marital status, sexual orientation, gender identity, veteran/military status, genetic information, and source of income (Section 8/MRVP/RAFT); MCAD complaint window is generally 300 days",
+        statute: "M.G.L. c. 151B, § 4 & § 5",
+      },
+      {
+        number: "$2.28 / $500 ($4.56 / $1k)",
+        rule: "Statewide Massachusetts deed excise tax rate customarily paid by seller; Barnstable County (Cape Cod) charges a higher combined rate of $6.48/$1,000 ($3.24/$500), and Dukes/Nantucket counties assess separate local Land Bank fees",
+        statute: "M.G.L. c. 64D, § 1",
+      },
+      {
+        number: "2 yrs (3 yrs pumped)",
+        rule: "Title 5 septic inspection is generally required within 2 years prior to property transfer (valid up to 3 years if pumped annually with documented records; shared systems require inspection every 3 years)",
+        statute: "310 CMR 15.000 (Title 5)",
+      },
+      {
+        number: "10 ft / 60 days*",
+        rule: "Smoke & CO alarm transfer compliance (Nicole's Law): CO alarms required on every level & within 10 ft of bedroom doors; local fire department Certificate of Compliance is typically valid for 60 days (*verify local municipal rules)",
+        statute: "M.G.L. c. 148, § 26F & § 26F½",
+      },
+      {
+        number: "3 years retention",
+        rule: "Brokers must retain copies of all escrow deposit/withdrawal checks (3 yrs from issuance) and signed Massachusetts Mandatory Licensee-Consumer Relationship Disclosure forms (3 yrs from notice date)",
+        statute: "254 CMR 3.00(10) & (13)",
+      },
+      {
+        number: "$125k / $1M / $2M",
+        rule: "Massachusetts Homestead equity protection: $125,000 automatic without recording; $1,000,000 with recorded Declaration of Homestead; up to $2,000,000 aggregate for two qualifying elderly (62+) or disabled co-owners (does not shield mortgages, taxes, or prior liens)",
+        statute: "M.G.L. c. 188 (eff. Aug 6, 2024)",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "Residential Rental Broker Fee Ban — M.G.L. c. 112, § 87DDD½ (Effective August 1, 2025)",
+        summary:
+          "Under Ch. 9 of the Acts of 2025 (s. 43), Massachusetts enacted a strict 'whoever hires pays' rule for residential rentals: landlords and their listing brokers may no longer require prospective tenants to pay broker fees for a broker hired by the landlord. Tenants only pay a fee if they independently retain their own broker in writing (with no dual representation). Violations expose landlords to up to 3x fee penalties plus attorney's fees and brokers to Board discipline.",
+      },
+      {
+        title: "Residential Home Inspection Waiver Ban — 760 CMR 74.00 & 74.04 (Effective October 15, 2025)",
+        summary:
+          "Promulgated under the Affordable Homes Act, 760 CMR 74.00 prohibits residential sellers and agents from conditioning acceptance of an offer on the buyer waiving a home inspection or soliciting a pre-emptive waiver. Narrow exemptions under 760 CMR 74.04 include pre-Oct 15, 2025 contracts, foreclosures, deeds-in-lieu, family/trust/divorce transfers, licensed public auctions, and pre-completion new construction backed by an express 1-year written warranty.",
+      },
+      {
+        title: "Homestead Exemption Doubled to $1,000,000 — M.G.L. c. 188 (Effective August 6, 2024)",
+        summary:
+          "The Affordable Homes Act doubled declared Homestead protection from $500,000 to $1,000,000 retroactively for existing valid declarations (up to $2,000,000 for two qualifying elderly 62+ or disabled co-owners under § 2), while keeping automatic unrecorded protection at $125,000. Note: PSI exam-bank updates can lag behind recent enactments—always confirm live testable scope in the latest official PSI CIB.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["massachusetts-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Massachusetts real estate exam and what score is required to pass?",
+        a: "The Massachusetts Salesperson exam administered by PSI has 120 scored questions split into two independently graded portions: 80 National questions (150 minutes, 70% / 56 correct to pass) and 40 Massachusetts State questions (90 minutes, 70% / 28 correct to pass), plus unscored pretest items. You must score at least 70% on both sections separately.",
+      },
+      {
+        q: "Can you take the Massachusetts real estate exam online through PSI?",
+        a: "Yes. PSI Services LLC offers both in-person test center appointments and live online remote proctoring (schedule at test-takers.psiexams.com/mare). Expect strict remote-proctor desk checks—proctors routinely require a completely cleared workspace and may ask you to lift desk pads or mousepads during room scans.",
+      },
+      {
+        q: "How much does the Massachusetts real estate exam cost and how long does eLIPSE take to issue a license?",
+        a: "Per Mass.gov, the initial fee is $85 for Salesperson candidates ($54 exam + $31 application) and $106 for Broker candidates, with a $54 retake fee valid for 1 year (confirm current PSI fees at booking). Education certificates remain valid for 2 years, and after passing both sections PSI typically transmits scores to the Board within 24–48 hours for electronic licensing via eLIPSE.",
+      },
+      {
+        q: "Are the 2025 Massachusetts rental broker fee ban and home inspection waiver ban tested on the PSI exam?",
+        a: "Both laws are active Massachusetts law—M.G.L. c. 112, § 87DDD½ took effect August 1, 2025 and 760 CMR 74.00 took effect October 15, 2025. Because PSI test-bank revisions can lag behind recent enactments, PassCrisp covers these rules in both our 48-question MA bank and the Updates box above while advising candidates to check the current PSI Candidate Information Bulletin before exam day.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
