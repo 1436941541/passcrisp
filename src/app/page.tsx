@@ -13,7 +13,21 @@ export const metadata = pageMeta({
   keywords: SITE_KEYWORDS,
 });
 
+const POPULAR_STATE_SLUGS = [
+  "florida-practice-test",
+  "texas-practice-test",
+  "california-practice-test",
+  "new-york-practice-test",
+  "georgia-practice-test",
+  "north-carolina-practice-test",
+];
+
 export default function HomePage() {
+  const popularStates = POPULAR_STATE_SLUGS.map((slug) =>
+    REAL_ESTATE_STATES.find((st) => st.slug === slug),
+  ).filter((st): st is NonNullable<typeof st> => Boolean(st));
+  const latestStates = [...REAL_ESTATE_STATES].reverse().slice(0, 6);
+
   return (
     <>
       <Header />
@@ -112,24 +126,24 @@ export default function HomePage() {
           ))}
         </section>
 
-        {/* Real Estate 10-State Matrix */}
+        {/* Popular Real Estate States (featured core 6 states + core drills) */}
         <section className="mt-16">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-xs font-extrabold tracking-[0.18em] text-[#1D4ED8] uppercase">
-                REAL ESTATE LICENSING
+                POPULAR REAL ESTATE STATES
               </p>
               <h2 className="mt-1 font-display text-3xl font-bold text-fg">
-                State-Specific Real Estate Practice Exams
+                Top State Real Estate Practice Exams
               </h2>
             </div>
             <Link href="/real-estate" className="text-sm font-bold text-[#1D4ED8] hover:underline">
-              View National Hub &amp; Comparison Table →
+              View All {REAL_ESTATE_STATES.length} States &amp; Comparison Table →
             </Link>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {REAL_ESTATE_STATES.map((st) => (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {popularStates.map((st) => (
               <Link
                 key={st.slug}
                 href={`/real-estate/${st.slug}`}
@@ -227,6 +241,58 @@ export default function HomePage() {
                 65/20 Exemption Test
               </Link>
             </div>
+          </div>
+        </section>
+
+        {/* Latest Practice Exams (fixed 6-item horizontal scroll strip for fast discovery) */}
+        <section className="mt-16" data-latest-strip>
+          <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-extrabold tracking-[0.18em] text-[#EA580C] uppercase">
+                RECENTLY ADDED
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold text-fg">
+                Latest Practice Exams
+              </h2>
+            </div>
+            <div className="flex items-center gap-4 text-xs font-semibold text-slate-500">
+              <span>Scroll →</span>
+              <Link href="/real-estate" className="font-bold text-[#1D4ED8] hover:underline">
+                All Exams →
+              </Link>
+            </div>
+          </div>
+
+          <div className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory">
+            {latestStates.map((st, idx) => (
+              <Link
+                key={st.slug}
+                href={`/real-estate/${st.slug}`}
+                className="ex-card ex-card-hover flex w-[256px] shrink-0 snap-start flex-col justify-between p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-md bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-amber-300">
+                      {st.stateCode}
+                    </span>
+                    {idx === 0 ? (
+                      <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[11px] font-extrabold text-[#EA580C]">
+                        NEW
+                      </span>
+                    ) : (
+                      <span className="font-mono text-[11px] font-semibold text-slate-500">
+                        {st.officialQuestions}
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-2.5 text-base font-extrabold text-fg">{st.stateName}</h3>
+                  <p className="mt-0.5 text-xs text-fg-muted">Pass: {st.passingScore}</p>
+                </div>
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
+                  Practice Free <ArrowRight size={13} />
+                </span>
+              </Link>
+            ))}
           </div>
         </section>
       </main>

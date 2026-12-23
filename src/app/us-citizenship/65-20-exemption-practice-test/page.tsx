@@ -282,12 +282,20 @@ export default function Civics6520Page() {
               Applicants under 65 (including 50/20 and 55/15) study the complete Form M-1778 bank.
             </p>
           </div>
-          <Link
-            href="/us-citizenship/128-civics-questions-test"
-            className="rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold text-white hover:bg-[#1D4ED8]"
-          >
-            Go to 128-Question Test →
-          </Link>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/us-citizenship/128-civics-questions-test"
+              className="rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold text-white hover:bg-[#1D4ED8]"
+            >
+              Go to 128-Question Test →
+            </Link>
+            <Link
+              href="/us-citizenship"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              U.S. Citizenship Hub →
+            </Link>
+          </div>
         </section>
       </div>
     </PageShell>

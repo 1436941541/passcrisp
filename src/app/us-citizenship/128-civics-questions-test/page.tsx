@@ -235,12 +235,20 @@ export default function Civics128Page() {
               Applicants age 65+ with 20+ years as a permanent resident only study the 20 starred (*) questions.
             </p>
           </div>
-          <Link
-            href="/us-citizenship/65-20-exemption-practice-test"
-            className="rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold text-white hover:bg-[#1D4ED8]"
-          >
-            Go to 65/20 Practice Test →
-          </Link>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/us-citizenship/65-20-exemption-practice-test"
+              className="rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold text-white hover:bg-[#1D4ED8]"
+            >
+              Go to 65/20 Practice Test →
+            </Link>
+            <Link
+              href="/us-citizenship"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              U.S. Citizenship Hub →
+            </Link>
+          </div>
         </section>
       </div>
     </PageShell>
