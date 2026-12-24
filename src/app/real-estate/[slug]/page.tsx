@@ -41,6 +41,7 @@ const STATE_WEIGHT_SOURCE: Record<string, string> = {
   "washington-practice-test": "WA DOL / PSI Broker State Examination Content Areas (30 scored state items; approximate weights—confirm latest percentages in your PSI CIB)",
   "illinois-practice-test": "IDFPR / PSI Illinois Real Estate Candidate Information Booklet (June 24, 2026; 40 scored state items across 4 domains)",
   "massachusetts-practice-test": "MA Board of Registration of Real Estate Brokers & Salespersons / PSI Salesperson State Outline (40 scored state items across 9 domains—confirm exact live weights in your current PSI CIB)",
+  "arizona-practice-test": "ADRE / Pearson VUE 2026 Arizona Salesperson State Content Outline (effective Jan 1, 2026; 60 scored state items across 11 domains)",
 };
 
 export default async function StateRealEstatePage({
@@ -183,7 +184,7 @@ export default async function StateRealEstatePage({
                   </th>
                   <td className="px-5 py-3 text-xs text-slate-700">
                     $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
-                    in browser) · Last verified {st.slug === "massachusetts-practice-test" ? "December 23, 2026" : st.slug === "illinois-practice-test" ? "December 22, 2026" : st.slug === "washington-practice-test" ? "December 21, 2026" : st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
+                    in browser) · Last verified {st.slug === "arizona-practice-test" ? "December 24, 2026" : st.slug === "massachusetts-practice-test" ? "December 23, 2026" : st.slug === "illinois-practice-test" ? "December 22, 2026" : st.slug === "washington-practice-test" ? "December 21, 2026" : st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
                   </td>
                 </tr>
               </tbody>
@@ -224,7 +225,7 @@ export default async function StateRealEstatePage({
                 Real Estate Math Practice Test
               </Link>{" "}
               with step-by-step T-chart hints and printable worksheets.
-              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test" || st.slug === "washington-practice-test" || st.slug === "illinois-practice-test" || st.slug === "massachusetts-practice-test") && (
+              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test" || st.slug === "washington-practice-test" || st.slug === "illinois-practice-test" || st.slug === "massachusetts-practice-test" || st.slug === "arizona-practice-test") && (
                 <>
                   {" "}
                   Drilling legal terms? Open our{" "}
@@ -358,7 +359,9 @@ export default async function StateRealEstatePage({
         {st.recentUpdates && st.recentUpdates.length > 0 && (
           <section className="ex-card p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-fg">
-              {st.slug === "massachusetts-practice-test"
+              {st.slug === "arizona-practice-test"
+                ? "2026 Arizona Exam Format & Statutory Updates"
+                : st.slug === "massachusetts-practice-test"
                 ? "2024–2026 Massachusetts Statutory & Regulatory Updates"
                 : st.slug === "illinois-practice-test"
                 ? "2025–2026 Illinois Licensing, Fee & PSI Rule Updates"
@@ -369,7 +372,9 @@ export default async function StateRealEstatePage({
                 : `Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
             </h2>
             <p className="mt-1 text-xs text-slate-600">
-              {st.slug === "massachusetts-practice-test"
+              {st.slug === "arizona-practice-test"
+                ? "Key 2026 Arizona exam-structure and statutory updates verified against the February 2026 Pearson VUE Candidate Handbook, azre.gov, and A.R.S. Title 32 & Title 33."
+                : st.slug === "massachusetts-practice-test"
                 ? "Active Massachusetts statutory and regulatory changes verified against Mass.gov (M.G.L. c. 112 § 87DDD½, 760 CMR 74.00, and M.G.L. c. 188). PSI exam-bank updates can lag behind new enactments—always verify current testable scope in the official PSI Candidate Information Bulletin."
                 : st.slug === "illinois-practice-test"
                 ? "Key Illinois statutory, fee, and exam-process updates verified against 68 Ill. Adm. Code 1450.130, IDFPR DRE guidance, and the June 24, 2026 PSI Candidate Information Booklet."

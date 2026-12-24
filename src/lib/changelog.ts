@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-24",
+    version: "v1.11.0",
+    title: "Launched Free Arizona Real Estate Exam Practice Test (48 AZ State-Law Qs & 2026 Two-Part Format)",
+    summary:
+      "Added /real-estate/arizona-practice-test with 48 statute-cited Arizona state-law diagnostic questions plus 20 national drills, 11-domain 2026 Pearson VUE state-outline filtering, 2026 two-part exam & three-exam distinction updates, and an 8-item Arizona hard-number statutory cheat sheet.",
+    href: "/real-estate/arizona-practice-test",
+    linkLabel: "Open Arizona Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Arizona state-law scenario questions aligned to all 11 official 2026 Pearson VUE AZ Salesperson state domains citing A.R.S. Title 32 Ch. 20, Title 33 (§§ 33-807 to 33-814, 33-1101), A.R.S. § 25-214, A.R.S. § 45-576, and A.A.C. Title 4 Ch. 28.",
+      "Added verified 2026 Arizona exam updates clarifying the Jan 1, 2026 split into two independently scored Pearson VUE exams (General 80+5/150m & State 60+5/90m at 75% each), the three-exam distinction (90h School Final vs. 6h Contract Writing 25 Qs/80% vs. Pearson VUE), and Pearson VUE's $19.95 General-only practice test limitation.",
+      "Added an 8-item Arizona Hard-Number Statutory Cheat Sheet (Homestead $400k base / CPI-indexed ~$437.6k est. 2026 vs. $18k probate allowance, Public Report 7d/6m/10d/3yr rescission, Deed of Trust 91st-day sale / 5 PM reinstatement / 0 redemption, Recovery Fund $30k/$90k, immediate trust deposit & 5-year retention, 90h+6h/1yr/24h CE, 30-day PM auto-renewal notice, and $60 ADRE / $67 AZDPS fees) plus one-click 11-domain filters and watermark-free Print AZ Sheet.",
+    ],
+  },
+  {
     date: "2026-12-23",
     version: "v1.10.0",
     title: "Launched Free Massachusetts Real Estate Exam Practice Test (48 MA State-Law Qs & 2025 Law Updates)",

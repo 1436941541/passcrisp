@@ -988,6 +988,144 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "arizona-practice-test",
+    stateCode: "AZ",
+    stateName: "Arizona",
+    agency: "Arizona Department of Real Estate (ADRE)",
+    testingVendor: "Pearson VUE",
+    officialQuestions: "140 scored (80+60)",
+    examFormat: "Two-Part Exam (Eff. Jan 1, 2026): 80 General (+5 pretest, 150m) + 60 AZ State (+5 pretest, 90m) — Independently Scored",
+    timeLimitLabel: "4 hrs (150m + 90m)",
+    passingScore: "75% each (60/80 & 45/60)",
+    passPercentNum: 75,
+    examFee: "$75 combo ($70/$60)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Arizona Real Estate Exam Practice Test (ADRE 2026)",
+    seoDescription:
+      "Free Arizona ADRE / Pearson VUE real estate practice test with 48 statute-cited AZ state questions, 20 national drills, 11-domain filters, and zero login.",
+    keywords: [
+      "arizona real estate exam practice test",
+      "az real estate exam practice test",
+      "arizona real estate license practice test",
+      "arizona real estate exam practice questions",
+      "pearson vue real estate exam arizona practice test",
+    ],
+    topicWeights: [
+      { topic: "Contracts (8/60 Qs)", percent: 13 },
+      { topic: "Arizona Agency (6/60 Qs)", percent: 10 },
+      { topic: "Licensee Duties and Obligations (6/60 Qs)", percent: 10 },
+      { topic: "Licensee Competencies and Duties (6/60 Qs)", percent: 10 },
+      { topic: "Reasonable Skill and Care (6/60 Qs)", percent: 10 },
+      { topic: "Arizona Real Estate Regulatory Framework (5/60 Qs)", percent: 8 },
+      { topic: "Arizona Consumer Protection Laws (5/60 Qs)", percent: 8 },
+      { topic: "Advertising (5/60 Qs)", percent: 8 },
+      { topic: "Critical Business Services for a Real Estate Transaction (5/60 Qs)", percent: 8 },
+      { topic: "Ownership and Encumbrances (5/60 Qs)", percent: 8 },
+      { topic: "Foreclosure, Short Sale & Deed-in-Lieu Process (3/60 Qs)", percent: 5 },
+    ],
+    highFailTopics: [
+      "Independent 75% split scoring (effective Jan 1, 2026): Arizona replaced its legacy 180-question / 5-hour single exam with two separately scored Pearson VUE sections—General (80 scored + 5 pretest, 150 min) and AZ State (60 scored + 5 pretest, 90 min). Passing General cannot rescue a 73% State score, and Pearson VUE's $19.95 official practice test covers General topics only—never Arizona state law.",
+      "Three-exam confusion: candidates frequently mix up the 90-hour school final exam (often 180 questions, internal to approved schools), the mandatory 6-hour Contract Writing course exam (25 questions, 80% passing score), and the two-part Pearson VUE ADRE licensing exam (80 General + 60 State at 75% each).",
+      "Arizona statutory numbers & rescission traps: A.R.S. § 33-1101 Homestead ($400,000 statutory base indexed annually by CPI since 2024—est. ~$437,600 for 2026—on equity, 18-month sale-proceeds shield) vs. $18,000 probate Homestead Allowance (§ 14-2402); Public Report rescission periods (7 calendar days unsubdivided land, 6 months uninspected lot—not homes, 10 calendar days timeshare, 3 years undelivered); and Deed of Trust non-judicial sale (earliest 91st day, no statutory redemption).",
+      "Water rights, anti-deficiency & licensee duties: Prior Appropriation ('first in time, first in right') for surface water vs. 1980 Groundwater Management Act (AMAs, Assured vs. Adequate Water Supply), Arizona anti-deficiency protection on qualifying residential parcels (≤ 2.5 acres, 1–2 family dwelling), A.R.S. § 32-2156 stigmatized property shield, mandatory 'owner/agent' ads, and immediate trust-fund deposit under A.R.S. § 32-2151.",
+    ],
+    examDayNote:
+      "Per the February 2026 Pearson VUE Arizona Real Estate Candidate Handbook and ADRE, the Salesperson exam has 140 scored items (80 General + 5 pretest in 150 min; 60 AZ State + 5 pretest in 90 min; 240 min total, timed separately) administered in person only at authorized Arizona Pearson VUE test centers (no PSI, no OnVUE online proctoring). Each section requires 75% independently. Official exam fees are $70 General alone, $60 State alone, or $75 for a same-day back-to-back combo (confirm current live fees and the 24-hour retake scheduling wait on Pearson VUE at booking). Only silent, handheld, non-printing calculators without alphabetic (A–Z) keys are permitted; scratch materials are provided on site. After passing both portions, apply to ADRE within 1 year (A.R.S. § 32-2125.01) with your 90-hour pre-licensing certificate (valid 10 years), 6-hour Contract Writing certificate (valid 2 years), AZDPS Level 1 Non-IVP Fingerprint Clearance Card ($67 state fee, excluding third-party fingerprinting service fees), and $60 ADRE initial license fee ($50 license + $10 Recovery Fund).",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Arizona Department of Real Estate (ADRE — Salesperson License)",
+        href: "https://azre.gov/about/services/salesperson-license",
+      },
+      {
+        label: "Pearson VUE Arizona Real Estate Exam Portal & Handbook",
+        href: "https://www.pearsonvue.com/us/en/az/realestate.html",
+      },
+      {
+        label: "Arizona Revised Statutes — Title 32, Ch. 20 (Real Estate)",
+        href: "https://www.azleg.gov/arsDetail/?title=32",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "$400k base (~$437.6k est. 2026)",
+        rule: "Automatic Homestead Exemption protects primary-residence equity (not market value); $400,000 statutory base indexed annually by CPI since Jan 1, 2024 (~$437,600 est. 2026); shields cash sale proceeds for 18 months; subordinate to mortgages, tax liens & mechanic's liens. Distinct from the $18,000 probate Homestead Allowance (§ 14-2402)",
+        statute: "A.R.S. § 33-1101, § 33-1102 & § 14-2402",
+      },
+      {
+        number: "7d / 6m / 10d / 3 yrs",
+        rule: "Public Report rescission windows: 7 calendar days for unsubdivided land (does not apply to standard subdivisions); 6 months if buyer never inspected unimproved lot before signing (not new or resale homes); 10 calendar days for timeshares; 3 years to rescind if a required Public Report was never delivered",
+        statute: "A.R.S. § 32-2183, § 32-2195.04 & § 32-2197.03",
+      },
+      {
+        number: "91st day / 5 PM / 0 redemption",
+        rule: "Non-judicial Deed of Trust foreclosure: Trustee's Sale cannot occur before the 91st day after recording Notice of Trustee's Sale (90 full days minimum); borrower may reinstate until 5:00 PM on the last business day before sale; no statutory right of redemption after a completed non-judicial trustee's sale",
+        statute: "A.R.S. § 33-807(D), § 33-811(E) & § 33-813",
+      },
+      {
+        number: "$30,000 / $90,000 (5yr / 2yr)",
+        rule: "Arizona Real Estate Recovery Fund caps payouts at $30,000 per transaction and $90,000 aggregate per licensee; underlying civil lawsuit must start within 5 years of accrual, and Recovery Fund claim must be filed within 2 years after final judgment/appeals",
+        statute: "A.R.S. § 32-2186(B) & § 32-2188",
+      },
+      {
+        number: "Immediately / 5 years",
+        rule: "Brokers must immediately (on receipt) place earnest money into a neutral Arizona escrow depository or federally insured Arizona trust account unless all parties agree otherwise in writing; salespersons deliver funds promptly to their designated broker; transaction & trust records must be retained for 5 years",
+        statute: "A.R.S. § 32-2151 & § 32-2151.01",
+      },
+      {
+        number: "90h + 6h / 1 yr / 24h CE",
+        rule: "Pre-licensing requires 90 hours (certificate valid 10 years) plus 6 hours of Contract Writing (valid 2 years, 25-question school exam at 80%); apply to ADRE within 1 year of passing both exams; renew every 2 years with 24 hours of continuing education",
+        statute: "A.R.S. § 32-2124, § 32-2125.01 & § 32-2130",
+      },
+      {
+        number: "30 days notice",
+        rule: "Property management agreements may include an automatic renewal clause only if the broker sends the owner a reminder notice at least 30 days prior to the renewal date",
+        statute: "A.R.S. § 32-2173(A)(2)(a)",
+      },
+      {
+        number: "$60 ADRE / $67 AZDPS*",
+        rule: "Baseline state fees: $60 ADRE original salesperson license ($50 license + $10 Recovery Fund) and $67 AZDPS Level 1 Non-IVP Fingerprint Clearance Card (*excludes third-party fingerprinting service fees; verify live fees on azre.gov and azdps.gov)",
+        statute: "ADRE Fee Schedule & AZDPS",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "January 1, 2026 Split into Two Independently Scored Pearson VUE Exams",
+        summary:
+          "Effective January 1, 2026, ADRE and Pearson VUE retired the legacy 180-scored-question (5-hour) single exam and adopted two separately timed exams: General (80 scored + 5 pretest, 150 min) and Arizona State (60 scored + 5 pretest, 90 min). Each requires 75% independently, and Pearson VUE's $19.95 official practice test covers General topics only (no Arizona state-law bank).",
+      },
+      {
+        title: "Three-Exam Distinction — School Final vs. Contract Writing vs. Pearson VUE",
+        summary:
+          "Before ADRE issues an original salesperson license, candidates must clear three separate assessments: (1) their approved school's 90-hour final exam (often 180 questions), (2) the 6-hour Arizona Contract Writing course exam (25 questions, 80% pass), and (3) both Pearson VUE ADRE licensing exams (80 General + 60 State, 75% each).",
+      },
+      {
+        title: "Homestead Exemption CPI Indexing — A.R.S. § 33-1101",
+        summary:
+          "Arizona's statutory Homestead Exemption base of $400,000 adjusts automatically each January 1 by the Consumer Price Index (rounded to the nearest $100), putting the estimated 2026 cap near $437,600. Know both the $400,000 statutory base and the annual CPI adjustment rule, and never confuse it with the $18,000 probate Homestead Allowance under A.R.S. § 14-2402.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["arizona-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the 2026 Arizona real estate exam and what score is required to pass?",
+        a: "Effective January 1, 2026, the Pearson VUE Arizona Salesperson exam has 140 scored questions (plus 10 unscored pretest items = 150 total) split into two independently timed exams: General (80 scored + 5 pretest, 150 minutes) and Arizona State (60 scored + 5 pretest, 90 minutes). You must score at least 75% on both portions separately (60/80 General and 45/60 State).",
+      },
+      {
+        q: "Can you take the Arizona real estate exam online, and how much does Pearson VUE charge?",
+        a: "No. Arizona requires in-person testing at an authorized Arizona Pearson VUE test center—OnVUE online proctoring and PSI are not used. Official fees are $70 for General alone, $60 for State alone, or $75 when scheduled together as a same-day combo (confirm live fees and the 24-hour retake scheduling wait on Pearson VUE when booking).",
+      },
+      {
+        q: "Does Pearson VUE's $19.95 official practice test cover Arizona state law?",
+        a: "No. Pearson VUE explicitly states that its $19.95 paid practice test covers General (national) real estate concepts only and does not include Arizona state-specific statutes. PassCrisp fills that gap with 48 free, statute-cited Arizona state-law diagnostic questions plus 20 national drills (68 total) with zero signup.",
+      },
+      {
+        q: "What is the difference between the 90-hour school final, the 6-hour Contract Writing test, and the ADRE exam?",
+        a: "Your pre-licensing school administers its own 90-hour final exam (often 180 questions) and the separate 6-hour Contract Writing course exam (25 questions, 80% required to pass). Only after passing your school exams do you sit for the two-part Pearson VUE ADRE licensing exam (80 General + 60 State, 75% each), after which you have 1 year to submit your ADRE application, $60 fee, and AZDPS Level 1 Non-IVP Fingerprint Clearance Card.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
