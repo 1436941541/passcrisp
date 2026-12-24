@@ -76,6 +76,41 @@ export default function RealEstateHubPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
 
+        {/* Quick Jump by State (registry-driven compact bar above simulator) */}
+        <section
+          aria-label="Jump to your state real estate practice exam"
+          className="rounded-xl border border-slate-200 bg-white px-4 py-3.5"
+        >
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="mr-1 text-[11px] font-extrabold tracking-wider text-slate-500 uppercase">
+              Jump to State ({REAL_ESTATE_STATES.length}):
+            </span>
+            {REAL_ESTATE_STATES.map((st) => (
+              <Link
+                key={st.slug}
+                href={`/real-estate/${st.slug}`}
+                title={`${st.stateName} Real Estate Exam Practice Test`}
+                className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-bold text-slate-800 transition-colors hover:border-[#1D4ED8] hover:bg-blue-50 hover:text-[#1D4ED8]"
+              >
+                <span className="font-mono text-[11px] text-[#1D4ED8]">{st.stateCode}</span>
+                <span>{st.stateName}</span>
+              </Link>
+            ))}
+            <Link
+              href="/real-estate/math-practice-test"
+              className="inline-flex items-center rounded-md border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-bold text-[#1D4ED8] transition-colors hover:bg-blue-100"
+            >
+              Math (40 Qs)
+            </Link>
+            <Link
+              href="/real-estate/vocabulary-quiz"
+              className="inline-flex items-center rounded-md border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-bold text-[#EA580C] transition-colors hover:bg-amber-100"
+            >
+              Vocab (200 Terms)
+            </Link>
+          </div>
+        </section>
+
         <PracticeExamEngine
           examId="national-real-estate"
           examTitle="National Real Estate Principles & Math"

@@ -27,13 +27,95 @@ export const metadata = pageMeta({
   ],
 });
 
+const PLATFORM_FAQS = [
+  {
+    q: "Is PassCrisp really 100% free with no login or email wall?",
+    a: "Yes. Every practice exam, answer explanation, statute citation, timed simulation, and printable study sheet on PassCrisp is $0 with zero account registration, no email gates, and no credit card trials.",
+  },
+  {
+    q: "Where do PassCrisp's practice questions and exam specifications come from?",
+    a: "All questions are written originally against official public-domain U.S. government exam blueprints, candidate information bulletins (such as Pearson VUE, PSI, and USCIS Form M-1778), and governing state statutes. PassCrisp is an independent study platform and is not affiliated with any licensing board or testing vendor.",
+  },
+  {
+    q: "Where are my quiz scores and Missed Bank saved if there is no account?",
+    a: "Your practice progress, flagged items, and Missed Bank are stored locally inside your own browser (localStorage). PassCrisp does not collect personal profiles, emails, or account credentials.",
+  },
+  {
+    q: "Can I print practice sheets without watermarks or paywalls?",
+    a: "Yes. Each exam page includes a clean print layout so you can print statute cheat sheets or study questions directly from your browser without watermarks or paid PDF upsells.",
+  },
+  {
+    q: "Which certification tracks are available now, and what is coming next?",
+    a: "PassCrisp currently covers U.S. Real Estate licensing exams across priority states (plus dedicated Math and Vocabulary drills) and the updated 2025/2026 USCIS Citizenship civics test. Additional U.S. licensing tracks—including Notary Public, Insurance, and food safety certifications—are added regularly on our Changelog.",
+  },
+];
+
+const HOW_IT_WORKS = [
+  {
+    step: "01",
+    title: "Pick Your Official Exam Track",
+    desc: "Choose your certification category and state. Every exam mirrors published regulator outlines, question counts, passing thresholds, and statute citations.",
+  },
+  {
+    step: "02",
+    title: "Switch Between Study & Timed Mode",
+    desc: "Learn with instant statute-backed explanations in Study Mode, or test your pacing under a real countdown timer with domain-by-domain score breakdowns.",
+  },
+  {
+    step: "03",
+    title: "Retry Missed Questions & Print Clean",
+    desc: "Missed questions automatically collect in your local Missed Bank for targeted retakes, and you can print watermark-free study sheets whenever you prefer paper review.",
+  },
+];
+
+const COMPARISON_ROWS = [
+  {
+    dim: "Price & Signup Wall",
+    passcrisp: "$0 forever — no login, no email gate, all rationales unlocked",
+    typical: "Often limits free samples to 10 Qs and locks explanations behind paywalls or emails",
+  },
+  {
+    dim: "Blueprint & Statute Citations",
+    passcrisp: "Written to current public regulator outlines with state statute citations",
+    typical: "Crowd-uploaded flashcards frequently mix outdated rules with no legal source",
+  },
+  {
+    dim: "Practice & Simulation Modes",
+    passcrisp: "Study Mode + Timed Exam + local Missed-Question Retry + topic filters",
+    typical: "Static PDFs or single-mode multiple choice without domain breakdown",
+  },
+  {
+    dim: "Printable Study Sheets",
+    passcrisp: "One-click watermark-free print view built into every exam",
+    typical: "Watermarked sheets or paid PDF downloads",
+  },
+  {
+    dim: "Privacy & Data Storage",
+    passcrisp: "Progress stays 100% in your local browser (no account tracking)",
+    typical: "Requires account creation and marketing email opt-ins",
+  },
+];
+
 export default function HomePage() {
   const latestExams = getLatestExams(6);
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: PLATFORM_FAQS.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
 
   return (
     <>
       <Header />
       <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
         {/* Brand Hero Stage */}
         <section className="grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
@@ -235,6 +317,88 @@ export default function HomePage() {
               <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{item.desc}</p>
             </div>
           ))}
+        </section>
+
+        {/* How PassCrisp Works (3-step methodology) */}
+        <section className="mt-16" aria-labelledby="how-it-works-heading">
+          <div className="mb-6">
+            <p className="text-xs font-extrabold tracking-[0.18em] text-[#1D4ED8] uppercase">
+              HOW IT WORKS
+            </p>
+            <h2
+              id="how-it-works-heading"
+              className="mt-1 font-display text-2xl font-bold text-fg sm:text-3xl"
+            >
+              Three Steps from Blueprint to Exam Day
+            </h2>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {HOW_IT_WORKS.map((item) => (
+              <div key={item.step} className="ex-card p-6">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 font-mono text-xs font-extrabold text-amber-300">
+                  {item.step}
+                </span>
+                <h3 className="mt-3 text-base font-extrabold text-fg">{item.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Comparison Table */}
+        <section className="mt-16 ex-card overflow-hidden" aria-labelledby="compare-heading">
+          <div className="border-b border-slate-200 bg-slate-50 px-5 py-4 sm:px-6">
+            <h2 id="compare-heading" className="font-display text-xl font-bold text-fg sm:text-2xl">
+              PassCrisp vs. Typical Prep Sites &amp; Crowd Decks
+            </h2>
+            <p className="mt-1 text-xs text-slate-600">
+              How our open blueprint-aligned simulator compares to paywalled prep bundles and unverified crowd flashcards.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[600px] text-left text-sm">
+              <thead className="border-b border-slate-200 bg-white text-xs font-extrabold uppercase text-slate-500">
+                <tr>
+                  <th className="w-48 px-5 py-3">Feature</th>
+                  <th className="px-5 py-3 text-[#1D4ED8]">PassCrisp ($0)</th>
+                  <th className="px-5 py-3">Paid Prep / Crowd Decks</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {COMPARISON_ROWS.map((row) => (
+                  <tr key={row.dim} className="hover:bg-slate-50/70">
+                    <th className="px-5 py-3.5 text-xs font-extrabold text-fg">{row.dim}</th>
+                    <td className="px-5 py-3.5 text-xs font-medium leading-relaxed text-slate-800">
+                      {row.passcrisp}
+                    </td>
+                    <td className="px-5 py-3.5 text-xs leading-relaxed text-slate-500">
+                      {row.typical}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Platform FAQ */}
+        <section className="mt-16 ex-card p-6 sm:p-8" aria-labelledby="platform-faq-heading">
+          <h2 id="platform-faq-heading" className="font-display text-2xl font-bold text-fg">
+            PassCrisp Platform FAQ
+          </h2>
+          <div className="mt-5 divide-y divide-slate-100">
+            {PLATFORM_FAQS.map((item) => (
+              <details key={item.q} className="group py-4 first:pt-0 last:pb-0">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-extrabold text-fg">
+                  <span>{item.q}</span>
+                  <span className="shrink-0 font-mono text-base text-[#1D4ED8] transition-transform group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+                <p className="mt-2.5 text-sm leading-relaxed text-fg-muted">{item.a}</p>
+              </details>
+            ))}
+          </div>
         </section>
       </main>
       <Footer />
