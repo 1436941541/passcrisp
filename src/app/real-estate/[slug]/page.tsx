@@ -29,22 +29,6 @@ export async function generateMetadata({
   });
 }
 
-const STATE_WEIGHT_SOURCE: Record<string, string> = {
-  "florida-practice-test": "DBPR / FREC Candidate Information Booklet (19 official exam areas)",
-  "texas-practice-test": "TREC / Pearson VUE Candidate Handbook (80 National + 40 State scored separately)",
-  "california-practice-test": "CA DRE RE 425 Salesperson Exam Content (approximate official percentages)",
-  "new-york-practice-test": "Estimated from NY DOS 77-hour pre-licensing curriculum (NY DOS does not publish official exam percentage weights or numeric pass cutoff)",
-  "georgia-practice-test": "GREC / PSI Georgia Real Estate Candidate Information Bulletin (National + GA State)",
-  "north-carolina-practice-test": "NCREC / Pearson VUE Broker Examination Handbook (80 National + 60 State scored separately)",
-  "pennsylvania-practice-test": "PA State Real Estate Commission / Pearson VUE Content Outline 093901 (State outline 03/2026, 40 scored items across 5 domains)",
-  "ohio-practice-test": "ODRE / PSI Ohio Real Estate Salesperson Examination Content Outline (40 scored state items across 4 domains)",
-  "washington-practice-test": "WA DOL / PSI Broker State Examination Content Areas (30 scored state items; approximate weights—confirm latest percentages in your PSI CIB)",
-  "illinois-practice-test": "IDFPR / PSI Illinois Real Estate Candidate Information Booklet (June 24, 2026; 40 scored state items across 4 domains)",
-  "massachusetts-practice-test": "MA Board of Registration of Real Estate Brokers & Salespersons / PSI Salesperson State Outline (40 scored state items across 9 domains—confirm exact live weights in your current PSI CIB)",
-  "arizona-practice-test": "ADRE / Pearson VUE 2026 Arizona Salesperson State Content Outline (effective Jan 1, 2026; 60 scored state items across 11 domains)",
-  "michigan-practice-test": "MI LARA / PSI Michigan Real Estate Salesperson Examination Content Outline (35 scored state items across 5 domains)",
-};
-
 export default async function StateRealEstatePage({
   params,
 }: {
@@ -60,7 +44,7 @@ export default async function StateRealEstatePage({
     new Set(st.stateSpecificQuestions.map((q) => q.statuteRef).filter(Boolean)),
   ).join("; ");
   const weightSource =
-    STATE_WEIGHT_SOURCE[st.slug] || `${st.agency} (${st.testingVendor}) published examination outline`;
+    st.weightSource || `${st.agency} (${st.testingVendor}) published examination outline`;
 
   const allFaqs = [
     ...st.faq,
@@ -185,7 +169,7 @@ export default async function StateRealEstatePage({
                   </th>
                   <td className="px-5 py-3 text-xs text-slate-700">
                     $0 forever — no login, no email wall, no credit card, all explanations unlocked (progress saved locally
-                    in browser) · Last verified {st.slug === "michigan-practice-test" || st.slug === "arizona-practice-test" ? "December 24, 2026" : st.slug === "massachusetts-practice-test" ? "December 23, 2026" : st.slug === "illinois-practice-test" ? "December 22, 2026" : st.slug === "washington-practice-test" ? "December 21, 2026" : st.slug === "ohio-practice-test" ? "December 20, 2026" : st.slug === "pennsylvania-practice-test" ? "December 19, 2026" : "December 18, 2026"}
+                    in browser) · Last verified {st.verifiedDate || "December 18, 2026"}
                   </td>
                 </tr>
               </tbody>
@@ -226,7 +210,7 @@ export default async function StateRealEstatePage({
                 Real Estate Math Practice Test
               </Link>{" "}
               with step-by-step T-chart hints and printable worksheets.
-              {(st.slug === "pennsylvania-practice-test" || st.slug === "ohio-practice-test" || st.slug === "washington-practice-test" || st.slug === "illinois-practice-test" || st.slug === "massachusetts-practice-test" || st.slug === "arizona-practice-test" || st.slug === "michigan-practice-test") && (
+              {st.showVocabLink && (
                 <>
                   {" "}
                   Drilling legal terms? Open our{" "}
@@ -360,34 +344,10 @@ export default async function StateRealEstatePage({
         {st.recentUpdates && st.recentUpdates.length > 0 && (
           <section className="ex-card p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-fg">
-              {st.slug === "michigan-practice-test"
-                ? "2024–2026 Michigan Licensing, CE & Practice Updates"
-                : st.slug === "arizona-practice-test"
-                ? "2026 Arizona Exam Format & Statutory Updates"
-                : st.slug === "massachusetts-practice-test"
-                ? "2024–2026 Massachusetts Statutory & Regulatory Updates"
-                : st.slug === "illinois-practice-test"
-                ? "2025–2026 Illinois Licensing, Fee & PSI Rule Updates"
-                : st.slug === "washington-practice-test"
-                ? "SB 5191 Agency Law (2024) & 2027 Washington REET Threshold Updates"
-                : st.slug === "ohio-practice-test"
-                ? "HB 238 (Effective April 9, 2025) & Recent Ohio Licensing Updates"
-                : `Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
+              {st.recentUpdatesHeading || `Beyond the 03/2026 Exam Outline — Recent ${st.stateName} Practice Updates`}
             </h2>
             <p className="mt-1 text-xs text-slate-600">
-              {st.slug === "michigan-practice-test"
-                ? "Key Michigan licensing, CE, and practice updates verified against 2023 PA 246 (MCL 339.2504a), LARA General Rules (eff. June 4, 2025), MCL 339.2517, and Michigan Treasury guidance. Always verify live exam-day rules in your current PSI Candidate Information Bulletin."
-                : st.slug === "arizona-practice-test"
-                ? "Key 2026 Arizona exam-structure and statutory updates verified against the February 2026 Pearson VUE Candidate Handbook, azre.gov, and A.R.S. Title 32 & Title 33."
-                : st.slug === "massachusetts-practice-test"
-                ? "Active Massachusetts statutory and regulatory changes verified against Mass.gov (M.G.L. c. 112 § 87DDD½, 760 CMR 74.00, and M.G.L. c. 188). PSI exam-bank updates can lag behind new enactments—always verify current testable scope in the official PSI Candidate Information Bulletin."
-                : st.slug === "illinois-practice-test"
-                ? "Key Illinois statutory, fee, and exam-process updates verified against 68 Ill. Adm. Code 1450.130, IDFPR DRE guidance, and the June 24, 2026 PSI Candidate Information Booklet."
-                : st.slug === "washington-practice-test"
-                ? "Key Washington statutory and tax updates verified against RCW Chapter 18.86 (SB 5191) and WA Department of Revenue (REET) guidance. Always confirm exact live exam-form cutovers in your PSI Candidate Information Bulletin."
-                : st.slug === "ohio-practice-test"
-                ? "Key Ohio statutory and exam-process updates verified against ORC Chapter 4735 and ODRE guidance so you do not study outdated 120-hour rules."
-                : "Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms."}
+              {st.recentUpdatesIntro || "Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms."}
             </p>
             <div className="mt-4 space-y-3">
               {st.recentUpdates.map((upd) => (

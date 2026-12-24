@@ -33,11 +33,30 @@ export interface StateExamSpec {
   hardNumbers?: { number: string; rule: string; statute: string }[];
   recentUpdates?: { title: string; summary: string }[];
   officialLinks?: { label: string; href: string }[];
+  /** 上线时间（ISO），供全站最新考试槽位排序 */
+  publishedAt: string;
+  /** 最近核验日期（展示于 Quick Specs 表），默认 December 18, 2026 */
+  verifiedDate?: string;
+  /** 官方考纲权重出处（展示于 Quick Specs 表） */
+  weightSource?: string;
+  /** 是否在 Exam Structure 卡片附带 Vocabulary Quiz 内链 */
+  showVocabLink?: boolean;
+  /** recentUpdates 区块标题与导语 */
+  recentUpdatesHeading?: string;
+  recentUpdatesIntro?: string;
+  /** llms.txt 标题与描述（留空则自动按州名/机构派生） */
+  llmsTitle?: string;
+  llmsDescription?: string;
 }
 
 export const REAL_ESTATE_STATES: StateExamSpec[] = [
   {
     slug: "florida-practice-test",
+    publishedAt: "2026-12-10T12:00:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "DBPR / FREC Candidate Information Booklet (19 official exam areas)",
+    llmsTitle: "Florida Real Estate Exam Practice Test (FREC / DBPR)",
+    llmsDescription: "Chapter 475 & FREC Rule 61J2 state-law drill, 100-question 75% blueprint specs, and watermark-free print sheet.",
     stateCode: "FL",
     stateName: "Florida",
     agency: "Florida Real Estate Commission (FREC / DBPR)",
@@ -89,6 +108,11 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "texas-practice-test",
+    publishedAt: "2026-12-10T12:01:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "TREC / Pearson VUE Candidate Handbook (80 National + 40 State scored separately)",
+    llmsTitle: "Texas Real Estate Exam Practice Test (TREC)",
+    llmsDescription: "Occupations Code Ch. 1101 & TREC Rules state-law drill, 80 National + 40 State blueprint specs, and watermark-free print sheet.",
     stateCode: "TX",
     stateName: "Texas",
     agency: "Texas Real Estate Commission (TREC)",
@@ -139,6 +163,11 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "california-practice-test",
+    publishedAt: "2026-12-10T12:02:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "CA DRE RE 425 Salesperson Exam Content (approximate official percentages)",
+    llmsTitle: "California Real Estate Exam Practice Test (DRE)",
+    llmsDescription: "CA DRE RE 425 & Business & Professions Code state-law drill, 150-question 70% blueprint specs, and watermark-free print sheet.",
     stateCode: "CA",
     stateName: "California",
     agency: "California Department of Real Estate (DRE)",
@@ -192,6 +221,11 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "new-york-practice-test",
+    publishedAt: "2026-12-10T12:03:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "Estimated from NY DOS 77-hour pre-licensing curriculum (NY DOS does not publish official exam percentage weights or numeric pass cutoff)",
+    llmsTitle: "New York Real Estate Exam Practice Test (NY DOS)",
+    llmsDescription: "NY Real Property Law Art. 12-A state-law drill, 90-minute 77-hour curriculum specs (noting NY DOS does not publish official weights), and print sheet.",
     stateCode: "NY",
     stateName: "New York",
     agency: "New York Department of State (NY DOS)",
@@ -244,6 +278,11 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "georgia-practice-test",
+    publishedAt: "2026-12-10T12:04:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "GREC / PSI Georgia Real Estate Candidate Information Bulletin (National + GA State)",
+    llmsTitle: "Georgia Real Estate Exam Practice Test (GREC / PSI)",
+    llmsDescription: "O.C.G.A. Title 43 Ch. 40 & BRRETA state-law drill, PSI blueprint specs, and watermark-free print sheet.",
     stateCode: "GA",
     stateName: "Georgia",
     agency: "Georgia Real Estate Commission (GREC)",
@@ -294,6 +333,11 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "north-carolina-practice-test",
+    publishedAt: "2026-12-10T12:05:00+08:00",
+    verifiedDate: "December 18, 2026",
+    weightSource: "NCREC / Pearson VUE Broker Examination Handbook (80 National + 60 State scored separately)",
+    llmsTitle: "North Carolina Real Estate Exam Practice Test (NCREC)",
+    llmsDescription: "N.C.G.S. Ch. 93A & 21 NCAC 58A state-law drill, 80 National + 60 State 75% blueprint specs, and watermark-free print sheet.",
     stateCode: "NC",
     stateName: "North Carolina",
     agency: "North Carolina Real Estate Commission (NCREC)",
@@ -344,6 +388,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "pennsylvania-practice-test",
+    publishedAt: "2026-12-19T18:30:00+08:00",
+    verifiedDate: "December 19, 2026",
+    weightSource: "PA State Real Estate Commission / Pearson VUE Content Outline 093901 (State outline 03/2026, 40 scored items across 5 domains)",
+    showVocabLink: true,
+    recentUpdatesHeading: "Beyond the 03/2026 Exam Outline — Recent Pennsylvania Practice Updates",
+    recentUpdatesIntro: "Recent statutory enactments for licensee awareness. Pearson VUE has not publicly confirmed whether late-2026 enactments are yet tested on live exam forms.",
+    llmsTitle: "Pennsylvania Real Estate Exam Practice Test (PA Real Estate Commission / Pearson VUE)",
+    llmsDescription: "48 PA state-law questions (63 P.S. RELRA, 49 Pa. Code Ch. 35, 68 Pa. C.S. Ch. 73) + 20 national drills, 5-domain PA blueprint filter, 80 National (150m) + 40 State (60m) + 10–20 pretest specs ($52 combined), PA hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "PA",
     stateName: "Pennsylvania",
     agency: "Pennsylvania State Real Estate Commission (BPOA / DOS)",
@@ -473,6 +525,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "ohio-practice-test",
+    publishedAt: "2026-12-20T18:30:00+08:00",
+    verifiedDate: "December 20, 2026",
+    weightSource: "ODRE / PSI Ohio Real Estate Salesperson Examination Content Outline (40 scored state items across 4 domains)",
+    showVocabLink: true,
+    recentUpdatesHeading: "HB 238 (Effective April 9, 2025) & Recent Ohio Licensing Updates",
+    recentUpdatesIntro: "Key Ohio statutory and exam-process updates verified against ORC Chapter 4735 and ODRE guidance so you do not study outdated 120-hour rules.",
+    llmsTitle: "Ohio Real Estate Exam Practice Test (ODRE / PSI)",
+    llmsDescription: "48 Ohio state-law questions (ORC Ch. 4735, ORC § 4112.02(H), ORC § 5302.30, OAC 1301:5) + 20 national drills, 4-domain ODRE/PSI blueprint filter, 80 National (120m) + 40 State (60m) 70% specs, HB 238 100-hour & Broker reform updates, 8-item Ohio hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "OH",
     stateName: "Ohio",
     agency: "Ohio Division of Real Estate and Professional Licensing (ODRE)",
@@ -601,6 +661,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "washington-practice-test",
+    publishedAt: "2026-12-21T18:35:00+08:00",
+    verifiedDate: "December 21, 2026",
+    weightSource: "WA DOL / PSI Broker State Examination Content Areas (30 scored state items; approximate weights—confirm latest percentages in your PSI CIB)",
+    showVocabLink: true,
+    recentUpdatesHeading: "SB 5191 Agency Law (2024) & 2027 Washington REET Threshold Updates",
+    recentUpdatesIntro: "Key Washington statutory and tax updates verified against RCW Chapter 18.86 (SB 5191) and WA Department of Revenue (REET) guidance. Always confirm exact live exam-form cutovers in your PSI Candidate Information Bulletin.",
+    llmsTitle: "Washington Real Estate Exam Practice Test (WA DOL / PSI)",
+    llmsDescription: "48 Washington state-law questions (RCW 18.85, SB 5191 / RCW 18.86, Form 17 / RCW 64.06, WA REET / RCW 82.45, WAC 308-124C/E) + 20 national drills, 4-domain WA state filter, 100 National + 30 State independent 70 scaled score specs, SB 5191 & 2027-01-01 REET threshold updates, 8-item WA hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "WA",
     stateName: "Washington",
     agency: "Washington State Department of Licensing (WA DOL)",
@@ -728,6 +796,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "illinois-practice-test",
+    publishedAt: "2026-12-22T18:45:00+08:00",
+    verifiedDate: "December 22, 2026",
+    weightSource: "IDFPR / PSI Illinois Real Estate Candidate Information Booklet (June 24, 2026; 40 scored state items across 4 domains)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2025–2026 Illinois Licensing, Fee & PSI Rule Updates",
+    recentUpdatesIntro: "Key Illinois statutory, fee, and exam-process updates verified against 68 Ill. Adm. Code 1450.130, IDFPR DRE guidance, and the June 24, 2026 PSI Candidate Information Booklet.",
+    llmsTitle: "Illinois Real Estate Exam Practice Test (IDFPR / PSI)",
+    llmsDescription: "48 Illinois state-law questions (225 ILCS 454, 68 Ill. Adm. Code 1450, 765 ILCS 77, 775 ILCS 5, 420 ILCS 46, 35 ILCS 200/31-10) + 20 national drills, 4-domain 6/24/2026 PSI blueprint filter, 100 National (150m, 70% = scaled 75) + 40 IL State (90m, 75%) specs, $150 fee & 2026 Endorsement updates, 8-item IL hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "IL",
     stateName: "Illinois",
     agency: "Illinois Department of Financial and Professional Regulation (IDFPR / DRE)",
@@ -854,6 +930,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "massachusetts-practice-test",
+    publishedAt: "2026-12-23T18:48:00+08:00",
+    verifiedDate: "December 23, 2026",
+    weightSource: "MA Board of Registration of Real Estate Brokers & Salespersons / PSI Salesperson State Outline (40 scored state items across 9 domains—confirm exact live weights in your current PSI CIB)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2024–2026 Massachusetts Statutory & Regulatory Updates",
+    recentUpdatesIntro: "Active Massachusetts statutory and regulatory changes verified against Mass.gov (M.G.L. c. 112 § 87DDD½, 760 CMR 74.00, and M.G.L. c. 188). PSI exam-bank updates can lag behind new enactments—always verify current testable scope in the official PSI Candidate Information Bulletin.",
+    llmsTitle: "Massachusetts Real Estate Exam Practice Test (MA Board / PSI)",
+    llmsDescription: "48 Massachusetts state-law questions (M.G.L. c. 112, 254 CMR 3.00, c. 151B, c. 93A, c. 186 § 15B, Title 5, c. 148 § 26F/26F½, c. 64D § 1, c. 188) + 20 national diagnostic drills, 9-domain MA state filter, 80 National (150m) + 40 MA State (90m) independent 70% specs, 2024–2026 rental broker fee & home inspection waiver updates, 8-item MA hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "MA",
     stateName: "Massachusetts",
     agency: "Massachusetts Board of Registration of Real Estate Brokers and Salespersons (DOL)",
@@ -990,6 +1074,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "arizona-practice-test",
+    publishedAt: "2026-12-24T19:00:00+08:00",
+    verifiedDate: "December 24, 2026",
+    weightSource: "ADRE / Pearson VUE 2026 Arizona Salesperson State Content Outline (effective Jan 1, 2026; 60 scored state items across 11 domains)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2026 Arizona Exam Format & Statutory Updates",
+    recentUpdatesIntro: "Key 2026 Arizona exam-structure and statutory updates verified against the February 2026 Pearson VUE Candidate Handbook, azre.gov, and A.R.S. Title 32 & Title 33.",
+    llmsTitle: "Arizona Real Estate Exam Practice Test (ADRE / Pearson VUE)",
+    llmsDescription: "48 Arizona state-law diagnostic questions (A.R.S. Title 32 Ch. 20, Title 33, § 25-214, § 45-576, A.A.C. Title 4 Ch. 28) + 20 national drills, 11-domain 2026 Pearson VUE state filter, 80 General (150m) + 60 AZ State (90m) independent 75% specs, 2026 two-part split & three-exam distinction updates, 8-item AZ hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "AZ",
     stateName: "Arizona",
     agency: "Arizona Department of Real Estate (ADRE)",
@@ -1128,6 +1220,14 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
   },
   {
     slug: "michigan-practice-test",
+    publishedAt: "2026-12-24T19:16:00+08:00",
+    verifiedDate: "December 24, 2026",
+    weightSource: "MI LARA / PSI Michigan Real Estate Salesperson Examination Content Outline (35 scored state items across 5 domains)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2024–2026 Michigan Licensing, CE & Practice Updates",
+    recentUpdatesIntro: "Key Michigan licensing, CE, and practice updates verified against 2023 PA 246 (MCL 339.2504a), LARA General Rules (eff. June 4, 2025), MCL 339.2517, and Michigan Treasury guidance. Always verify live exam-day rules in your current PSI Candidate Information Bulletin.",
+    llmsTitle: "Michigan Real Estate Exam Practice Test (MI LARA / PSI)",
+    llmsDescription: "48 Michigan state-law diagnostic questions (MCL 339.2501–339.2518, MCL 339.602, R. 339.22313, MCL 565.951–565.966, MCL 559.184, MCL 207.525/207.504, MCL 211.27a/211.7cc, MCL 37.2502, MCL 554.602/609, MCL 286.473) + 20 national drills, 5-domain PSI state filter, 115-question combined 70% (80/115) 180-minute specs ($79 PSI / $88 MiPLUS), 2024–2026 CE & practice updates, 8-item MI hard-number cheat sheet, and watermark-free print sheet.",
     stateCode: "MI",
     stateName: "Michigan",
     agency: "Michigan Department of Licensing and Regulatory Affairs (LARA — BPL & Board of Real Estate Brokers and Salespersons)",

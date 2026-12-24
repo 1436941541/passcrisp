@@ -1,7 +1,13 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, CheckCircle2, Clock, ShieldCheck } from "lucide-react";
+import { ArrowRight, BookOpen, CheckCircle2, Clock, Layers, ShieldCheck } from "lucide-react";
 import Footer from "@/components/shell/Footer";
 import Header from "@/components/shell/Header";
+import {
+  EXAM_CATEGORIES,
+  EXAM_REGISTRY,
+  getCategoryExamCount,
+  getLatestExams,
+} from "@/data/catalog";
 import { REAL_ESTATE_STATES } from "@/data/exams";
 import { pageMeta } from "@/lib/meta";
 import { SITE_DESCRIPTION, SITE_KEYWORDS, SITE_NAME } from "@/lib/site";
@@ -26,7 +32,7 @@ export default function HomePage() {
   const popularStates = POPULAR_STATE_SLUGS.map((slug) =>
     REAL_ESTATE_STATES.find((st) => st.slug === slug),
   ).filter((st): st is NonNullable<typeof st> => Boolean(st));
-  const latestStates = [...REAL_ESTATE_STATES].reverse().slice(0, 4);
+  const latestExams = getLatestExams(6);
 
   return (
     <>
@@ -99,31 +105,102 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Value Props */}
-        <section className="mt-14 grid gap-4 md:grid-cols-3">
-          {[
-            {
-              icon: BookOpen,
-              title: "Built from Official Blueprints",
-              desc: "Every state exam mirrors published regulator outlines (FREC, TREC, DRE, NY DOS, USCIS) with statute references.",
-            },
-            {
-              icon: Clock,
-              title: "Study Mode + Timed Simulation",
-              desc: "Learn with instant explanations per question or test your pacing under a real countdown timer and topic breakdown.",
-            },
-            {
-              icon: ShieldCheck,
-              title: "Zero Login or Paywall",
-              desc: "No email gates, no credit card trials, and no locked answer explanations. Open any exam and start practicing immediately.",
-            },
-          ].map((item) => (
-            <div key={item.title} className="ex-card p-6">
-              <item.icon size={22} className="text-[#1D4ED8]" />
-              <h2 className="mt-3 text-base font-extrabold text-fg">{item.title}</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{item.desc}</p>
+        {/* All Exam Categories (registry-driven top-level directory for all exam tracks) */}
+        <section className="mt-14" aria-labelledby="all-exam-categories-heading">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="inline-flex items-center gap-1.5 text-xs font-extrabold tracking-[0.18em] text-[#1D4ED8] uppercase">
+                <Layers size={13} /> ALL CERTIFICATION TRACKS
+              </p>
+              <h2
+                id="all-exam-categories-heading"
+                className="mt-1 font-display text-3xl font-bold text-fg"
+              >
+                Browse Free Practice Exams by Category
+              </h2>
             </div>
-          ))}
+            <span className="font-mono text-xs font-bold text-slate-500">
+              {EXAM_CATEGORIES.length} Tracks · {EXAM_REGISTRY.length} Free Exams
+            </span>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {EXAM_CATEGORIES.map((cat) => {
+              const count = getCategoryExamCount(cat.id);
+              return (
+                <Link
+                  key={cat.id}
+                  href={cat.href}
+                  className="ex-card ex-card-hover flex flex-col justify-between p-6"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="rounded-md bg-slate-900 px-2.5 py-0.5 font-mono text-[11px] font-bold text-amber-300">
+                        {cat.badge}
+                      </span>
+                      <span className="font-mono text-xs font-bold text-[#1D4ED8]">
+                        {count} {count === 1 ? "Exam" : "Exams"}
+                      </span>
+                    </div>
+                    <h3 className="mt-3 font-display text-2xl font-bold text-fg">{cat.name}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{cat.summary}</p>
+                  </div>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#EA580C]">
+                    {cat.ctaLabel} <ArrowRight size={15} />
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Latest Practice Exams (fixed 6-card 2x3 grid across all categories) */}
+        <section className="mt-16" data-latest-strip>
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-extrabold tracking-[0.18em] text-[#EA580C] uppercase">
+                RECENTLY ADDED
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-bold text-fg">
+                Latest Practice Exams
+              </h2>
+            </div>
+            <Link href="/changelog" className="text-xs font-bold text-[#1D4ED8] hover:underline">
+              Full Launch Log ({EXAM_REGISTRY.length} Exams) →
+            </Link>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {latestExams.map((exam, idx) => (
+              <Link
+                key={exam.href}
+                href={exam.href}
+                className="ex-card ex-card-hover flex flex-col justify-between p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-md bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-amber-300">
+                      {exam.badge}
+                    </span>
+                    {idx === 0 ? (
+                      <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[11px] font-extrabold text-[#EA580C]">
+                        NEW
+                      </span>
+                    ) : (
+                      <span className="font-mono text-[11px] font-semibold text-slate-500">
+                        {exam.meta}
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-2.5 text-base font-extrabold text-fg">{exam.title}</h3>
+                  <p className="mt-0.5 text-xs text-fg-muted">{exam.subtitle}</p>
+                </div>
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
+                  {exam.cta} <ArrowRight size={13} />
+                </span>
+              </Link>
+            ))}
+          </div>
         </section>
 
         {/* Popular Real Estate States (featured core 6 states + core drills) */}
@@ -244,53 +321,31 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Latest Practice Exams (fixed 4-card grid matching Top States above) */}
-        <section className="mt-16" data-latest-strip>
-          <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <p className="text-xs font-extrabold tracking-[0.18em] text-[#EA580C] uppercase">
-                RECENTLY ADDED
-              </p>
-              <h2 className="mt-1 font-display text-2xl font-bold text-fg">
-                Latest Practice Exams
-              </h2>
+        {/* Value Props */}
+        <section className="mt-16 grid gap-4 md:grid-cols-3">
+          {[
+            {
+              icon: BookOpen,
+              title: "Built from Official Blueprints",
+              desc: "Every state exam mirrors published regulator outlines (FREC, TREC, DRE, NY DOS, USCIS) with statute references.",
+            },
+            {
+              icon: Clock,
+              title: "Study Mode + Timed Simulation",
+              desc: "Learn with instant explanations per question or test your pacing under a real countdown timer and topic breakdown.",
+            },
+            {
+              icon: ShieldCheck,
+              title: "Zero Login or Paywall",
+              desc: "No email gates, no credit card trials, and no locked answer explanations. Open any exam and start practicing immediately.",
+            },
+          ].map((item) => (
+            <div key={item.title} className="ex-card p-6">
+              <item.icon size={22} className="text-[#1D4ED8]" />
+              <h2 className="mt-3 text-base font-extrabold text-fg">{item.title}</h2>
+              <p className="mt-1.5 text-sm leading-relaxed text-fg-muted">{item.desc}</p>
             </div>
-            <Link href="/real-estate" className="text-xs font-bold text-[#1D4ED8] hover:underline">
-              All {REAL_ESTATE_STATES.length} State Exams →
-            </Link>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {latestStates.map((st, idx) => (
-              <Link
-                key={st.slug}
-                href={`/real-estate/${st.slug}`}
-                className="ex-card ex-card-hover flex flex-col justify-between p-4"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-md bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-amber-300">
-                      {st.stateCode}
-                    </span>
-                    {idx === 0 ? (
-                      <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[11px] font-extrabold text-[#EA580C]">
-                        NEW
-                      </span>
-                    ) : (
-                      <span className="font-mono text-[11px] font-semibold text-slate-500">
-                        {st.officialQuestions}
-                      </span>
-                    )}
-                  </div>
-                  <h3 className="mt-2.5 text-base font-extrabold text-fg">{st.stateName}</h3>
-                  <p className="mt-0.5 text-xs text-fg-muted">Pass: {st.passingScore}</p>
-                </div>
-                <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
-                  Practice Free <ArrowRight size={13} />
-                </span>
-              </Link>
-            ))}
-          </div>
+          ))}
         </section>
       </main>
       <Footer />
