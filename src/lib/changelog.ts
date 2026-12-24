@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-24",
+    version: "v1.12.0",
+    title: "Launched Free Michigan Real Estate Exam Practice Test (48 MI State-Law Qs & 5-Domain PSI Filter)",
+    summary:
+      "Added /real-estate/michigan-practice-test with 48 statute-cited Michigan state-law diagnostic questions plus 20 national drills, 5-domain PSI state-outline filtering, 2024–2026 Michigan CE & practice updates, and an 8-item Michigan hard-number statutory cheat sheet.",
+    href: "/real-estate/michigan-practice-test",
+    linkLabel: "Open Michigan Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Michigan state-law scenario & math questions aligned proportionally to all 5 official PSI Michigan Salesperson state domains citing MCL 339.2501–339.2518 (Occupational Code Art. 25), MCL 339.602, R. 339.22313, MCL 565.951–565.966 (Seller Disclosure Act), MCL 559.184, MCL 207.525 & 207.504 (Transfer Taxes), MCL 211.27a & 211.7cc (Proposal A & PRE), MCL 37.2502 (Elliott-Larsen), MCL 554.602/609, and MCL 286.473.",
+      "Added verified 2024–2026 Michigan updates covering the 18-hour CE mandate (2023 PA 246 / MCL 339.2504a eff. Feb 13, 2024; LARA General Rules eff. June 4, 2025), the Aug 2024 NAR written buyer agreement rule, 2026 Proposal A 1.027 inflation cap, combined 80/115 PSI scoring, and official pass-rate transparency.",
+      "Added an 8-item Michigan Hard-Number Statutory Cheat Sheet (2 banking days / 3 yrs trust records, 72h/120h Seller Disclosure rescission, 9 business days new condo withdrawal, $4.30/$500 transfer tax rounded UP, 5% or CPI 1.027 & 18 mills PRE, 1.5x/30d security deposit, 40h/18h CE/$88+$79, and 18-month complaint / $10,000 fine / No Recovery Fund) plus one-click 5-domain filters and watermark-free Print MI Sheet.",
+    ],
+  },
+  {
+    date: "2026-12-24",
     version: "v1.11.0",
     title: "Launched Free Arizona Real Estate Exam Practice Test (48 AZ State-Law Qs & 2026 Two-Part Format)",
     summary:

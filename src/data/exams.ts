@@ -1126,6 +1126,138 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "michigan-practice-test",
+    stateCode: "MI",
+    stateName: "Michigan",
+    agency: "Michigan Department of Licensing and Regulatory Affairs (LARA — BPL & Board of Real Estate Brokers and Salespersons)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "115 scored (80+35)",
+    examFormat: "Single Combined Exam: 80 National + 35 MI State (115 scored + 1–10 unscored pretest items)",
+    timeLimitLabel: "180 min (3 hrs)",
+    passingScore: "70% (80/115)",
+    passPercentNum: 70,
+    examFee: "$79 PSI ($88 MiPLUS)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Michigan Real Estate Exam Practice Test (MI PSI 2026)",
+    seoDescription:
+      "Free Michigan LARA / PSI real estate practice test with 48 statute-cited MI state questions, 20 national drills, 5-domain filters, and zero login.",
+    keywords: [
+      "michigan real estate exam practice test",
+      "michigan real estate exam practice test free",
+      "michigan real estate license practice test",
+      "michigan real estate exam practice questions",
+      "michigan real estate exam sample questions",
+      "psi real estate exam michigan practice test",
+    ],
+    topicWeights: [
+      { topic: "Additional State Topics — Transfer Tax, Fair Housing, Condo, Landlord-Tenant (12/35 Qs)", percent: 34.3 },
+      { topic: "Statutory Requirements Governing Licensees — Art. 25 & Trust Accounts (10/35 Qs)", percent: 28.6 },
+      { topic: "Licensing Requirements — 40h Pre-License, MiPLUS, CE & Renewal (5/35 Qs)", percent: 14.3 },
+      { topic: "Contractual Relationships — Agency Disclosure, Designated/Dual Agency & SPA (5/35 Qs)", percent: 14.3 },
+      { topic: "Duties & Powers of the Department & Real Estate Board (3/35 Qs)", percent: 8.6 },
+    ],
+    highFailTopics: [
+      "Combined 80/115 scoring vs. legal-wording traps: PSI grades the 80 National and 35 Michigan State items as one combined 115-question exam requiring 80 correct (70%)—not separate section cutoffs. Candidates scoring 90%+ on definition drills still miss by 2–4 questions on PSI's MUST/EXCEPT scenario wording; aim for 80%+ on unfamiliar scenario drills before paying another $79 retake fee.",
+      "Occupational Code Art. 25 & Trust Accounts (MCL 339.2501–2518): brokers must deposit earnest money into a non-interest-bearing demand trust account within 2 banking days after notice of acceptance by all parties (R. 339.22313) and retain records for 3 years. Michigan has NO Real Estate Recovery Fund, LARA complaints must be filed within 18 months, and administrative fines reach up to $10,000 (MCL 339.602).",
+      "Seller Disclosure (72h / 120h), New Condo (9 days) & Security Deposit (1.5x / 30 days): under MCL 565.954 (1–4 units), late Seller Disclosure delivery after a binding purchase agreement gives the buyer 72 hours (in person) or 120 hours (registered mail) to terminate before deed transfer. New condo buyers have 9 business days to withdraw (MCL 559.184), and residential security deposits cap at 1.5 months' rent with 30-day itemized return (MCL 554.602, 554.609).",
+      "Transfer Tax ($4.30/$500 rounded UP), Proposal A & Elliott-Larsen Fair Housing: State transfer tax is $3.75/$500 (MCL 207.525) plus $0.55/$500 standard county tax (MCL 207.504; up to $0.75/$500 only in counties ≥2M population), totaling $4.30/$500 rounded UP to the next $500 increment. Proposal A (MCL 211.27a, practical MI property-tax topic not separately named in PSI's 5-domain table) caps Taxable Value growth at 5% or CPI (1.027 / 2.7% for 2026) until non-exempt transfer uncapping; Elliott-Larsen (MCL 37.2502) adds age, marital status, sexual orientation, and gender identity/expression to housing (height and weight apply to employment, not housing).",
+    ],
+    examDayNote:
+      "Per LARA guidance and the PSI Michigan Candidate Information Bulletin, Salesperson candidates complete 40 hours of LARA-approved pre-licensing education (including at least 4 hours of civil rights and fair housing), apply through MiPLUS ($88, covering the 3-year license fee), and book the 180-minute PSI exam ($79 per attempt; unlimited retakes with no waiting period; 1-year validity on application payment, exam eligibility, and passing scores). Michigan does NOT require upfront fingerprinting before testing (Live Scan is only triggered by MiPLUS disclosure review) and offers NO interstate license reciprocity. PSI allows a silent, battery-operated, non-programmable handheld calculator without paper tape or an alphabetic keyboard at test centers (and provides an on-screen calculator); confirm current calculator and remote-proctoring rules in your latest PSI Candidate Information Bulletin before exam day. Note: neither LARA nor PSI publishes an official statewide exam pass rate—online percentages (~53%–65%) are third-party estimates.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Michigan LARA Real Estate Licensing",
+        href: "https://www.michigan.gov/realestate",
+      },
+      {
+        label: "PSI Michigan Real Estate Exam Portal (MIRE)",
+        href: "https://test-takers.psiexams.com/mire",
+      },
+      {
+        label: "Michigan Occupational Code Art. 25 (MCL 339.2501+)",
+        href: "https://legislature.mi.gov/Laws/MCL?objectName=mcl-299-1980-25",
+      },
+      {
+        label: "Michigan Treasury — State Real Estate Transfer Tax (SRETT)",
+        href: "https://www.michigan.gov/taxes/business-taxes/misc/state-real-estate-transfer-tax-srett",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "2 banking days / 3 yrs",
+        rule: "Deadline for a Michigan broker to deposit earnest money into a non-interest-bearing demand trust account after notice of acceptance by all parties; trust records must be retained at least 3 years",
+        statute: "MCL 339.2512; R. 339.22313",
+      },
+      {
+        number: "72 hrs / 120 hrs",
+        rule: "Buyer rescission window if the 1–4 unit Seller Disclosure Statement is delivered AFTER a binding purchase agreement (72 hours in person; 120 hours by registered mail; terminates at deed transfer)",
+        statute: "MCL 565.954 (PA 92 of 1993)",
+      },
+      {
+        number: "9 business days",
+        rule: "Withdrawal right for a buyer purchasing a new condominium unit directly from a developer after receiving all required condominium disclosure documents",
+        statute: "MCL 559.184 (Condominium Act)",
+      },
+      {
+        number: "$4.30 / $500 (round UP)",
+        rule: "Combined standard Michigan real estate transfer tax: $3.75/$500 State (SRETT) + $0.55/$500 County (0.86% total; counties ≥2M population may charge up to $0.75/$500). Assessed per $500 or fraction thereof, rounded UP",
+        statute: "MCL 207.525; MCL 207.504",
+      },
+      {
+        number: "5% or CPI (1.027) / 18 mills",
+        rule: "Proposal A caps annual Taxable Value growth at the lesser of 5% or CPI (2026 inflation multiplier: 1.027 = 2.7%) until a non-exempt transfer triggers uncapping; Principal Residence Exemption (Form 2368) exempts up to 18 mills of local school operating tax (deadlines: June 1 summer / Nov 1 winter); Property Transfer Affidavit due within 45 days",
+        statute: "MCL 211.27a; MCL 211.7cc",
+      },
+      {
+        number: "1.5 months / 30 days",
+        rule: "Maximum residential security deposit in Michigan (1.5 months' rent); landlord must return deposit or mail itemized damages list within 30 days after lease termination and forwarding address",
+        statute: "MCL 554.602; MCL 554.609",
+      },
+      {
+        number: "40h / 18h CE / $88+$79",
+        rule: "40-hour pre-licensing course (incl. ≥4h civil rights/fair housing); $88 MiPLUS application (3-year license) + $79/attempt PSI exam; 3-year renewal ($78, Oct 31 cycle) requires 18h CE (2023 PA 246 / LARA Rules: ≥2h legal + ≥1h fair housing annually + 9h elective; retain proof 4 years)",
+        statute: "MCL 339.2504; MCL 339.2504a",
+      },
+      {
+        number: "18 mos / $10,000 / $0 Fund",
+        rule: "Deadline to file a LARA disciplinary complaint (18 months from violation or transaction completion, whichever is later); max administrative fine $10,000 (plus suspension, revocation, censure, or restitution); Michigan has NO Real Estate Recovery Fund",
+        statute: "MCL 339.2512; MCL 339.602(e)",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "Updated 18-Hour Continuing Education Mandate — 2023 PA 246 & 2025 LARA General Rules",
+        summary:
+          "Under 2023 PA 246 (MCL 339.2504a, effective February 13, 2024) and LARA's updated General Rules (effective June 4, 2025), Michigan's 3-year renewal cycle ($78 fee; Oct 31 cycle expiration) requires 18 hours of CE including at least 2 hours of legal education AND at least 1 hour of fair housing per license year (9 mandatory hours + 9 elective hours). Licensees must retain CE completion certificates for 4 years because LARA does not store individual CE records.",
+      },
+      {
+        title: "Aug 2024 NAR Written Buyer Agreement, 2026 Proposal A Cap (1.027) & Pass-Rate Transparency",
+        summary:
+          "Michigan law already requires a written Service Provision Agreement to create agency (MCL 339.2517), and the August 2024 NAR settlement further requires REALTOR®-affiliated agents to sign a written buyer agreement before touring homes. For 2026 Michigan property-tax drills, the Proposal A inflation multiplier is 1.027 (2.7% cap). Note also that neither LARA nor PSI publishes an official statewide exam pass rate—online percentages (~53%–65%) are third-party estimates.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["michigan-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Michigan real estate exam, and is it scored combined or separately?",
+        a: "The Michigan PSI Salesperson exam has 115 scored questions (80 National + 35 Michigan State) plus 1–10 unscored pretest items across 180 minutes. PSI grades it as one combined 115-question exam requiring 70% overall (80 correct out of 115)—not two separate passing scores. Even so, aim for at least 80% on both national and Michigan state-law practice drills to build a safe margin.",
+      },
+      {
+        q: "Does Michigan require fingerprinting or offer real estate license reciprocity?",
+        a: "Michigan does NOT require upfront fingerprinting before scheduling your PSI exam; criminal background disclosures are reviewed through MiPLUS, and Live Scan fingerprints are only required if triggered by your disclosure (an optional $45 Good Moral Character pre-determination is available). Michigan also has NO interstate real estate license reciprocity—out-of-state licensees must apply through LARA and meet Michigan education and exam rules.",
+      },
+      {
+        q: "How much does the Michigan real estate exam cost to retake, and can you bring a calculator?",
+        a: "You pay $88 to LARA via MiPLUS (which includes your 3-year license fee) and $79 per attempt to PSI, with unlimited retakes and no mandatory waiting period (application payment, PSI eligibility, and passing scores each stay valid for 1 year). PSI allows a silent, battery-operated, non-programmable calculator with no paper tape or alphabetic keyboard at test centers (and provides an on-screen calculator); confirm exact rules in your current PSI Candidate Information Bulletin.",
+      },
+      {
+        q: "What are Michigan's updated continuing education (CE) rules, and what is the official pass rate?",
+        a: "Under 2023 PA 246 (MCL 339.2504a) and LARA's 2025 General Rules, Michigan's 3-year renewal cycle ($78 fee) requires 18 hours of CE: at least 2 hours of legal education and 1 hour of fair housing per license year, plus 9 elective hours, with certificates kept by the licensee for 4 years. Neither LARA nor PSI publishes an official Michigan real estate exam pass rate—online percentages (~53%–65%) are third-party estimates.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
