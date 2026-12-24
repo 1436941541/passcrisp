@@ -8,84 +8,83 @@ import {
   getCategoryExamCount,
   getLatestExams,
 } from "@/data/catalog";
-import { REAL_ESTATE_STATES } from "@/data/exams";
 import { pageMeta } from "@/lib/meta";
-import { SITE_DESCRIPTION, SITE_KEYWORDS, SITE_NAME } from "@/lib/site";
+import { SITE_NAME } from "@/lib/site";
+
+const HOME_TITLE = `${SITE_NAME} — Free U.S. License & Certification Practice Exams (No Signup)`;
+const HOME_DESCRIPTION =
+  "Free, no-signup U.S. licensing and certification practice exams built from official public blueprints, with statute-backed answer explanations and timed simulations.";
 
 export const metadata = pageMeta({
-  title: `${SITE_NAME} — Free Real Estate & U.S. Citizenship Practice Exams (No Signup)`,
-  description: SITE_DESCRIPTION,
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
   path: "/",
-  keywords: SITE_KEYWORDS,
+  keywords: [
+    "PassCrisp",
+    "free certification practice exams",
+    "free license exam practice test",
+    "online professional exam prep",
+  ],
 });
 
-const POPULAR_STATE_SLUGS = [
-  "florida-practice-test",
-  "texas-practice-test",
-  "california-practice-test",
-  "new-york-practice-test",
-  "georgia-practice-test",
-  "north-carolina-practice-test",
-];
-
 export default function HomePage() {
-  const popularStates = POPULAR_STATE_SLUGS.map((slug) =>
-    REAL_ESTATE_STATES.find((st) => st.slug === slug),
-  ).filter((st): st is NonNullable<typeof st> => Boolean(st));
   const latestExams = getLatestExams(6);
 
   return (
     <>
       <Header />
       <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
-        {/* Hero Stage (CivicsPrep clarity + Pass Florida authoritative spec cards) */}
+        {/* Brand Hero Stage */}
         <section className="grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <span className="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3.5 py-1 text-xs font-extrabold text-[#1D4ED8] border border-blue-200">
+            <span className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-extrabold text-[#1D4ED8]">
               <ShieldCheck size={14} /> Official Blueprints · Always Free · No Login
             </span>
             <h1 className="mt-4 font-display text-4xl font-bold leading-tight tracking-tight text-[#0F172A] sm:text-5xl">
-              Pass your real estate &amp; citizenship exam with confidence.
+              Pass your licensing &amp; certification exam with confidence.
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-              Practice state-specific Real Estate licensing exams and the updated 2025/2026
-              128-question USCIS Citizenship test. Instant statute-backed explanations, timed
-              simulations, and zero paywalls.
+              {SITE_NAME} is a free U.S. exam practice platform built directly from official
+              regulator blueprints and statutes. Drill by topic, run timed simulations, and review
+              every answer rationale with zero signup walls.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/real-estate/florida-practice-test" className="ex-btn-primary">
-                Start Florida Real Estate Exam <ArrowRight size={16} />
-              </Link>
-              <Link href="/us-citizenship" className="ex-btn-secondary">
-                2025/2026 U.S. Citizenship Test
-              </Link>
+              <a href="#categories" className="ex-btn-primary">
+                Browse All Exam Tracks <ArrowRight size={16} />
+              </a>
+              <a href="#latest" className="ex-btn-secondary">
+                Latest Practice Exams
+              </a>
             </div>
           </div>
 
-          {/* Visual Blueprint Preview Card (replaces generic empty space) */}
+          {/* Live Platform Summary Card (registry-driven) */}
           <div className="rounded-2xl border border-slate-800 bg-[#0F172A] p-6 text-white shadow-xl">
             <div className="flex items-center justify-between border-b border-slate-800 pb-4">
               <div>
                 <p className="text-[11px] font-bold tracking-widest text-amber-400 uppercase">
-                  FEATURED EXAM BLUEPRINT
+                  OPEN EXAM PLATFORM
                 </p>
                 <p className="mt-1 font-display text-xl font-bold">
-                  Florida Real Estate (FREC)
+                  {SITE_NAME} Practice Library
                 </p>
               </div>
-              <span className="rounded-lg bg-emerald-500/15 px-2.5 py-1 font-mono text-xs font-bold text-emerald-300 border border-emerald-500/30">
-                2026 Verified
+              <span className="rounded-lg border border-emerald-500/30 bg-emerald-500/15 px-2.5 py-1 font-mono text-xs font-bold text-emerald-300">
+                2026 Blueprints
               </span>
             </div>
 
             <div className="mt-5 grid grid-cols-2 gap-3">
               {[
-                ["100 Qs", "Official Length"],
-                ["3.5 hrs", "Time Limit"],
-                ["75%", "Passing Score"],
+                [`${EXAM_CATEGORIES.length} Tracks`, "Certification Hubs"],
+                [`${EXAM_REGISTRY.length} Exams`, "Interactive Drills"],
+                ["100%", "Statute Citations"],
                 ["$0", "No Signup Wall"],
               ].map(([val, label]) => (
-                <div key={label} className="rounded-xl bg-slate-800/80 p-3.5 border border-slate-700/60">
+                <div
+                  key={label}
+                  className="rounded-xl border border-slate-700/60 bg-slate-800/80 p-3.5"
+                >
                   <p className="font-mono text-xl font-bold text-white">{val}</p>
                   <p className="mt-0.5 text-xs text-slate-400">{label}</p>
                 </div>
@@ -95,28 +94,36 @@ export default function HomePage() {
             <div className="mt-5 space-y-2 border-t border-slate-800 pt-4 text-xs text-slate-300">
               <p className="flex items-center gap-2">
                 <CheckCircle2 size={14} className="text-emerald-400" />
-                Florida Statutes Ch. 475 &amp; FREC Rule 61J2 citations
+                Built from public-domain U.S. government outlines &amp; statutes
               </p>
               <p className="flex items-center gap-2">
                 <CheckCircle2 size={14} className="text-emerald-400" />
                 Study Mode + Timed Exam Mode + Missed-Question Retry
               </p>
+              <p className="flex items-center gap-2">
+                <CheckCircle2 size={14} className="text-emerald-400" />
+                Watermark-free printable study sheets with zero email gates
+              </p>
             </div>
           </div>
         </section>
 
-        {/* All Exam Categories (registry-driven top-level directory for all exam tracks) */}
-        <section className="mt-14" aria-labelledby="all-exam-categories-heading">
+        {/* All Exam Categories (registry-driven brand directory) */}
+        <section
+          id="categories"
+          className="mt-16 scroll-mt-24"
+          aria-labelledby="all-exam-categories-heading"
+        >
           <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="inline-flex items-center gap-1.5 text-xs font-extrabold tracking-[0.18em] text-[#1D4ED8] uppercase">
-                <Layers size={13} /> ALL CERTIFICATION TRACKS
+                <Layers size={13} /> ALL EXAM TRACKS
               </p>
               <h2
                 id="all-exam-categories-heading"
                 className="mt-1 font-display text-3xl font-bold text-fg"
               >
-                Browse Free Practice Exams by Category
+                Choose Your Certification Exam
               </h2>
             </div>
             <span className="font-mono text-xs font-bold text-slate-500">
@@ -155,7 +162,7 @@ export default function HomePage() {
         </section>
 
         {/* Latest Practice Exams (fixed 6-card 2x3 grid across all categories) */}
-        <section className="mt-16" data-latest-strip>
+        <section id="latest" className="mt-16 scroll-mt-24" data-latest-strip>
           <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="text-xs font-extrabold tracking-[0.18em] text-[#EA580C] uppercase">
@@ -203,131 +210,13 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Popular Real Estate States (featured core 6 states + core drills) */}
-        <section className="mt-16">
-          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="text-xs font-extrabold tracking-[0.18em] text-[#1D4ED8] uppercase">
-                POPULAR REAL ESTATE STATES
-              </p>
-              <h2 className="mt-1 font-display text-3xl font-bold text-fg">
-                Top State Real Estate Practice Exams
-              </h2>
-            </div>
-            <Link href="/real-estate" className="text-sm font-bold text-[#1D4ED8] hover:underline">
-              View All {REAL_ESTATE_STATES.length} States &amp; Comparison Table →
-            </Link>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {popularStates.map((st) => (
-              <Link
-                key={st.slug}
-                href={`/real-estate/${st.slug}`}
-                className="ex-card ex-card-hover flex flex-col justify-between p-4"
-              >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-md bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-amber-300">
-                      {st.stateCode}
-                    </span>
-                    <span className="font-mono text-[11px] font-semibold text-slate-500">
-                      {st.officialQuestions}
-                    </span>
-                  </div>
-                  <h3 className="mt-2.5 text-base font-extrabold text-fg">{st.stateName}</h3>
-                  <p className="mt-0.5 text-xs text-fg-muted">Pass: {st.passingScore}</p>
-                </div>
-                <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
-                  Practice Free <ArrowRight size={13} />
-                </span>
-              </Link>
-            ))}
-            <Link
-              href="/real-estate/math-practice-test"
-              className="ex-card ex-card-hover flex flex-col justify-between border-blue-200 bg-blue-50/40 p-4"
-            >
-              <div>
-                <div className="flex items-center justify-between">
-                  <span className="rounded-md bg-[#1D4ED8] px-2 py-0.5 font-mono text-xs font-bold text-white">
-                    MATH
-                  </span>
-                  <span className="font-mono text-[11px] font-semibold text-slate-500">
-                    40 Qs · 7 Topics
-                  </span>
-                </div>
-                <h3 className="mt-2.5 text-base font-extrabold text-fg">
-                  Real Estate Math Practice Test
-                </h3>
-                <p className="mt-0.5 text-xs text-fg-muted">
-                  T-chart hints, trap autopsy, calculators &amp; printable PDF
-                </p>
-              </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
-                Drill Math Free <ArrowRight size={13} />
-              </span>
-            </Link>
-            <Link
-              href="/real-estate/vocabulary-quiz"
-              className="ex-card ex-card-hover flex flex-col justify-between border-amber-200 bg-amber-50/40 p-4"
-            >
-              <div>
-                <div className="flex items-center justify-between">
-                  <span className="rounded-md bg-[#EA580C] px-2 py-0.5 font-mono text-xs font-bold text-white">
-                    VOCAB
-                  </span>
-                  <span className="font-mono text-[11px] font-semibold text-slate-500">
-                    200 Terms · 5 Modes
-                  </span>
-                </div>
-                <h3 className="mt-2.5 text-base font-extrabold text-fg">
-                  Real Estate Vocabulary Quiz
-                </h3>
-                <p className="mt-0.5 text-xs text-fg-muted">
-                  50 scenario traps, Reverse Flashcards, Match, Type &amp; clean print
-                </p>
-              </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#EA580C]">
-                Drill Terms Free <ArrowRight size={13} />
-              </span>
-            </Link>
-          </div>
-        </section>
-
-        {/* U.S. Citizenship Section */}
-        <section className="mt-16 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
-            <div className="max-w-2xl">
-              <span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-extrabold text-amber-800 border border-amber-200">
-                UPDATED FOR OCT 20, 2025+ FILERS
-              </span>
-              <h2 className="mt-3 font-display text-3xl font-bold text-fg">
-                U.S. Citizenship Civics Practice Test (128 Questions)
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-fg-muted">
-                Filing Form N-400 on or after October 20, 2025? Prepare for the updated 20-question
-                naturalization interview drawn from the official 128-question USCIS civics bank (12
-                correct to pass), plus the 65/20 exemption track.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/us-citizenship/128-civics-questions-test" className="ex-btn-primary">
-                128-Question Civics Test
-              </Link>
-              <Link href="/us-citizenship/65-20-exemption-practice-test" className="ex-btn-secondary">
-                65/20 Exemption Test
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* Value Props */}
+        {/* Brand Value Props */}
         <section className="mt-16 grid gap-4 md:grid-cols-3">
           {[
             {
               icon: BookOpen,
               title: "Built from Official Blueprints",
-              desc: "Every state exam mirrors published regulator outlines (FREC, TREC, DRE, NY DOS, USCIS) with statute references.",
+              desc: "Every exam mirrors published regulator outlines and governing statutes, with source citations on state-law rationales.",
             },
             {
               icon: Clock,

@@ -56,8 +56,8 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href="/real-estate/florida-practice-test" className="ex-btn-primary hidden py-2 text-xs sm:inline-flex">
-            Start Free Exam
+          <Link href="/#categories" className="ex-btn-primary hidden py-2 text-xs sm:inline-flex">
+            Browse Exams
           </Link>
           <button
             ref={menuButtonRef}
