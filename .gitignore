@@ -7,5 +7,9 @@ out
 *.tsbuildinfo
 next-env.d.ts
 docs/PAGES.md
+docs/MAINTAIN_TODO.md
 docs/copy/
 docs/refresh/
+docs/geo-audit-*/
+.claude/
+
