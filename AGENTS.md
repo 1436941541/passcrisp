@@ -35,3 +35,4 @@ Cloudflare Worker `passcrisp`，静态资源在 `out/`（`wrangler.jsonc`）。�
 
 ## 特有的坑
 - Next 16.2.9 Turbopack 存在 `next/font/google` 多字体解析问题，统一通过 `<head>` Google Fonts `<link>` 加载字体。
+- 无头 Chrome / Playwright 对本地静态导出 `out/` 做双视口（`1440×900` / `390×844`）验收时，务必传 `--no-proxy-server` 启动参数，且静态服务路由优先匹配 `.html`（Next.js `output: "export"` 生成 `<route>.html`），避免被系统代理拦截或误报 404。
