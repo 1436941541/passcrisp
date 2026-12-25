@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-25",
+    version: "v1.14.0",
+    title: "Launched Free Colorado Real Estate Exam Practice Test (48 CO State-Law Qs & 2026 HB26-1426 Updates)",
+    summary:
+      "Added /real-estate/colorado-practice-test with 48 statute-cited Colorado broker state-law questions scaled proportionally across all 8 official PSI state domains plus 20 national drills, 2026 HB26-1426 & CREC form updates, and an 8-item Colorado hard-number statutory cheat sheet.",
+    href: "/real-estate/colorado-practice-test",
+    linkLabel: "Open Colorado Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Colorado state-law scenario & math questions scaled proportionally to all 8 official PSI Colorado Broker state domains citing C.R.S. Title 12 Art. 10 (including § 12-10-403, § 12-10-404, § 12-10-407, § 12-10-408), 4 CCR 725-1 (Rules 2.2, 5.7/5.12, 5.14/5.15, 6.3, 6.10, 6.17, 6.18, 6.20, 7.1 / Rule F), C.R.S. § 38-38 (Public Trustee), § 39-13-102 (Documentary Fee), § 38-35-125 (Good Funds), and § 24-34-502 (Colorado Fair Housing).",
+      "Added verified 2026 Colorado statutory & form updates covering HB26-1426 (effective August 12, 2026: ending unsigned default Transaction-Brokerage, requiring signed written agreements with explicit compensation disclosure, and streamlining AfBA signatures) and the January 1, 2026 CREC overhaul (21 revised forms + 2 new Manufactured Home forms, SPD delivery-date accuracy, and 2-month Post-Closing Occupancy deposit cap).",
+      "Added an 8-item Colorado Hard-Number Statutory Cheat Sheet (60/80 75% Nat vs. 53/74 72% CO split scoring, 168h pre-licensing & 6 REC-33s, 3-day sales / 5-day PM trust deposits & 4-year retention, 110–125d Public Trustee foreclosure & 15-day Intent to Cure, $0.01/$100 Documentary Fee over $500, 24h CE / 12h ACU per 3-year cycle, CO Fair Housing additions, and mandatory E&O / 2-year upgrade rule) plus one-click 8-domain filters and watermark-free Print CO Sheet.",
+    ],
+  },
+  {
+    date: "2026-12-25",
     version: "v1.13.0",
     title: "Launched Free Virginia Real Estate Exam Practice Test (48 VA State-Law Qs & 2026 VREB Updates)",
     summary:

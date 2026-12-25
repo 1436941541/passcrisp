@@ -1502,6 +1502,152 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "colorado-practice-test",
+    publishedAt: "2026-12-25T19:20:00+08:00",
+    verifiedDate: "December 25, 2026",
+    weightSource:
+      "CO DORA / PSI Colorado Real Estate Broker Examination Content Outline (74 scored state items across 8 domains; PassCrisp's 48 CO questions are scaled proportionally to these 8 official weights)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2026 Colorado HB26-1426 & CREC Standard Form Updates",
+    recentUpdatesIntro:
+      "Key Colorado statutory and CREC form changes verified against HB26-1426 (effective August 12, 2026) and DORA's 2026 forms advisory (mandatory January 1, 2026). Note: PSI's published Colorado Candidate Information Bulletin predates these 2026 changes—always verify live exam testing scope on DORA and PSI.",
+    llmsTitle: "Colorado Real Estate Exam Practice Test (CO DORA / PSI)",
+    llmsDescription:
+      "48 Colorado state-law diagnostic questions scaled proportionally across all 8 PSI state domains (C.R.S. Title 12 Art. 10, HB26-1426, Rule F / 4 CCR 725-1, Public Trustee C.R.S. § 38-38, Documentary Fee § 39-13-102, Fair Housing § 24-34-502, and 2026 CREC forms) + 20 national drills, 154-question split-scored specs (75% Nat / 72% CO), 8-item CO hard-number cheat sheet, and watermark-free print sheet.",
+    stateCode: "CO",
+    stateName: "Colorado",
+    agency: "Colorado Division of Real Estate (DORA / CREC)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "154 scored (80+74)",
+    examFormat:
+      "Two-Part Exam: 80 National (120m, 60/80) + 74 CO State (110m, 53/74) + 5–10 unscored pretest items (this free drill is a 68-question scaled set: 48 CO + 20 National)",
+    timeLimitLabel: "230 min (120+110)",
+    passingScore: "75% Nat / 72% CO",
+    passPercentNum: 72,
+    examFee: "$44.95 / $49*",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Colorado Real Estate Exam Practice Test (CO PSI 2026)",
+    seoDescription:
+      "Free Colorado DORA / PSI real estate practice test with 48 statute-cited CO broker questions, 20 national drills, 8-domain filters, and zero login.",
+    keywords: [
+      "colorado real estate exam practice test",
+      "colorado real estate exam practice test free",
+      "colorado real estate license practice test",
+      "colorado real estate exam practice questions",
+      "colorado real estate exam test prep",
+    ],
+    topicWeights: [
+      { topic: "Colorado Forms and Contracts (23/74 Qs)", percent: 31.1 },
+      { topic: "Licensee Activities & Conduct (11/74 Qs)", percent: 14.9 },
+      { topic: "Brokerage Relationships (11/74 Qs)", percent: 14.9 },
+      { topic: "Closing and Settlement (10/74 Qs)", percent: 13.5 },
+      { topic: "Additional Colorado Topics (7/74 Qs)", percent: 9.5 },
+      { topic: "Licensing Requirements (5/74 Qs)", percent: 6.8 },
+      { topic: "Record Keeping & Trust Accounts (5/74 Qs)", percent: 6.8 },
+      { topic: "Real Estate Commission Powers (2/74 Qs)", percent: 2.7 },
+    ],
+    highFailTopics: [
+      "Split 75% / 72% scoring & PSI wording traps: PSI scores the 80 National items (60/80 = 75%) and 74 Colorado State items (53/74 ≈ 71.6%, commonly cited as 72%) independently—a strong National score cannot rescue a 52/74 State score. Candidates regularly report that the 74-question Colorado portion is much harder than the National portion because distractors hinge on exact C.R.S. definitions and CREC contract deadlines.",
+      "CREC Forms & Contracts (31.1%) + Brokerage Relationships (14.9%) = 46% of the state exam: under the 1957 Conway-Bogue decision and Commission Rule F (4 CCR 725-1, Rule 7.1), Colorado brokers must use Commission-approved standard forms (CBS1, Listing Contracts, Counterproposal, Amend/Extend, Closing Instructions) when applicable and cannot charge a separate preparation fee. Under HB26-1426 (effective August 12, 2026; amending C.R.S. § 12-10-403 and § 12-10-408), brokers can no longer rely on an unsigned disclosure alone to default into Transaction-Brokerage—a signed written agreement specifying compensation is required before providing brokerage services.",
+      "Math-heavy Closing & Settlement (13.5%): Colorado's state exam heavily tests 365-day calendar prorations (property taxes in arrears, rents, interest—with the buyer owning the day of closing), buyer cash-to-close and seller net settlement worksheets, the $0.01/$100 documentary fee over $500 (C.R.S. § 39-13-102), and Colorado property-tax mill levy math.",
+      "Trust Accounts, 4-Year Retention & Unique CO Rules: keep Commission rules distinct—3 business days to deposit sales earnest money after receipt or mutual execution, whichever is later (4 CCR 725-1, Rules 5.7 / 5.12), 5 business days for property management funds (Rules 5.14 / 5.15), and 4-year retention for transaction and trust records (Rule 6.20; C.R.S. § 12-10-217). Also master Public Trustee non-agricultural foreclosure timelines (110–125 calendar days; 15-calendar-day Notice of Intent to Cure filing deadline under C.R.S. § 38-38-104) and prior-appropriation water rights.",
+    ],
+    examDayNote:
+      "Colorado has no 'Salesperson' license—every entry-level licensee starts as a Broker (practicing as an Associate Broker under an Employing Broker, with 2 years of active experience required to upgrade to Independent or Employing Broker). Before testing, you must complete 168 hours of DORA-approved pre-licensing education (48h CO Law & Practice, 48h CO Contracts & Regulations, 32h Practical Applications, 24h Closings, 8h Current Legal Issues, 8h Trust Accounts & Record Keeping) and bring all 6 REC-33 course completion certificates to in-person testing (4 CCR 725-1, Rule 2.2.D). PSI administers 154 scored questions across 230 minutes (80 National in 120 min, 60/80 to pass; 74 CO State in 110 min, 53/74 to pass) plus 5–10 unscored pretest items that still count against your exam clock. Portions are scored independently, passing scores stay valid for 1 year, and there is no official retake limit (Rule 2.2.E; cancel or reschedule at least 2 days ahead). *Fee note: older PSI bulletins list $44.95 initial / $42.50 retake while several 2026 providers cite $49 / $48—verify the live checkout fee on PSI's CORE portal before booking; DORA's online broker application fee is $83 (plus CBI fingerprinting and mandatory E&O insurance). Neither DORA nor PSI publishes an official statewide exam pass rate—online percentages are third-party estimates.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Colorado Division of Real Estate (DORA)",
+        href: "https://dre.colorado.gov/",
+      },
+      {
+        label: "PSI Colorado Real Estate Exam Portal (CORE)",
+        href: "https://test-takers.psiexams.com/core",
+      },
+      {
+        label: "Colorado Real Estate Manual & Position Statements",
+        href: "https://dre.colorado.gov/real-estate-manual-and-position-statements",
+      },
+      {
+        label: "Colorado General Assembly — HB26-1426",
+        href: "https://leg.colorado.gov/bills/hb26-1426",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "60/80 (75%) / 53/74 (72%)",
+        rule: "Independent passing scores on PSI's 154-scored-question Broker exam (80 National in 120 min; 74 CO State in 110 min; plus 5–10 unscored pretest items). Passing either portion stays valid for 1 year with no official retake limit",
+        statute: "CO DORA / PSI CIB; 4 CCR 725-1, Rule 2.2.E",
+      },
+      {
+        number: "168 hrs / 6 REC-33s / $83",
+        rule: "Mandatory pre-licensing education across 6 statutory subjects (48+48+32+24+8+8 hrs); bring all 6 REC-33 completion certificates to test center; $83 DORA initial online broker application fee (confirm live PSI fee of $44.95 vs. $49 at checkout)",
+        statute: "C.R.S. § 12-10-203; 4 CCR 725-1, Rule 2.2.D",
+      },
+      {
+        number: "3 bus. d / 5 bus. d / 4 yrs",
+        rule: "Trust-fund deposit deadlines: sales earnest money within 3 business days after receipt or mutual execution, whichever is later (Rules 5.7 / 5.12); property management funds within 5 business days (Rules 5.14 / 5.15); retain transaction and trust records for 4 years (Rule 6.20)",
+        statute: "4 CCR 725-1, Rules 5.7, 5.12, 5.14, 5.15, 6.20",
+      },
+      {
+        number: "110–125 days / 15 days",
+        rule: "Non-agricultural Public Trustee foreclosure sale must be set 110–125 calendar days after NED recording (215–230 days for agricultural property). Owner/lienholder must file written Notice of Intent to Cure at least 15 calendar days before the first scheduled sale date (cure payment due by noon the day before sale)",
+        statute: "C.R.S. § 38-38-104; § 38-38-108",
+      },
+      {
+        number: "$0.01 / $100 (> $500)",
+        rule: "Colorado state documentary fee assessed on recorded deeds where total consideration exceeds $500 ($0.01 per $100, or $0.10 per $1,000; transfers ≤ $500 are exempt). No statewide transfer tax, though some mountain resort towns levy local transfer taxes",
+        statute: "C.R.S. § 39-13-102",
+      },
+      {
+        number: "24 hrs CE (12h ACU) / 3 yrs",
+        rule: "Active brokers must complete 24 hours of CE per 3-year cycle ending Dec 31: three distinct yearly 4-hour Annual Commission Update (ACU) courses (12h mandatory) plus 12h electives, retaining CE certificates for 4 years. Newly licensed brokers are exempt during their initial partial license year",
+        statute: "C.R.S. § 12-10-213; 4 CCR 725-1, Ch. 4",
+      },
+      {
+        number: "CO Fair Housing Additions",
+        rule: "Beyond the 7 federal Fair Housing classes, Colorado explicitly protects creed, ancestry, marital status, sexual orientation, gender identity, gender expression, veteran or military status, and lawful source of income (with narrow statutory small-landlord exemptions)",
+        statute: "C.R.S. § 24-34-502",
+      },
+      {
+        number: "2 yrs exp. / Mandatory E&O",
+        rule: "All active Colorado brokers must maintain continuous Errors & Omissions (E&O) insurance (any lapse forces inactive status). Associate Brokers need 2 years of active experience to upgrade to Independent or Employing Broker (plus 24h Brokerage Administration for Employing Broker)",
+        statute: "C.R.S. § 12-10-203; § 12-10-204",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "HB26-1426 (Effective August 12, 2026) — Mandatory Signed Written Agreements for All Brokerage Relationships",
+        summary:
+          "Effective August 12, 2026, HB26-1426 amended Colorado brokerage law (including C.R.S. § 12-10-403 and § 12-10-408) to end 'default' Transaction-Brokerage established merely by delivering an unsigned Brokerage Disclosure form. Brokers must now secure a signed written agreement (such as an Exclusive Right to Buy or Sell contract) that explicitly discloses the exact compensation amount or rate before providing real estate brokerage services. HB26-1426 also streamlined Affiliated Business Arrangement (AfBA) disclosures so only the client receiving the referral must sign.",
+      },
+      {
+        title: "2026 CREC Standard Forms Overhaul (21 Revised + 2 New Manufactured Home Forms)",
+        summary:
+          "Mandatory starting January 1, 2026, the Colorado Real Estate Commission revised 21 existing forms and added 2 new forms (Manufactured Home Contract Extension or Termination of Contract, and Agreement to Revive Contract – Manufactured Home). Key exam-relevant updates include tying Seller's Property Disclosure (SPD) accuracy to the contractual SPD delivery date rather than contract execution date, capping security deposits at 2 months with mutual indemnification in the Post-Closing Occupancy Agreement, adding unified Dates and Deadlines tables to Extension/Termination and Revive forms, and moving full form titles and adoption dates into page headers.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["colorado-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Colorado real estate exam, and is this free test full-length?",
+        a: "The official PSI Colorado Broker exam has 154 scored questions—80 National (120 minutes, 60/80 or 75% to pass) and 74 Colorado State (110 minutes, 53/74 or ~71.6% to pass)—plus 5–10 unscored pretest items within the 230-minute clock. PassCrisp's free simulator here is a 68-question scaled diagnostic bank (48 Colorado state-law questions proportionally aligned to all 8 PSI state domains + 20 national drills), so you can drill high-weight state law fast with zero signup and watermark-free printing.",
+      },
+      {
+        q: "How much does the Colorado real estate exam cost, and what other licensing fees should I expect?",
+        a: "Older PSI bulletins list $44.95 for an initial attempt ($42.50 per retake portion), while several 2026 Colorado prep providers cite $49 initial / $48 retake—confirm the live fee at PSI's CORE checkout before booking. After passing both portions, budget $83 for your online DORA Broker application plus CBI fingerprint background check, mandatory E&O insurance, and ongoing brokerage/MLS/association dues (often $2,000+ annually once active).",
+      },
+      {
+        q: "How did HB26-1426 and the 2026 CREC forms change what Colorado candidates need to study?",
+        a: "Effective August 12, 2026, HB26-1426 (amending C.R.S. § 12-10-403 and § 12-10-408) requires a signed written brokerage agreement with explicit compensation disclosure before performing brokerage services—even as a Transaction-Broker. Separately, 21 revised and 2 new Manufactured Home CREC forms took mandatory effect January 1, 2026 (including the 2-month deposit cap on Post-Closing Occupancy and SPD delivery-date accuracy). Because PSI's bulletin updates lag legislative enactments, study both baseline C.R.S. rules and the 2026 changes flagged above.",
+      },
+      {
+        q: "Is there a retake limit on the Colorado real estate exam, and what is the official pass rate?",
+        a: "Under 4 CCR 725-1, Rule 2.2.E, there is no official cap on retake attempts—you can retest as soon as the next day, and you only retake the portion you failed (passing scores stay valid for 1 year). Rescheduling or canceling requires at least 2 days' notice. Neither DORA nor PSI publishes an official statewide exam pass rate; pass-rate percentages quoted on prep blogs are third-party estimates.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
