@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-25",
+    version: "v1.13.0",
+    title: "Launched Free Virginia Real Estate Exam Practice Test (48 VA State-Law Qs & 2026 VREB Updates)",
+    summary:
+      "Added /real-estate/virginia-practice-test with 48 statute-cited Virginia state-law diagnostic questions plus 20 national drills, 6-domain PSI state-outline filtering, verified April/July 2026 VREB & DPOR fee updates, and an 8-item Virginia hard-number statutory cheat sheet.",
+    href: "/real-estate/virginia-practice-test",
+    linkLabel: "Open Virginia Real Estate Practice Test →",
+    changes: [
+      "Added 48 original Virginia state-law scenario questions aligned proportionally to all 6 official PSI Virginia Salesperson state domains citing Va. Code Title 54.1 Ch. 21 (§§ 54.1-2100–2139.1), Title 55.1 (§ 55.1-700+ RPDA, § 55.1-1226 VRLTA, § 55.1-1974 Condo Act, § 55.1-2312 Resale Disclosure Act), § 36-96.3 Virginia Fair Housing Law, and 18VAC135-20.",
+      "Added verified 2026 Virginia updates covering the April 1, 2026 streamlined VREB regulations (18VAC135-20-190 end of 'one-click-away' ad rule, 18VAC135-20-335 per-transaction pay for unlicensed assistants, 90-day principal broker self-audit, seller/landlord ID verification) and the July 1, 2026 HB30 $7.25/yr DPOR technology fee ($244.50 initial application / $114.50 renewal).",
+      "Added an 8-item Virginia Hard-Number Statutory Cheat Sheet (30/40 75% VA vs. 56/80 70% National split scoring, 5 banking days / 15-day escrow dispute notice, 90-day brokerage default, 3-day/up-to-7-day Resale Disclosure cancel, 2-month/45-day VRLTA deposit, $20k/$50k/$100k Recovery Fund, 60h/30h PLE/16h CE, and $244.50/$114.50/$60 fees) plus one-click 6-domain filters and watermark-free Print VA Sheet.",
+    ],
+  },
+  {
     date: "2026-12-24",
     version: "v1.12.0",
     title: "Launched Free Michigan Real Estate Exam Practice Test (48 MI State-Law Qs & 5-Domain PSI Filter)",

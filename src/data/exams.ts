@@ -1358,6 +1358,150 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "virginia-practice-test",
+    publishedAt: "2026-12-25T18:50:00+08:00",
+    verifiedDate: "December 25, 2026",
+    weightSource:
+      "VA DPOR / PSI Virginia Real Estate Salesperson Examination Content Outline (40 scored state items across 6 domains, CIB rev. Feb 18, 2026)",
+    showVocabLink: true,
+    recentUpdatesHeading: "2026 Virginia VREB Regulatory & DPOR Fee Updates",
+    recentUpdatesIntro:
+      "Key Virginia regulatory and fee changes verified against 18VAC135-20 (effective April 1, 2026), 2026 HB30 Item 356 (effective July 1, 2026), and DPOR guidance. Note: the current PSI Services LLC Virginia Candidate Information Bulletin was revised February 18, 2026—before these April and July changes—so always verify live exam-day testing scope on PSI and DPOR.",
+    llmsTitle: "Virginia Real Estate Exam Practice Test (VA DPOR / PSI)",
+    llmsDescription:
+      "48 Virginia state-law diagnostic questions (Va. Code Title 54.1 Ch. 21, § 55.1-700+ RPDA, § 55.1-2312 Resale Disclosure Act, § 55.1-1226 VRLTA, § 36-96.3 Fair Housing, § 54.1-2116 Recovery Fund, and April 1, 2026 18VAC135-20 rules) + 20 national drills, 6-domain PSI state filter, 120-question split-scored specs (70% Nat / 75% VA, $60 PSI / $244.50 DPOR), 8-item VA hard-number cheat sheet, and watermark-free print sheet.",
+    stateCode: "VA",
+    stateName: "Virginia",
+    agency: "Virginia Real Estate Board (DPOR / VREB)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "120 scored (80+40)",
+    examFormat:
+      "Two-Part Exam: 80 National (105m, 56/80) + 40 VA State (45m, 30/40) + 1–10 unscored pretest items",
+    timeLimitLabel: "150 min (105+45)",
+    passingScore: "70% Nat / 75% VA",
+    passPercentNum: 75,
+    examFee: "$60 PSI ($244.50 DPOR)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Virginia Real Estate Exam Practice Test (VA PSI 2026)",
+    seoDescription:
+      "Free Virginia DPOR / PSI real estate practice test with 48 statute-cited VA state questions, 20 national drills, 6-domain filters, and zero login.",
+    keywords: [
+      "virginia real estate exam practice test",
+      "virginia real estate exam practice test quizlet",
+      "virginia real estate license practice test",
+      "virginia real estate exam practice questions",
+      "psi virginia real estate exam practice test",
+    ],
+    topicWeights: [
+      { topic: "Agency Definitions and Relationships (12/40 Qs)", percent: 30 },
+      { topic: "Disclosure Requirements (10/40 Qs)", percent: 25 },
+      { topic: "Licensing (8/40 Qs)", percent: 20 },
+      { topic: "Virginia Fair Housing Law & Regulations (4/40 Qs)", percent: 10 },
+      { topic: "Specific Acts Pertaining to Real Estate Practice (4/40 Qs)", percent: 10 },
+      { topic: "Escrow Accounts (2/40 Qs)", percent: 5 },
+    ],
+    highFailTopics: [
+      "Split 70% / 75% scoring & PSI two-close-options traps: PSI grades the 80 National items (56/80 = 70%) and 40 Virginia State items (30/40 = 75%) independently—an 85% National score cannot rescue a 29/40 State score. Candidates who memorize definition quizzes still miss by 2–3 questions on PSI's MUST/EXCEPT/FIRST scenario wording; aim for 85%+ on unfamiliar state-law drills before booking.",
+      "Agency definitions & written 90-day default (Va. Code § 54.1-2130, § 54.1-2137): Virginia requires a written brokerage agreement to establish a client relationship (standard agent, limited service agent, or statutory independent contractor). If a written brokerage agreement omits a definite termination date, Virginia law automatically terminates it 90 days after the agreement date.",
+      "Caveat emptor disclosures, Resale Disclosure cancellation & VRLTA deposits: under the Virginia Residential Property Disclosure Act (Va. Code § 55.1-700 et seq.), owners make no representations regarding property condition on the DPOR disclosure statement—yet licensees MUST still disclose actually known material adverse physical defects (§ 54.1-2131). Under the Resale Disclosure Act (§ 55.1-2312), buyers have a default 3-day cancellation window (extendable by contract up to 7 days, or anytime before settlement if undelivered). Under VRLTA (§ 55.1-1226), residential security deposits cap at 2 months' periodic rent with a 45-day return/itemization deadline.",
+      "Escrow 5-banking-day deposit, 15-day dispute notice & 12 Fair Housing classes: brokers must deposit earnest money into a federally insured escrow account by the end of the 5th business banking day after contract ratification (unless agreed otherwise in writing) and wait 15 calendar days after written notice before disbursing disputed funds if no written protest arrives (§ 54.1-2108.2; 18VAC135-20-180). Virginia Fair Housing Law (§ 36-96.3) expands federal protections to 12 classes by adding elderliness (55+), sexual orientation, gender identity, military status, and source of funds.",
+    ],
+    examDayNote:
+      "Virginia Salesperson applicants must be at least 18, hold a high school diploma or equivalent, and complete a 60-hour VREB-approved pre-licensing course before booking with PSI ($60 per attempt). The exam contains 120 scored questions (80 National in 105 minutes, 56/80 to pass; 40 Virginia State in 45 minutes, 30/40 to pass) plus 1–10 unscored experimental items within the 150-minute clock. Both portions are scored separately: if you pass one portion, your passing score remains valid for 1 year from your first exam date and you only retake the failed portion. The exam is closed-book and personal calculators are prohibited. Effective October 14, 2025, PSI online proctoring no longer supports Windows 10 or macOS Ventura (13.x). In-state PSI centers (Charlottesville, Richmond, Roanoke, Vienna, Virginia Beach) offer electronic fingerprinting ($52), whereas out-of-state centers in Johnson City, TN and Salisbury, MD do not. Always confirm current ID and retake-booking rules in the live PSI Virginia Candidate Information Bulletin before exam day.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Virginia DPOR Real Estate Board",
+        href: "https://www.dpor.virginia.gov/boards/real-estate",
+      },
+      {
+        label: "PSI Virginia Real Estate Exam Portal (VARE)",
+        href: "https://test-takers.psiexams.com/vare",
+      },
+      {
+        label: "Code of Virginia Title 54.1, Chapter 21",
+        href: "https://law.lis.virginia.gov/vacode/title54.1/chapter21/",
+      },
+      {
+        label: "VREB Licensing Regulations (18VAC135-20)",
+        href: "https://law.lis.virginia.gov/admincode/title18/agency135/chapter20/",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "30/40 (75%) / 56/80 (70%)",
+        rule: "Independent passing scores on the 120-question PSI Salesperson exam (40 VA State in 45 min; 80 National in 105 min; plus 1–10 unscored pretest items). Passing either portion remains valid for 1 year from the first exam date",
+        statute: "VA DPOR / PSI VA CIB (rev. Feb 18, 2026)",
+      },
+      {
+        number: "5 banking days / 15 days",
+        rule: "Deadline for a broker to deposit earnest money into escrow after contract ratification (end of 5th business banking day unless agreed otherwise in writing); 15-calendar-day written protest window after broker notice before disbursing disputed escrow funds",
+        statute: "Va. Code § 54.1-2108.2; 18VAC135-20-180",
+      },
+      {
+        number: "90 days",
+        rule: "Automatic default termination period for a written Virginia brokerage agreement if no definite expiration date is stated in the contract",
+        statute: "Va. Code § 54.1-2137",
+      },
+      {
+        number: "3 days (up to 7)",
+        rule: "Buyer's statutory penalty-free cancellation window under the Virginia Resale Disclosure Act (POA/condo/co-op): default 3 calendar days from ratification or receipt of resale certificate (contractually extendable up to 7 days; anytime before settlement if never delivered)",
+        statute: "Va. Code § 55.1-2312",
+      },
+      {
+        number: "2 months / 45 days",
+        rule: "Maximum residential security deposit under VRLTA (2 months' periodic rent); landlord must return deposit and itemized deductions within 45 days after tenancy termination and delivery of possession",
+        statute: "Va. Code § 55.1-1226",
+      },
+      {
+        number: "$20k / $50k / $100k",
+        rule: "Virginia Real Estate Transaction Recovery Fund payout caps: $20,000 per individual claimant, $50,000 total per transaction across all claimants, and $100,000 aggregate per licensee per biennial license period",
+        statute: "Va. Code § 54.1-2116",
+      },
+      {
+        number: "60h / 30h PLE / 16h CE",
+        rule: "Salesperson education cycle: 60-hour pre-licensing course; 30-hour Post-License Education (PLE) within the first year of licensure; 16-hour Continuing Education (11 mandatory + 5 elective) every 2-year renewal (24h CE for brokers)",
+        statute: "Va. Code § 54.1-2105; 18VAC135-20",
+      },
+      {
+        number: "$244.50 / $114.50 / $60",
+        rule: "Verified 2026 direct fees: $244.50 initial Salesperson application ($210 base + $20 Recovery Fund + $14.50 2-year HB30 tech fee), $114.50 2-year renewal ($100 + $14.50 tech fee), $60/attempt PSI exam, and $52 in-state PSI fingerprinting",
+        statute: "18VAC135-20-15; 2026 HB30 Item 356",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "April 1, 2026 Streamlined VREB Regulations (18VAC135-20)",
+        summary:
+          "Effective April 1, 2026, VREB overhauled 18VAC135-20 with four major operational changes: (1) 18VAC135-20-190 eliminated the distinction between online and print ads and ended the 'one-click-away' rule—every advertisement (including social media posts and videos) must directly display the firm's licensed name and office contact info; (2) 18VAC135-20-335 removed the ban on per-transaction pay for unlicensed assistants (licensed tasks remain strictly prohibited); (3) principal brokers must complete a comprehensive self-audit within 90 days before brokerage license expiration, while the rigid 3-day escrow non-compliance self-report clock was removed (the duty to self-report remains); and (4) licensees must take reasonable steps to verify a seller's or landlord's identity to combat property fraud.",
+      },
+      {
+        title: "July 1, 2026 DPOR Technology Fee ($244.50 Total) & Revised RPDS",
+        summary:
+          "Under 18VAC135-20-15 (effective April 1, 2026), the initial Salesperson license fee is $230 ($210 application + $20 Transaction Recovery Fund). Effective July 1, 2026 through June 30, 2030, 2026 House Bill 30 (Item 356) adds a $7.25/year DPOR technology fee ($14.50 for a 2-year license), bringing the total initial Salesperson application to $244.50 (Form A490-0225SLIC) and 2-year renewal to $114.50 ($100 + $14.50). DPOR also issued a revised Residential Property Disclosure Statement effective July 1, 2026—check DPOR directly for the latest disclosure form and any subsequent VREB amendments.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["virginia-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the 2026 Virginia real estate exam, and do I have to retake both sections if I fail one?",
+        a: "The PSI Virginia Salesperson exam has 120 scored questions—80 National (105 minutes, 56/80 or 70% to pass) and 40 Virginia State (45 minutes, 30/40 or 75% to pass)—plus 1–10 unscored experimental items within 150 total minutes. Both portions are scored separately: if you pass one portion, that passing score stays valid for 1 year from your first exam date and you only retake the failed portion.",
+      },
+      {
+        q: "How much does it cost to take the Virginia real estate exam and apply for a license in 2026?",
+        a: "Budget $356.50 in direct official fees (excluding your 60-hour pre-licensing course): $60 per attempt to PSI, $52 for electronic fingerprinting at an in-state PSI center, and $244.50 to DPOR for the initial Salesperson application ($210 base fee + $20 Transaction Recovery Fund assessment + $14.50 two-year technology fee effective July 1, 2026 under HB30).",
+      },
+      {
+        q: "Do 2026 Virginia practice tests cover the April 1, 2026 VREB regulation changes?",
+        a: "Most free sites still use 2024–2025 material and miss the April 1, 2026 18VAC135-20 overhaul (ending the 'one-click-away' ad rule under 18VAC135-20-190, allowing per-transaction pay for unlicensed assistants under 18VAC135-20-335, and adding the 90-day broker self-audit). Because the PSI Candidate Information Bulletin was revised February 18, 2026, PassCrisp flags these April and July 2026 updates clearly so you know both baseline statutes and current VREB rules.",
+      },
+      {
+        q: "Can I take the Virginia PSI real estate exam online or bring a calculator?",
+        a: "PSI offers online proctoring, but effective October 14, 2025, Windows 10 and macOS Ventura (13.x) are no longer supported. The exam is closed-book and personal calculators are prohibited at test centers. If you test in person, note that Virginia PSI centers provide $52 electronic fingerprinting, whereas out-of-state centers in Johnson City, TN and Salisbury, MD do not.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
