@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-26",
+    version: "v1.16.0",
+    title: "Launched Free Alabama Real Estate Exam Practice Test (40 1:1 AREC State Qs & Act 2025-59 / Act 2025-380 Updates)",
+    summary:
+      "Added /real-estate/alabama-practice-test with 40 statute-cited Alabama Salesperson state-law questions mapped 1:1 to all 10 official Pearson VUE / AREC state domains (#093300, Outlines pp. 09–10) plus 20 national drills, 2025–2026 RECAD & $5,000 fine updates, and an 8-item Alabama hard-number statutory cheat sheet.",
+    href: "/real-estate/alabama-practice-test",
+    linkLabel: "Open Alabama Real Estate Practice Test →",
+    changes: [
+      "Added 40 original Alabama state-law scenario questions matching the exact 1:1 item distribution of all 10 official Pearson VUE Alabama Salesperson state domains (15 Violations & Disciplinary Actions, 7 Licensing Requirements, 5 Broker/Company Licenses, 3 RECAD, 2 License Status, 2 Recovery Fund, 2 Disciplinary Process, 2 Trust Funds, 1 Role of Commission, 1 Estimated Closing Statement) citing Ala. Code Title 34 Ch. 27 and AREC Rules 790-X-2 / 790-X-3.",
+      "Covered Alabama's verified 2025 statutory overhauls—Act 2025-59 (HB 230, eff. Apr 18, 2025: no mandatory written buyer agreement to tour a home under § 34-27-82) and Act 2025-380 (HB 382, eff. Oct 1, 2025: 'transaction facilitator' replacing 'transaction broker', Designated Single Agency & Dual Agency replacing 'Limited Consensual Dual Agency', subagency removal, statutory Real Estate Teams, and doubling AREC's max fine from $2,500 to $5,000).",
+      "Verified exam specs directly against Pearson VUE Handbook #093300 ($73 fee eff. Aug 1, 2025; 120 scored = 80 General / 2.5h + 40 AL State / 1h + 10–15 pretest; 70 scaled score; all-or-nothing full retake rule; in-person test centers only with no OnVUE; Pearson VUE $19.95 paid test General-only notice) plus an 8-item AL Hard-Number Statutory Cheat Sheet, 10-domain filter chips, and watermark-free Print AL Sheet.",
+    ],
+  },
+  {
+    date: "2026-12-26",
     version: "v1.15.0",
     title: "Launched Free Tennessee Real Estate Exam Practice Test (40 1:1 PSI State Qs & Verified 2025–2026 TREC Rules)",
     summary:

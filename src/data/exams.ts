@@ -1795,6 +1795,154 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "alabama-practice-test",
+    publishedAt: "2026-12-26T18:30:00+08:00",
+    verifiedDate: "December 26, 2026",
+    weightSource:
+      "Pearson VUE Alabama Real Estate Candidate Handbook (#093300, Outlines pp. 09–10 — 40 scored Salesperson state items across 10 domains; PassCrisp's 40 AL state-law questions match these 10 official item counts 1:1)",
+    showVocabLink: true,
+    recentUpdatesHeading: "Verified 2025–2026 Alabama Law Updates (Act 2025-59 & Act 2025-380)",
+    recentUpdatesIntro:
+      "Cross-checked directly against Pearson VUE's official Alabama Candidate Handbook (#093300), Ala. Code Title 34 Ch. 27, and AREC Rules 790-X-3 to cover Alabama's 2025 RECAD overhaul and correct outdated prep-site myths.",
+    llmsTitle: "Alabama Real Estate Exam Practice Test (AREC / Pearson VUE)",
+    llmsDescription:
+      "40 Alabama state-law questions mapped 1:1 to all 10 official Pearson VUE Salesperson state domains (Ala. Code Title 34 Ch. 27, Act 2025-59 & Act 2025-380 RECAD transaction facilitator / Designated Single Agency / $5,000 max fine, Rule 790-X-3-.03 trust funds, Rule 790-X-3-.04 Estimated Closing Statement, § 34-27-31 $25k/$50k Recovery Fund) + 20 national drills, 120-question 70-scaled full-retake specs ($73 fee, in-person only, no OnVUE), 8-item AL hard-number cheat sheet, and watermark-free print sheet.",
+    stateCode: "AL",
+    stateName: "Alabama",
+    agency: "Alabama Real Estate Commission (AREC)",
+    testingVendor: "Pearson VUE",
+    officialQuestions: "120 scored (80+40)",
+    examFormat:
+      "Two-Part Exam: 80 General (2.5 hrs) + 40 AL State (1 hr) + 10–15 unscored pretest items; in-person Pearson VUE test centers only (no OnVUE) (this free bank is a 60-question set: a full 40-question AL state-law blueprint + 20 National drills)",
+    timeLimitLabel: "3.5 hrs (2.5h+1h)",
+    passingScore: "70 scaled score",
+    passPercentNum: 70,
+    examFee: "$73",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Alabama Real Estate Exam Practice Test (AREC 2026)",
+    seoDescription:
+      "Free Alabama AREC / Pearson VUE real estate practice test with 40 1:1 blueprint-matched AL state-law questions, 20 national drills, Act 2025-380 updates.",
+    keywords: [
+      "alabama real estate exam practice test",
+      "alabama real estate exam practice test free",
+      "alabama real estate license practice test",
+      "alabama real estate exam practice questions",
+      "alabama real estate license law practice test",
+    ],
+    topicWeights: [
+      { topic: "Violations Which May Result in Disciplinary Actions (15/40 Qs)", percent: 37.5 },
+      { topic: "Licensing Requirements (7/40 Qs)", percent: 17.5 },
+      { topic: "Broker Licenses, Company Licenses & Place of Business (5/40 Qs)", percent: 12.5 },
+      { topic: "RECAD — Agency & Disclosure Act (3/40 Qs)", percent: 7.5 },
+      { topic: "License Status (2/40 Qs)", percent: 5.0 },
+      { topic: "Recovery Fund (2/40 Qs)", percent: 5.0 },
+      { topic: "Disciplinary Actions and Process (2/40 Qs)", percent: 5.0 },
+      { topic: "Trust Funds (2/40 Qs)", percent: 5.0 },
+      { topic: "Purpose of License Law & Role of Commission (1/40 Qs)", percent: 2.5 },
+      { topic: "Estimated Closing Statement (1/40 Qs)", percent: 2.5 },
+    ],
+    highFailTopics: [
+      "Disciplinary Violations (#1 State Weight — 15 of 40 Qs, 37.5%) & $5,000 Max Fine: over one-third of the Alabama state portion tests Ala. Code § 34-27-36 violations—concealing known health/safety defects, inducing breach of contract, blind advertising without company name (Rule 790-X-3-.16), net listings, missing expiration dates, undisclosed rebates, paying unlicensed persons, and failing to report convictions within 10 days. Under Act 2025-380 (HB 382, eff. Oct 1, 2025), AREC's maximum administrative fine doubled from $2,500 to $5,000 per violation.",
+      "2025 RECAD Overhaul — Act 2025-59 & Act 2025-380 (Ala. Code § 34-27-82): ignore outdated flashcard decks still drilling 'transaction broker' or 'Limited Consensual Dual Agency.' Effective October 1, 2025 (Act 2025-380), Alabama replaced transaction broker with transaction facilitator (default non-agent customer role), replaced Limited Consensual Dual Agency with Dual Agency and Designated Single Agency, and eliminated subagency. Separately, Act 2025-59 (eff. Apr 18, 2025) prohibits requiring a buyer to sign a written brokerage agreement merely to tour a home—though a written brokerage agreement is still required before submitting an offer or listing.",
+      "Trust Funds, 3-Year Records, Estimated Closing Statements & $25k/$50k Recovery Fund: under Rule 790-X-3-.03, salespersons must turn over trust funds to their qualifying broker immediately, and checks without contract holding instructions must be deposited upon binding contract in a separate, federally insured Alabama account. Brokers must retain trust/transaction records for 3 years (§ 34-27-36(b)(8)c), deliver a signed Estimated Closing Statement with every written single-family residential offer or counteroffer (Rule 790-X-3-.04), and know Recovery Fund caps of $25,000 per transaction / $50,000 per licensee (§ 34-27-31).",
+      "Scaled Score of 70 & All-or-Nothing Full Retake Rule: unlike split-retake states (such as Texas or Tennessee), Pearson VUE's official Alabama Candidate Handbook (#093300) mandates that candidates who fail either the General (80) or State (40) portion must retake the ENTIRE 120-question exam ($73 per attempt) within their 6-month authorization period. Zeroing out 2–3 small-weight domains (1–2 questions each) can trigger a full retake.",
+    ],
+    examDayNote:
+      "Pearson VUE administers the Alabama Salesperson exam in-person at authorized test centers only (AREC does not offer OnVUE online proctoring). The exam has 120 scored multiple-choice questions—80 General (2.5 hours) and 40 Alabama State (1 hour)—plus 10–15 unidentified, unscored pretest items inside the 3.5-hour (210-minute) clock. Passing requires a scaled score of 70 (passing candidates see PASS without a numerical score), and failing either section requires retaking the entire exam ($73 fee, effective August 1, 2025) within 6 months of completing your 60-hour pre-license course. Passing exam results remain valid for 90 days to submit your temporary license application ($210 active / $180 inactive; verify current AREC fee schedule) and Fieldprint fingerprints. Arrive 30 minutes early with two valid, unexpired signed IDs (primary government-issued photo ID), cancel or reschedule at least 48 hours ahead to keep your fee, and use the built-in on-screen calculator (personal calculators are prohibited). Note that Pearson VUE's own $19.95 paid practice test covers General topics only—state-specific Alabama tests are not sold by Pearson VUE.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Alabama Real Estate Commission (AREC)",
+        href: "https://arec.alabama.gov/",
+      },
+      {
+        label: "AREC Statutory Changes (Acts 2025-59 & 2025-380)",
+        href: "https://arec.alabama.gov/pages/laws/StatutoryChanges.aspx",
+      },
+      {
+        label: "Pearson VUE Alabama Real Estate Exam Portal",
+        href: "https://www.pearsonvue.com/us/en/al/realestate.html",
+      },
+      {
+        label: "Official Pearson VUE AL Candidate Handbook (PDF #093300)",
+        href: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/093300.pdf",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "70 Scaled / Full Retake",
+        rule: "Scaled score of 70 required across 120 scored items (80 General / 2.5h + 40 AL State / 1h = 3.5h) + 10–15 unscored pretest items; failing either portion requires retaking the entire exam",
+        statute: "Pearson VUE AL Handbook (#093300)",
+      },
+      {
+        number: "60 hrs / 6 mos / 90 days",
+        rule: "Complete 60-hour pre-license course (min. 70% school exam), pass Pearson VUE within 6 months of course completion (unlimited attempts inside 6 months), and submit license application within 90 days of passing",
+        statute: "Ala. Code § 34-27-32; Pearson VUE #093300",
+      },
+      {
+        number: "30 hrs Post-License (6m/12m)",
+        rule: "Temporary salesperson licensees must complete the 30-hour post-license course within 6 months to keep an active license (drops to inactive after 6 months) and within 12 months total or the temporary license lapses",
+        statute: "Ala. Code § 34-27-33",
+      },
+      {
+        number: "$73 / $210 Active ($180 Inactive)",
+        rule: "Pearson VUE exam fee is $73 (eff. Aug 1, 2025; $53 Reciprocal); AREC temporary license application is $210 active ($150 license + $30 Research & Education + $30 Recovery Fund) or $180 inactive—verify current AREC fee schedule",
+        statute: "Pearson VUE #093300; AREC Fee Schedule",
+      },
+      {
+        number: "$5,000 Max Fine (eff. 10/2025)",
+        rule: "Act 2025-380 (HB 382, eff. Oct 1, 2025) doubled AREC's maximum administrative fine per license-law violation from $2,500 to $5,000",
+        statute: "Ala. Code § 34-27-36 (Act 2025-380)",
+      },
+      {
+        number: "$25,000 / $50,000",
+        rule: "Alabama Real Estate Recovery Fund payout caps: $25,000 maximum per single transaction (regardless of claimants) and $50,000 aggregate per licensee ($500,000 minimum balance; $30 initial fee)",
+        statute: "Ala. Code § 34-27-31",
+      },
+      {
+        number: "Immediate / 3 Years / ECS",
+        rule: "Salespersons deliver trust funds to qualifying broker immediately; checks without contract holding terms deposit upon binding contract; retain trust/transaction records 3 years; deliver signed Estimated Closing Statement with every written single-family offer or counteroffer",
+        statute: "Rule 790-X-3-.03; § 34-27-36(b)(8)c; Rule 790-X-3-.04",
+      },
+      {
+        number: "9 Members / 15 Days / 15h CE",
+        rule: "AREC has 9 Governor-appointed members (consumer member must be AL resident ≥10 yrs & unlicensed ≥10 yrs); accused licensees receive ≥15 days' hearing notice; active renewal requires 15 hours CE every 2 years (by Sept 30 of even years, incl. 3h Risk Management)",
+        statute: "Ala. Code §§ 34-27-7, 34-27-37, 34-27-35",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "Act 2025-59 (HB 230) & Act 2025-380 (HB 382) — RECAD, Teams & $5,000 Fine Cap",
+        summary:
+          "Effective April 18, 2025, Act 2025-59 amended Ala. Code § 34-27-82 so licensees may not require a buyer to sign a written brokerage agreement merely to tour a home (written agreements remain required before presenting an offer or listing). Effective October 1, 2025, Act 2025-380 replaced 'transaction broker' with 'transaction facilitator,' replaced 'Limited Consensual Dual Agency' with Dual Agency and Designated Single Agency, eliminated subagency, defined statutory Real Estate Teams, doubled AREC's maximum fine from $2,500 to $5,000, and moved bounced AREC payments to an administrative process.",
+      },
+      {
+        title: "Five Outdated Prep-Site Myths Corrected (Pearson VUE #093300 & AREC)",
+        summary:
+          "Multiple prep blogs and flashcard decks still circulate five errors on Alabama's exam: (1) the official Pearson VUE Salesperson/Broker exam fee is $73 (effective August 1, 2025), not $70 or $77; (2) passing requires a scaled score of 70, not a fixed raw 70%; (3) failing either section requires retaking the entire 120-question exam (no single-section retake); (4) AREC does not offer Pearson VUE OnVUE online proctoring—testing is in-person at test centers only; and (5) Pearson VUE's $19.95 paid practice test covers General questions only, with zero Alabama state-law items.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["alabama-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Alabama real estate exam, and what happens if I fail one section?",
+        a: "The official Pearson VUE Alabama Salesperson exam has 120 scored questions—80 General (2.5 hours) and 40 Alabama State (1 hour)—plus 10–15 unscored pretest items inside a 3.5-hour clock. Passing requires a scaled score of 70, and under Pearson VUE Handbook #093300, failing either part requires retaking the entire exam within your 6-month authorization period. PassCrisp gives you 60 free questions (40 AL state-law matched 1:1 to all 10 official AREC domains + 20 national drills) with zero login.",
+      },
+      {
+        q: "How did Act 2025-59 and Act 2025-380 change Alabama RECAD and license law?",
+        a: "Act 2025-59 (effective April 18, 2025) amended Ala. Code § 34-27-82 so licensees cannot require a buyer to sign a written brokerage agreement just to tour a property (written agreements remain required before presenting an offer or listing). Act 2025-380 (effective October 1, 2025) replaced 'transaction broker' with 'transaction facilitator,' replaced 'Limited Consensual Dual Agency' with Dual Agency and Designated Single Agency, eliminated subagency, set statutory Real Estate Team rules, and doubled AREC's maximum fine from $2,500 to $5,000.",
+      },
+      {
+        q: "What are the Alabama real estate exam fees and key licensing deadlines?",
+        a: "The Pearson VUE exam fee is $73 per attempt ($53 for reciprocal exams, effective August 1, 2025). After completing your 60-hour pre-license course, you have 6 months to pass the exam and 90 days after passing to submit your temporary license application ($210 active: $150 license + $30 Research & Education + $30 Recovery Fund; $180 inactive—verify current AREC fees). Once issued, you must finish the 30-hour post-license course within 6 months to stay active (and within 12 months total before the temporary license lapses).",
+      },
+      {
+        q: "Can I take the Alabama real estate exam online via OnVUE, and does Pearson VUE sell an Alabama state practice test?",
+        a: "No to both. AREC requires candidates to test in-person at authorized Pearson VUE test centers (OnVUE online proctoring is not offered for Alabama real estate). Furthermore, Pearson VUE explicitly states that its $19.95 paid practice test covers General real estate topics only—state-specific Alabama practice tests are not sold by Pearson VUE.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(
