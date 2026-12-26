@@ -7,6 +7,7 @@ import { AZ_STATE_QUESTIONS } from "./azQuestions";
 import { MI_STATE_QUESTIONS } from "./miQuestions";
 import { VA_STATE_QUESTIONS } from "./vaQuestions";
 import { CO_STATE_QUESTIONS } from "./coQuestions";
+import { TN_STATE_QUESTIONS } from "./tnQuestions";
 
 export interface QuizQuestion {
   id: string;
@@ -1253,4 +1254,5 @@ export const STATE_QUESTIONS: Record<string, QuizQuestion[]> = {
   "michigan-practice-test": MI_STATE_QUESTIONS,
   "virginia-practice-test": VA_STATE_QUESTIONS,
   "colorado-practice-test": CO_STATE_QUESTIONS,
+  "tennessee-practice-test": TN_STATE_QUESTIONS,
 };

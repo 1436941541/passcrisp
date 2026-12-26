@@ -1648,6 +1648,153 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "tennessee-practice-test",
+    publishedAt: "2026-12-26T18:10:00+08:00",
+    verifiedDate: "December 26, 2026",
+    weightSource:
+      "TREC / PSI Tennessee Real Estate Candidate Information Bulletin (Updated 7/1/2025, p. 14 — 40 scored Affiliate Broker state items across 9 domains; PassCrisp's 40 TN state-law questions match these 9 official item counts 1:1)",
+    showVocabLink: true,
+    recentUpdatesHeading: "Verified 2025–2026 Tennessee Exam Rules & Common Myth Corrections",
+    recentUpdatesIntro:
+      "Cross-checked directly against PSI's July 1, 2025 Tennessee Candidate Information Bulletin, T.C.A. Title 62 Ch. 13, and TREC Rule 1260-02 to correct outdated prep-site fees and forum myths.",
+    llmsTitle: "Tennessee Real Estate Exam Practice Test (TREC / PSI)",
+    llmsDescription:
+      "40 Tennessee state-law questions mapped 1:1 to all 9 official PSI Affiliate Broker state domains (T.C.A. Title 62 Ch. 13, Rule 1260-02-.12 advertising, Rule 1260-02-.09 trust funds, T.C.A. § 62-13-401 Facilitator, § 62-13-208 $15k/$30k Recovery Account, and § 66-32-114 timeshare rescission) + 20 national drills, 120-question 70% independent scoring specs ($63 PSI fee, 60h+30h split), 8-item TN hard-number cheat sheet, and watermark-free print sheet.",
+    stateCode: "TN",
+    stateName: "Tennessee",
+    agency: "Tennessee Real Estate Commission (TREC)",
+    testingVendor: "PSI Services LLC",
+    officialQuestions: "120 scored (80+40)",
+    examFormat:
+      "Two-Part Affiliate Broker Exam: 80 National (160m, 56/80) + 40 TN State (80m, 28/40) + 5–10 unscored experimental items (this free bank is a 60-question set: a full 40-question TN state-law blueprint + 20 National drills)",
+    timeLimitLabel: "240 min (160+80)",
+    passingScore: "70% each (56/80, 28/40)",
+    passPercentNum: 70,
+    examFee: "$63 ($37 Nat / $26 TN)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Tennessee Real Estate Exam Practice Test (TN PSI 2026)",
+    seoDescription:
+      "Free Tennessee TREC / PSI real estate practice test with 40 1:1 blueprint-matched TN state-law questions, 20 national drills, 9-domain filters, no login.",
+    keywords: [
+      "tennessee real estate exam practice test",
+      "tennessee real estate exam practice test free",
+      "tn real estate exam practice test free",
+      "tennessee real estate license practice test",
+      "tennessee real estate exam practice questions",
+    ],
+    topicWeights: [
+      { topic: "Advertising and Marketing (7/40 Qs)", percent: 17.5 },
+      { topic: "Agency and Disclosure Issues (6/40 Qs)", percent: 15.0 },
+      { topic: "Broker/Affiliate Relationships (5/40 Qs)", percent: 12.5 },
+      { topic: "Duties and Powers of Real Estate Commission (4/40 Qs)", percent: 10.0 },
+      { topic: "Licensing Requirements (4/40 Qs)", percent: 10.0 },
+      { topic: "Handling of Documents and Record Keeping (4/40 Qs)", percent: 10.0 },
+      { topic: "Handling of Trust/Escrow Funds (4/40 Qs)", percent: 10.0 },
+      { topic: "Other Improper Activities and Consumer Protection (3/40 Qs)", percent: 7.5 },
+      { topic: "Special Areas of Practice (3/40 Qs)", percent: 7.5 },
+    ],
+    highFailTopics: [
+      "Advertising & Marketing (#1 State Weight — 7 of 40 Qs, 17.5%): under TREC Rule 1260-02-.12(3)(b), every advertisement—including social media posts, team ads, yard signs, and an affiliate broker's own personal property—must be under the principal broker's supervision and conspicuously include the firm name and firm telephone number as registered with TREC. Listing only your name, cell phone, or license number violates the rule.",
+      "Default Facilitator Status & Material Fact Disclosure (6 of 40 Qs, 15.0%): under T.C.A. § 62-13-401, a Tennessee licensee working with a party without a bilateral written agency agreement is automatically a Facilitator (non-agent), not a fiduciary agent. Regardless of agency or facilitator status, T.C.A. § 62-13-403(2) requires disclosing known adverse material facts to all parties—overriding any client request to keep a defect quiet.",
+      "Broker/Affiliate Supervision, Trust Deposits & 3-Year Records (13 of 40 Qs combined): affiliate brokers may receive compensation only through their supervising principal broker (T.C.A. § 62-13-312(b)(11)). Under Rule 1260-02-.09 and T.C.A. § 62-13-312(b)(6), earnest money must be deposited promptly (not under a mythical '3-day rule') into a separate escrow/trust account, and full transaction records must be retained for 3 years (Rule 1260-02-.40).",
+      "Separate 70% Scoring & Statutory Hard-Number Myths: PSI scores the 80 National items (56/80) and 40 Tennessee State items (28/40) independently—a high National score never offsets a 27/40 State score. Ignore outdated prep blogs and forum posts claiming a $39 exam fee, $50k/$100k recovery caps, or a 6-month post-exam application window: verified Tennessee law sets the Recovery Account at $15,000 per transaction / $30,000 per licensee (T.C.A. § 62-13-208) and gives 1 year from passing to apply (T.C.A. § 62-13-304).",
+    ],
+    examDayNote:
+      "Tennessee's entry-level license is Affiliate Broker (distinct from Broker, which requires 36 months active experience—or 24 months with a real estate degree—plus 120 hours of education and a 125-question, 75%-passing exam). You need only 60 hours of Real Estate Principles & Fundamentals to sit for the PSI exam (T.C.A. § 62-13-303(b)(2)); the remaining 30-hour Course for New Affiliates is required before license issuance, not before testing. PSI administers 120 scored questions across 240 minutes (80 National in 160 min, 56/80 to pass; 40 TN State in 80 min, 28/40 to pass) plus 5–10 unscored experimental questions that count against your exam clock. Fees are $63 full exam ($37 National only / $26 State only, valid 1 year), $91 TREC initial application via CORE within 1 year of passing, ~$35 IdentoGO fingerprinting, and mandatory E&O insurance (T.C.A. § 62-13-112). You cannot schedule a retake on the same day you fail, must wait 30 days after two failed attempts on the same portion, and must cancel at least 2 days ahead to keep your fee. Score-retention note: the July 1, 2025 PSI Candidate Information Bulletin (p. 10) states a passed section remains valid for 2 retakes or 1 year, while TREC's online FAQ cites 2 retakes or 6 months—verify your active window in PSI/CORE if splitting retakes.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Tennessee Real Estate Commission (TREC)",
+        href: "https://www.tn.gov/commerce/regboards/trec.html",
+      },
+      {
+        label: "PSI Tennessee Real Estate Exam Portal",
+        href: "https://test-takers.psiexams.com/tnre",
+      },
+      {
+        label: "Official PSI TN Candidate Information Bulletin (PDF, 7/1/2025)",
+        href: "https://test-takers.psiexams.com/api/content/bulletin/511",
+      },
+      {
+        label: "TREC Pre-Licensing & Exam FAQs",
+        href: "https://support.commerce.tn.gov/hc/en-us/articles/115008332068-Pre-Licensing-Requirements-Exam-FAQs",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "56/80 & 28/40 (70%)",
+        rule: "Independent Affiliate Broker passing scores across 120 scored items (160m National + 80m TN State = 240m total) plus 5–10 unscored experimental items that count against exam time",
+        statute: "PSI TN CIB (Updated 7/1/2025), pp. 9, 11",
+      },
+      {
+        number: "60 hrs + 30 hrs (90h)",
+        rule: "Only 60 hours (Real Estate Principles) are required before booking PSI; the remaining 30-hour Course for New Affiliates must be completed before TREC issues the license",
+        statute: "T.C.A. § 62-13-303(b)(2); PSI TN CIB, p. 2",
+      },
+      {
+        number: "$63 / $91 / 1 year",
+        rule: "Official PSI exam fee is $63 full ($37 National / $26 State), valid 1 year; TREC initial license application is $91 via CORE within 12 months of passing (plus ~$35 IdentoGO fingerprints & mandatory E&O)",
+        statute: "PSI TN CIB, p. 3; T.C.A. § 62-13-304; § 62-13-112",
+      },
+      {
+        number: "Promptly / 3 years",
+        rule: "Earnest money must be deposited promptly (no fixed '3-day' statute) into a separate escrow/trust account; brokerage must retain transaction and escrow records for 3 years",
+        statute: "Rule 1260-02-.09; Rule 1260-02-.40; T.C.A. § 62-13-312(b)(6)",
+      },
+      {
+        number: "$15,000 / $30,000",
+        rule: "TREC Real Estate Education and Recovery Account maximum payouts: $15,000 per transaction (regardless of claimants or parcels) and $30,000 cumulative per licensee ($500,000 minimum balance; up to $30 special assessment)",
+        statute: "T.C.A. § 62-13-208",
+      },
+      {
+        number: "10 days / 15 days",
+        rule: "Tennessee Time-Share Act mutual rescission window: 10 calendar days if the purchaser made an on-site inspection prior to signing, or 15 calendar days if no on-site inspection occurred",
+        statute: "T.C.A. § 66-32-114",
+      },
+      {
+        number: "16 hrs CE / 2 yrs",
+        rule: "Biennial renewal requires 16 hours of TREC-approved continuing education (including the TREC Core course) and a $75 renewal fee; late penalties are $50/month (first 120 days) and $100/month (days 121–365)",
+        statute: "T.C.A. § 62-13-303(h); TREC Fee Schedule",
+      },
+      {
+        number: "9 members / $0 cash",
+        rule: "TREC has 9 members (7 licensees with ≥5 years experience + 2 public members). Cash rebates, cash gifts, or cash prizes by licensees to transaction parties are strictly prohibited with no de minimis exemption",
+        statute: "T.C.A. § 62-13-201; § 62-13-302(b)",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "Five Outdated Numbers & Forum Myths Corrected (PSI 7/1/2025 CIB & T.C.A.)",
+        summary:
+          "Multiple prep sites and forum threads still circulate five errors that cost Tennessee candidates points and money: (1) the PSI Affiliate Broker exam fee is $63 ($37 National / $26 State), not the legacy $39 still shown on outdated guides; (2) TREC Recovery Account caps under T.C.A. § 62-13-208 are $15,000 per transaction / $30,000 per licensee, not '$50k/$100k'; (3) Rule 1260-02-.09 requires earnest money to be deposited promptly rather than under a mythical '3-day rule'; (4) T.C.A. § 62-13-304 gives 1 year (not 6 months) after passing to apply for licensure; and (5) only 60 hours are required before sitting for PSI—the final 30 hours are completed before licensure.",
+      },
+      {
+        title: "Official Retake Window Discrepancy & 2025–2026 TREC CORE Focus",
+        summary:
+          "If you pass one portion and fail the other, you retake only the failed portion (waiting until the next day to reschedule, and 30 days after two failed attempts on the same section). Note an official documentation discrepancy: PSI's July 1, 2025 Candidate Information Bulletin (p. 10) lists single-section score validity as 2 retakes or 1 year, whereas TREC's online FAQ lists 2 retakes or 6 months—confirm your exact expiration date in PSI/CORE. Meanwhile, TREC's 2025–2026 CORE curriculum emphasizes team and social media advertising compliance (Rule 1260-02-.12), termination of affiliation, electronic records, and disputed earnest money release/interpleader.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["tennessee-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Tennessee real estate exam, and how does this free test compare?",
+        a: "The official PSI Tennessee Affiliate Broker exam has 120 scored questions—80 National (160 minutes, 56/80 or 70% to pass) and 40 Tennessee State (80 minutes, 28/40 or 70% to pass)—plus 5–10 unscored experimental items inside the 240-minute clock. PassCrisp's free simulator here gives you 60 questions: a full 40-question Tennessee state-law set mapped 1:1 to all 9 official PSI state domains plus 20 national scenario and math drills. Use the 'TN State-Law Only (40)' button to test your 28/40 (70%) state readiness independently.",
+      },
+      {
+        q: "How much does the Tennessee real estate exam cost in 2026, and what other fees apply?",
+        a: "Per PSI's July 1, 2025 Tennessee Candidate Information Bulletin, the official PSI exam fee is $63 for the full exam ($37 National only, $26 State only; non-refundable and valid for 1 year)—not the outdated $39 listed on older sites. Once you pass both portions, budget $91 for TREC's initial license application via CORE, roughly $35 for IdentoGO electronic fingerprinting, and mandatory Errors & Omissions (E&O) insurance before license issuance.",
+      },
+      {
+        q: "Do I have to finish all 90 pre-licensing hours before taking the Tennessee PSI exam?",
+        a: "No. Under T.C.A. § 62-13-303(b)(2) and the PSI bulletin, you only need to complete the 60-hour Real Estate Principles & Fundamentals course to qualify for the PSI exam (your school submits eligibility electronically). You must complete the remaining 30-hour Course for New Affiliates before TREC will issue your license, and you have 1 year from passing to submit your CORE application.",
+      },
+      {
+        q: "What happens if I pass one section of the Tennessee exam and fail the other?",
+        a: "National and Tennessee State sections are scored independently—you only retake the section you failed ($37 National or $26 State). You cannot book a retake on the same day you fail, and after two failed attempts on the same section you must wait 30 days. Note that PSI's July 1, 2025 bulletin states a passed section stays valid for 2 retakes or 1 year, while TREC's online FAQ cites 2 retakes or 6 months—check your PSI/CORE account before letting 6 months lapse.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(

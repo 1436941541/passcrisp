@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-26",
+    version: "v1.15.0",
+    title: "Launched Free Tennessee Real Estate Exam Practice Test (40 1:1 PSI State Qs & Verified 2025–2026 TREC Rules)",
+    summary:
+      "Added /real-estate/tennessee-practice-test with 40 statute-cited Tennessee Affiliate Broker state-law questions mapped 1:1 to all 9 official PSI state domains (Updated 7/1/2025 CIB) plus 20 national drills, 5-myth statutory corrections, and an 8-item Tennessee hard-number cheat sheet.",
+    href: "/real-estate/tennessee-practice-test",
+    linkLabel: "Open Tennessee Real Estate Practice Test →",
+    changes: [
+      "Added 40 original Tennessee state-law scenario questions matching the exact 1:1 item distribution of all 9 official PSI Tennessee Affiliate Broker state domains (7 Advertising & Marketing, 6 Agency & Disclosure, 5 Broker/Affiliate Relationships, 4 TREC Duties & Powers, 4 Licensing Requirements, 4 Documents & Record Keeping, 4 Trust/Escrow Funds, 3 Improper Activities & Consumer Protection, 3 Special Areas of Practice) citing T.C.A. Title 62 Ch. 13, T.C.A. § 66-32-114, T.C.A. § 66-28-301, T.C.A. § 4-21-601, and TREC Rules 1260-01 / 1260-02.",
+      "Verified exam specs directly against PSI's July 1, 2025 Tennessee Candidate Information Bulletin: 120 scored items (80 National / 160m + 40 TN State / 80m, 70% independent passing) + 5–10 unscored experimental items, $63 PSI fee ($37 Nat / $26 TN), 60h pre-exam + 30h pre-license education split, and transparent notation of PSI's 1-year vs. TN.gov FAQ's 6-month single-section retention discrepancy.",
+      "Added an 8-item Tennessee Hard-Number Statutory Cheat Sheet & 5-Myth Corrections panel debunking outdated $39 fees, $50k/$100k Recovery Account rumors (actual cap: $15k/$30k under T.C.A. § 62-13-208), mythical '3-day' earnest money rules (Rule 1260-02-.09: promptly), 6-month application windows (T.C.A. § 62-13-304: 1 year), and 90-hour pre-exam myths, plus one-click 9-domain filters and watermark-free Print TN Sheet.",
+    ],
+  },
+  {
     date: "2026-12-25",
     version: "v1.14.0",
     title: "Launched Free Colorado Real Estate Exam Practice Test (48 CO State-Law Qs & 2026 HB26-1426 Updates)",
