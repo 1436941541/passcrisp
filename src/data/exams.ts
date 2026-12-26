@@ -1943,6 +1943,149 @@ export const REAL_ESTATE_STATES: StateExamSpec[] = [
       },
     ],
   },
+  {
+    slug: "indiana-practice-test",
+    publishedAt: "2026-12-26T18:45:00+08:00",
+    verifiedDate: "December 26, 2026",
+    weightSource:
+      "Pearson VUE Indiana Real Estate Content Outlines (#091501, eff. 02/2025 — 50 scored Broker state items across 5 domains; PassCrisp's 50 IN state-law questions match these 5 official item counts 1:1)",
+    showVocabLink: true,
+    recentUpdatesHeading: "Verified 2024–2026 Indiana Law & Exam Updates (HEA 1068, MyLicense One & Managing Broker)",
+    recentUpdatesIntro:
+      "Cross-checked directly against Pearson VUE's official Indiana Candidate Handbook (#091500), Content Outlines (#091501), IPLA notices, and Indiana Code Title 25 Art. 34.1 / Title 32 Art. 21 / 876 IAC.",
+    llmsTitle: "Indiana Real Estate Exam Practice Test (IREC / Pearson VUE)",
+    llmsDescription:
+      "50 Indiana state-law questions mapped 1:1 to all 5 official Pearson VUE #091501 Broker state domains (IC 25-34.1, HEA 1068 IC 25-34.1-12 written agency agreements, IC 25-34.1-10 Limited Agency, 876 IAC 8-2-2 2-banking-day earnest money, 876 IAC 8-2-3 5-year closing records, IC 32-21-5 State Form 46234, IC 32-21-6 psychologically impacted property, 876 IAC 8-1-7 unlicensed assistants, 2026 MyLicense One & ReIN-ManagingBroker updates) + 20 national drills, 145 total / 130 scored (80+50) 240-min Scaled 75 specs ($58 ReIN-Broker fee), 8-item IN hard-number cheat sheet, and watermark-free print sheet.",
+    stateCode: "IN",
+    stateName: "Indiana",
+    agency: "Indiana Real Estate Commission (IREC / IPLA)",
+    testingVendor: "Pearson VUE",
+    officialQuestions: "130 scored (80+50)",
+    examFormat:
+      "Two-Part Broker Exam (ReIN-Broker): 80 National (+5 pretest) & 50 IN State (+5–10 pretest) across 240 combined minutes (145 total per Handbook #091500; this free bank is a 70-question set: a full 50-question 1:1 IN state-law blueprint + 20 National drills)",
+    timeLimitLabel: "4 hours (240 min)",
+    passingScore: "75 scaled each",
+    passPercentNum: 75,
+    examFee: "$58 (ReIN-Broker)",
+    reviewedDate: "Dec 2026",
+    seoTitle: "Free Indiana Real Estate Exam Practice Test (IREC 2026)",
+    seoDescription:
+      "Free Indiana IREC / Pearson VUE broker practice test with 50 1:1 state-law questions, 20 national drills, HEA 1068 & 2026 rules. No signup.",
+    keywords: [
+      "indiana real estate exam practice test",
+      "indiana real estate exam practice test free",
+      "indiana real estate license practice test",
+      "indiana real estate exam practice questions",
+      "how many questions are on the indiana real estate exam",
+    ],
+    topicWeights: [
+      { topic: "Statutes & Rules Governing Licensees (17/50 Qs)", percent: 34 },
+      { topic: "Statutory & Regulatory Requirements (12/50 Qs)", percent: 24 },
+      { topic: "Licensing (9/50 Qs)", percent: 18 },
+      { topic: "Real Estate Office Procedures (7/50 Qs)", percent: 14 },
+      { topic: "The Indiana Real Estate Commission (5/50 Qs)", percent: 10 },
+    ],
+    highFailTopics: [
+      "2025–2026 Pearson VUE ReIN-Broker Split & Domain Shift: Indiana switched from PSI to Pearson VUE in March 2025 and licenses entry-level practitioners as Brokers (there is no separate Indiana Salesperson license). You must earn an independent scaled score of 75 on both the 80-scored National section and the 50-scored State section (876 IAC 6-6-3) within 240 combined minutes. Under Outline #091501 (02/2025), Statutes & Rules Governing Licensees is 17/50 (34%), Statutory & Regulatory Requirements dropped from 18 to 12/50 (24%), and Real Estate Office Procedures rose from 4 to 7/50 (14%).",
+      "HEA 1068 Written Agency Agreements & Limited Agency (IC 25-34.1-12, IC 25-34.1-10): since July 1, 2024, HEA 1068 requires written buyer and seller agency agreements (residential and commercial, excluding leases) with a definite date of expiration—never 'until the buyer buys a home'—and a copy delivered to the client within 3 business days. Indiana calls dual agency Limited Agency, requiring informed written consent from both parties and a written brokerage office agency policy.",
+      "2-Banking-Day Earnest Money Deposit & 5-Year Closing Records (876 IAC 8-2-2, 876 IAC 8-2-3): ignore prep decks claiming '72 hours' or '5 business days.' Under 876 IAC 8-2-2, the listing broker must deposit earnest money into a federally insured escrow account (or deliver per the contract) within 2 banking days after final acceptance. Disputed earnest money may be released per certified-mail notice if no lawsuit or written release occurs within 60 days (876 IAC 8-1-13), and closing statements must be retained for at least 5 years (876 IAC 8-2-3).",
+      "Seller's Disclosure Form 46234 (2-Business-Day Cancel) & Psychologically Impacted Property (IC 32-21-5, IC 32-21-6): for non-exempt 1–4 unit residential sales (selling 'as-is' is NOT exempt), the seller—not the broker—completes State Form 46234 based on actual knowledge (not a warranty) before offer acceptance. Late delivery or defect amendments give the buyer 2 business days to cancel in writing with full earnest money refund. Deaths or felonies are psychologically impacted facts (IC 32-21-6-5, -6) that need not be volunteered unless asked directly (no intentional misrepresentation), whereas uncertified meth-lab contamination is a physical hazard that must be disclosed.",
+    ],
+    examDayNote:
+      "Pearson VUE administers Indiana's entry-level Broker exam (ReIN-Broker, $58 per attempt; ReIN-BrokerEnd Endorsement and Instructor exams are $55) under Candidate Handbook #091500 and Content Outline #091501 (effective March 2025). Handbook #091500 lists 145 total questions across 240 combined minutes (4 hours), comprising 80 scored (+5 pretest) National items and 50 scored (+5–10 pretest) Indiana State items—130 scored items total. Both sections require an independent scaled score of 75 (876 IAC 6-6-3); passing candidates see Pass without a numerical score, while failing score reports list broad section diagnostics without missed-question detail. Candidates must complete 90 hours of pre-licensing education and pass both sections within 1 year of course completion. Schedule, reschedule, or cancel at least 48 hours ahead per Handbook #091500 (Pearson VUE's portal notes appointments may open 1 calendar day ahead subject to seat availability; walk-ins are not accepted). Indiana has NO reciprocity agreements with other states—out-of-state licensees apply through Endorsement equivalency review. Verify current retake waiting rules in Pearson VUE Handbook #091500, and note that Pearson VUE's $19.95 paid practice exam covers National topics only, with zero Indiana state-law questions.",
+    enableDomainFilter: true,
+    officialLinks: [
+      {
+        label: "Indiana Professional Licensing Agency (IPLA) — Real Estate",
+        href: "https://www.in.gov/pla/professions/real-estate-home/real-estate-licensing-information/",
+      },
+      {
+        label: "Pearson VUE Indiana Real Estate Exam Portal",
+        href: "https://www.pearsonvue.com/us/en/in/realestate.html",
+      },
+      {
+        label: "Indiana Code Title 25, Article 34.1 (Real Estate Brokers)",
+        href: "https://iga.in.gov/laws/2026/ic/titles/25#25-34.1",
+      },
+      {
+        label: "Indiana Administrative Code Title 876 (IREC Rules)",
+        href: "https://iar.iga.in.gov/code/2025/876",
+      },
+    ],
+    hardNumbers: [
+      {
+        number: "75 Scaled / 130 Scored",
+        rule: "Independent scaled score of 75 required on both National (80 scored + 5 pretest) and IN State (50 scored + 5–10 pretest) inside 240 combined minutes (145 total per #091500; scaled 75 is not a fixed raw 75% count)",
+        statute: "876 IAC 6-6-3; Pearson VUE #091500 & #091501",
+      },
+      {
+        number: "90 hrs / 1 Year",
+        rule: "Complete 90-hour approved pre-licensing broker course and pass both National and Indiana State exam sections within 1 year of course completion",
+        statute: "IC 25-34.1-3-4.1; Pearson VUE #091500",
+      },
+      {
+        number: "$58 / $55 / $60 App",
+        rule: "Pearson VUE exam fee is $58 for ReIN-Broker ($55 for ReIN-BrokerEnd / Instructor); initial broker license application fee is $60 per State Form 44176 (verify current IPLA fee schedule before submitting)",
+        statute: "Pearson VUE #091500; State Form 44176 (R16/4-23)",
+      },
+      {
+        number: "2 Banking Days / 60d / 5 Yrs",
+        rule: "Deposit earnest money within 2 banking days after final acceptance (not '72 hours'); release disputed earnest money after 60 days following certified-mail notice if no lawsuit/release; retain closing statements at least 5 years",
+        statute: "IC 25-34.1-4-5; 876 IAC 8-2-2, 8-1-13, 8-2-3",
+      },
+      {
+        number: "3 Business Days (HEA 1068)",
+        rule: "Deliver a copy of the signed written buyer or seller agency agreement (with a definite expiration date; leases excluded) to the client within 3 business days while retaining the original at the brokerage",
+        statute: "IC 25-34.1-12 (HEA 1068, eff. July 1, 2024)",
+      },
+      {
+        number: "2 Business Days (Form 46234)",
+        rule: "Buyer's written cancellation window (with full earnest money refund) if Seller's Residential Real Estate Sales Disclosure (State Form 46234, 1–4 units) is delivered after offer acceptance or amended to reveal a defect",
+        statute: "IC 32-21-5",
+      },
+      {
+        number: "30h Post / 12h Annual CE",
+        rule: "New brokers complete 30 hours Post-Licensing within 2 years of issuance; active/unassigned brokers complete 12 hours CE annually (July 1–June 30, no carryover; 36h per 3-year cycle, next renewal June 30, 2029; Managing Brokers include 4h management CE/yr)",
+        statute: "IC 25-34.1-9-11; 876 IAC 7-4 & 7-5",
+      },
+      {
+        number: "3–8 Yrs vs. 9+ Yrs Expired",
+        rule: "Reinstating a broker license expired 3–8 years requires $120 + 36h CE + retaking State exam only (ReIN-BrokerEnd); expired 9+ years requires $120 + 90h pre-licensing + retaking both sections (under 3 yrs: $60 renewal; verify any late fee in MyLicense One)",
+        statute: "IPLA Reinstatement Guidelines",
+      },
+    ],
+    recentUpdates: [
+      {
+        title: "HEA 1068, MyLicense One Migration (Mar 2026) & Managing Broker Exam (Dec 2026)",
+        summary:
+          "Effective July 1, 2024, HEA 1068 (IC 25-34.1-12) mandated written buyer and seller agency agreements with a definite expiration date for residential and commercial sales (excluding leases), with a copy delivered within 3 business days. Effective March 19, 2026, IPLA moved broker license status changes and brokerage reassignments from INBiz to MyLicense One. Effective December 1, 2026, IREC launched a standalone Managing Broker examination (ReIN-ManagingBroker), separating it from the entry-level ReIN-Broker exam.",
+      },
+      {
+        title: "Five Outdated Prep-Site Myths Corrected (Pearson VUE #091500 & #091501)",
+        summary:
+          "Multiple Indiana prep sites still circulate five errors: (1) Indiana moved from PSI to Pearson VUE in March 2025 with 80 National + 50 State scored questions (not PSI's old 75/60 & 50/38 counts); (2) the ReIN-Broker exam fee is $58 (not $55, which applies to ReIN-BrokerEnd and Instructor exams); (3) Indiana issues an entry-level Broker license—there is no Salesperson license; (4) earnest money must be deposited within 2 banking days of final acceptance (876 IAC 8-2-2), not '72 hours'; and (5) IPLA does not publish an official first-time pass rate with period/denominator, and Pearson VUE's $19.95 paid practice test covers National questions only.",
+      },
+    ],
+    stateSpecificQuestions: STATE_QUESTIONS["indiana-practice-test"],
+    faq: [
+      {
+        q: "How many questions are on the Indiana real estate exam, and what score is required to pass?",
+        a: "Per Pearson VUE Candidate Handbook #091500 and Content Outline #091501 (effective March 2025), the Indiana ReIN-Broker exam has 145 total questions across 240 combined minutes: 80 scored (+5 pretest) National questions and 50 scored (+5–10 pretest) Indiana State questions (130 scored items total). Under 876 IAC 6-6-3, you need an independent scaled score of 75 on each section—scaled 75 is not a fixed raw 75% correct count. PassCrisp gives you 70 free questions here (50 Indiana state-law questions matched 1:1 to all 5 official #091501 domains plus 20 national drills) with zero login.",
+      },
+      {
+        q: "How much does the Indiana real estate broker exam cost, and how long do I have to pass?",
+        a: "Pearson VUE charges $58 per attempt for the full ReIN-Broker exam ($55 for ReIN-BrokerEnd Endorsement or Instructor exams). After finishing your 90-hour pre-licensing course, you must pass both the National and Indiana State sections within 1 year of course completion. Once you pass, Indiana's initial broker license application fee is $60 per State Form 44176 (verify current fees on IPLA's MyLicense One portal before filing).",
+      },
+      {
+        q: "What changed in Indiana real estate law and licensing exams between 2024 and 2026?",
+        a: "Four verified updates affect candidates: (1) March 2025: IPLA switched exam administration from PSI to Pearson VUE, shifting state domain weights (Statutory & Regulatory Requirements dropped from 18 to 12 items; Office Procedures rose from 4 to 7); (2) July 1, 2024 (HEA 1068 / IC 25-34.1-12): written buyer and seller agency agreements with a definite expiration date became mandatory for residential and commercial sales (excluding leases), with a copy due within 3 business days; (3) March 19, 2026: broker status changes and reassignments moved from INBiz to MyLicense One; and (4) December 1, 2026: IREC launched a standalone Managing Broker exam (ReIN-ManagingBroker).",
+      },
+      {
+        q: "If I pass one section of the Indiana exam and fail the other, do I retake both? Does Indiana have reciprocity?",
+        a: "National and Indiana State portions are scored independently, so candidates who pass one section generally retake only the failed portion within their 1-year pre-licensing pass window (verify exact retake scheduling rules in Pearson VUE Handbook #091500 and your Pearson VUE account). Indiana has NO reciprocity agreements with any state—out-of-state brokers must apply for individual Endorsement equivalency review and pass the Indiana State exam (ReIN-BrokerEnd). Note also that Pearson VUE's $19.95 paid practice exam covers National questions only.",
+      },
+    ],
+  },
 ];
 
 export const STATE_EXAM_MAP: Record<string, StateExamSpec> = Object.fromEntries(

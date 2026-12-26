@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-26",
+    version: "v1.17.0",
+    title: "Launched Free Indiana Real Estate Exam Practice Test (50 1:1 Pearson VUE State Qs & 2024–2026 IPLA Updates)",
+    summary:
+      "Added /real-estate/indiana-practice-test with 50 statute-cited Indiana Broker state-law questions mapped 1:1 to all 5 official Pearson VUE / IREC state domains (#091501, eff. 02/2025) plus 20 national drills, HEA 1068 & 2026 MyLicense One / Managing Broker updates, and an 8-item Indiana hard-number statutory cheat sheet.",
+    href: "/real-estate/indiana-practice-test",
+    linkLabel: "Open Indiana Real Estate Practice Test →",
+    changes: [
+      "Added 50 original Indiana Broker state-law scenario questions matching the exact 1:1 item distribution of all 5 official Pearson VUE #091501 state domains (17 Statutes & Rules Governing Licensees, 12 Statutory & Regulatory Requirements, 9 Licensing, 7 Real Estate Office Procedures, 5 The Indiana Real Estate Commission) citing IC 25-34.1, IC 32-21-5, IC 32-21-6, IC 6-1.1-5.5, and 876 IAC.",
+      "Covered verified 2024–2026 Indiana updates—HEA 1068 (IC 25-34.1-12, eff. July 1, 2024: mandatory written buyer/seller agency agreements with definite expiration dates and 3-business-day copy delivery, excluding leases), the March 19, 2026 MyLicense One portal migration for status changes/reassignments, and the December 1, 2026 launch of the standalone Managing Broker exam (ReIN-ManagingBroker).",
+      "Verified exam specs directly against Pearson VUE Handbook #091500 and Outline #091501 ($58 ReIN-Broker fee / $55 ReIN-BrokerEnd; 145 total / 130 scored = 80 National + 50 State across 240 combined minutes; independent Scaled Score 75 under 876 IAC 6-6-3; no reciprocity; Pearson VUE $19.95 paid test National-only notice) plus an 8-item IN Hard-Number Statutory Cheat Sheet, 5-domain filter chips, and watermark-free Print IN Sheet.",
+    ],
+  },
+  {
+    date: "2026-12-26",
     version: "v1.16.0",
     title: "Launched Free Alabama Real Estate Exam Practice Test (40 1:1 AREC State Qs & Act 2025-59 / Act 2025-380 Updates)",
     summary:
