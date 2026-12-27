@@ -243,6 +243,12 @@ export default function Civics128Page() {
               Go to 65/20 Practice Test →
             </Link>
             <Link
+              href="/us-citizenship/n400-interview-questions"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              N-400 Interview Questions →
+            </Link>
+            <Link
               href="/us-citizenship"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >

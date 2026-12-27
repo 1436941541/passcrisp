@@ -147,6 +147,48 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "All 20 starred 2025 Form M-1778 questions with default Large Text (A+), 0.85x slow Read Aloud audio, 10-question 6-right / 5-wrong early-stop mock, and 2025 Large-Print Sheet with Governor write-in lines.",
   },
+  {
+    href: "/us-citizenship/n400-interview-questions",
+    category: "us-citizenship",
+    badge: "N-400 Q&A",
+    title: "N-400 Interview Questions & Yes/No Guide",
+    meta: "6 Sections · 01/30/26",
+    subtitle: "Part 11 / Part 9 toggle, audio & M-477 follow-up notes",
+    cta: "Browse Questions",
+    publishedAt: "2026-12-27T23:30:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "Form N-400 Interview Questions & 37 Yes/No Guide (01/30/26 & 01/20/25)",
+    llmsDescription:
+      "Free browsable Form N-400 interview question library mapped to 01/30/26 (Part 11) and 01/20/25 (Part 9), covering 5-year social media vetting, polarity traps, audio playback, and USCIS M-477 reference notes.",
+  },
+  {
+    href: "/us-citizenship/n400-practice-test",
+    category: "us-citizenship",
+    badge: "N-400 MOCK",
+    title: "N-400 Practice Test (Audio Simulator)",
+    meta: "Blind Audio · 4 Domains",
+    subtitle: "Filing-date router, Rephrase button & readiness report",
+    cta: "Start Audio Mock",
+    publishedAt: "2026-12-27T23:31:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "Free USCIS N-400 Practice Test (Blind-Audio Oral & Yes/No Simulator)",
+    llmsDescription:
+      "Audio-first Form N-400 practice test with filing-date router, Hide Question Text blind listening, officer Rephrase button, oral self-check & scenario quiz, and 4-domain readiness diagnostics.",
+  },
+  {
+    href: "/us-citizenship/n400-definitions",
+    category: "us-citizenship",
+    badge: "N-400 VOCAB",
+    title: "N-400 Definitions & Audio Flashcards",
+    meta: "54 Terms · 0.75x Audio",
+    subtitle: "Plain-English glossary, confusing ladders & Print PDF",
+    cta: "Study 54 Terms",
+    publishedAt: "2026-12-27T23:32:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "USCIS N-400 Vocabulary Definitions & Audio Flashcards (54 Core Terms)",
+    llmsDescription:
+      "54 high-frequency Form N-400 definitions across Part 11/9/12 with USCIS Test_Scoring_Guidelines rule callout, 3 confusing-term ladders, 0.75x spaced flashcards, and watermark-free PDF print view.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

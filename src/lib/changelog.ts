@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-27",
+    version: "v1.18.0",
+    title: "Launched Full USCIS Form N-400 Interview Prep Suite (Interview Questions, Blind-Audio Mock Test & 54-Word Definitions)",
+    summary:
+      "Expanded the U.S. Citizenship hub with three dedicated Form N-400 prep tools mapped to the Dec 17, 2026 Edition 01/30/26 (Part 11, mandatory Jan 19, 2027) and Edition 01/20/25 (Part 9): /us-citizenship/n400-interview-questions, /us-citizenship/n400-practice-test, and /us-citizenship/n400-definitions.",
+    href: "/us-citizenship/n400-interview-questions",
+    linkLabel: "Open N-400 Interview Questions Guide →",
+    changes: [
+      "Added /us-citizenship/n400-interview-questions: a 6-section browsable Form N-400 question library with an interactive 01/30/26 (Part 11) vs. 01/20/25 (Part 9) toggle, 01/30/26 digital-vetting prompts (5-year social media, 5-year phone, 10-year email), Polarity Trap warnings, Web Speech playback, and non-punitive Yes follow-up panels with USCIS Form M-477 reference notes.",
+      "Added /us-citizenship/n400-practice-test: an audio-first randomized N-400 simulator with a 2-second Filing-Date Router (2008 vs. 2025 civics and 01/20/25 vs. 01/30/26 Form N-400), Hide Question Text blind listening, 0.8x slow speed, Repeat / Rephrase in Simpler English controls, Oral Self-Check & Scenario Quiz modes, and a 4-domain Practice Readiness summary.",
+      "Added /us-citizenship/n400-definitions: a 54-term plain-English N-400 glossary and 0.75x audio flashcards with spaced review, an official USCIS Test_Scoring_Guidelines.pdf (v.10_20_25) rule callout, 3 side-by-side high-confusion word ladders (Detained/Cited/Arrested, Bear Arms/Noncombatant/Civilian Work, Advocate/Engage/Incite), and watermark-free Print / Save PDF export.",
+    ],
+  },
+  {
     date: "2026-12-26",
     version: "v1.17.0",
     title: "Launched Free Indiana Real Estate Exam Practice Test (50 1:1 Pearson VUE State Qs & 2024–2026 IPLA Updates)",

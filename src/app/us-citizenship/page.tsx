@@ -164,6 +164,66 @@ export default function UsCitizenshipHubPage() {
               Launch 65/20 Track <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/n400-interview-questions"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#1D4ED8]">
+                FORM N-400 · 01/30/26 &amp; 01/20/25
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                N-400 Interview Questions &amp; Yes/No Guide
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Browse all 6 interview sections and 37 Yes/No &amp; Oath topics mapped to Part 11 (01/30/26) and Part 9 (01/20/25), with audio playback and USCIS M-477 reference notes.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Browse N-400 Questions <ArrowRight size={13} />
+            </span>
+          </Link>
+
+          <Link
+            href="/us-citizenship/n400-practice-test"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#EA580C]">
+                AUDIO MOCK SIMULATOR
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                N-400 Practice Test (Audio Mock)
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Rehearse real N-400 application review, Yes/No scenarios, and embedded vocab checks in blind-audio mode with Repeat/Rephrase and a 4-domain readiness report.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Launch N-400 Mock Test <ArrowRight size={13} />
+            </span>
+          </Link>
+
+          <Link
+            href="/us-citizenship/n400-definitions"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-emerald-700">
+                54 CORE N-400 TERMS
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                N-400 Vocabulary Definitions &amp; Flashcards
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Study 54 plain-English Form N-400 definitions with 0.75× slow audio flashcards, 3 high-confusion word ladders, official scoring rules, and clean PDF printing.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Study 54 Definitions <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}
