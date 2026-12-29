@@ -224,6 +224,26 @@ export default function UsCitizenshipHubPage() {
               Study 54 Definitions <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/reading-writing-practice-test"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#1D4ED8]">
+                OFFICIAL REV. 08/08 VOCAB · TABLET PAD
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                US Citizenship Reading &amp; Writing Test
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Practice the official 64-entry Reading and 75-entry Writing lists with blind-audio dictation, USCIS-style forgiving grading, an on-screen tablet handwriting pad, and 1-of-3 exam simulation.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Practice Reading &amp; Writing <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}

@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-29",
+    version: "v1.19.0",
+    title: "Launched Free US Citizenship Reading & Writing Practice Test (rev. 08/08 Vocab, Forgiving Grader & Tablet Pad)",
+    summary:
+      "Added /us-citizenship/reading-writing-practice-test built strictly from the official USCIS rev. 08/08 Reading (64 entries) and Writing (75 entries) vocabulary lists, featuring USCIS-style forgiving vs. strict grading, an on-screen digital tablet handwriting pad, 1-of-3 exam simulation, and watermark-free Print / Save as PDF study sheets.",
+    href: "/us-citizenship/reading-writing-practice-test",
+    linkLabel: "Open Reading & Writing Practice Test →",
+    changes: [
+      "Added 30 original Reading sentences and 36 original Writing dictation sentences constructed strictly from verified official USCIS rev. 08/08 vocabulary lists (separating Reading and Writing pools per USCIS M-1178), plus a Paired Q→A mode and Tricky 9 Words filter.",
+      "Built a dual-mode USCIS-Style Forgiving vs. Strict Spelling grader (ignoring capitalization, punctuation, one harmless article omission, and 50/fifty or 100/one hundred equivalence while catching illegal abbreviations like Feb., Pres., and U.S. in writing, and whitelisting official Washington, D.C.).",
+      "Added an on-screen Draw on Tablet handwriting practice pad (stylus/finger/mouse self-check with Undo and Clear), adjustable 1.0x/0.8x Web Speech audio with Ask Officer to Repeat (No Penalty), 1-of-3 early-stop Exam Simulation, and watermark-free Print / Save as PDF worksheets.",
+    ],
+  },
+  {
     date: "2026-12-27",
     version: "v1.18.0",
     title: "Launched Full USCIS Form N-400 Interview Prep Suite (Interview Questions, Blind-Audio Mock Test & 54-Word Definitions)",

@@ -329,6 +329,12 @@ export default function N400PracticeTestPage() {
               N-400 Definitions →
             </Link>
             <Link
+              href="/us-citizenship/reading-writing-practice-test"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              Reading &amp; Writing Test →
+            </Link>
+            <Link
               href="/us-citizenship"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >

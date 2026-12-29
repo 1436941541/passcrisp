@@ -189,6 +189,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "54 high-frequency Form N-400 definitions across Part 11/9/12 with USCIS Test_Scoring_Guidelines rule callout, 3 confusing-term ladders, 0.75x spaced flashcards, and watermark-free PDF print view.",
   },
+  {
+    href: "/us-citizenship/reading-writing-practice-test",
+    category: "us-citizenship",
+    badge: "ENGLISH R&W",
+    title: "US Citizenship Reading & Writing Test",
+    meta: "64 Read · 75 Write",
+    subtitle: "Forgiving grader, tablet pad, 1-of-3 mock & Print PDF",
+    cta: "Practice Free",
+    publishedAt: "2026-12-29T18:30:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "US Citizenship Reading and Writing Test (Official rev. 08/08 Vocabulary)",
+    llmsDescription:
+      "Free zero-login USCIS English reading and writing simulator built strictly from official rev. 08/08 vocabulary lists (64 reading / 75 writing entries), featuring USCIS-style forgiving grading, an on-screen tablet handwriting pad, 1-of-3 early-stop simulation, and watermark-free Print / Save as PDF study sheets.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */
