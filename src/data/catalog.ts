@@ -203,6 +203,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "Free zero-login USCIS English reading and writing simulator built strictly from official rev. 08/08 vocabulary lists (64 reading / 75 writing entries), featuring USCIS-style forgiving grading, an on-screen tablet handwriting pad, 1-of-3 early-stop simulation, and watermark-free Print / Save as PDF study sheets.",
   },
+  {
+    href: "/us-citizenship/writing-test-sentences-2027",
+    category: "us-citizenship",
+    badge: "WRITING 50",
+    title: "USCIS Writing Test Sentences (50 Drills)",
+    meta: "50 Sentences · 75 Words",
+    subtitle: "100% official rev. 08/08 vocab, audio, tablet pad & PDF",
+    cta: "Practice 50 Sentences",
+    publishedAt: "2026-12-29T18:50:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "USCIS Writing Test Sentences (50 Original Drills · 100% Official rev. 08/08 Vocabulary)",
+    llmsDescription:
+      "50 original USCIS writing test dictation sentences covering 100% of all 75 official rev. 08/08 Writing Vocabulary entries (0 out-of-vocabulary words), with 1.0x/0.8x Web Speech audio, USCIS-style forgiving vs. strict grading, illegal-abbreviation alerts, tablet handwriting pad, 12 spelling traps table, and watermark-free 50-sentence PDF worksheet.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

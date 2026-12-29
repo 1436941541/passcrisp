@@ -244,6 +244,26 @@ export default function UsCitizenshipHubPage() {
               Practice Reading &amp; Writing <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/writing-test-sentences-2027"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#EA580C]">
+                50 SENTENCES · 100% REV. 08/08 VOCAB
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                USCIS Writing Test Sentences &amp; PDF
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Drill 50 original dictation sentences covering all 75 official writing words (0 out-of-vocab words), 12 spelling traps, 1-of-3 writing mock, tablet pad, and a printable 50-sentence PDF sheet.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Practice 50 Writing Sentences <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}

@@ -11,6 +11,20 @@ export interface ChangelogEntry {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: "2026-12-29",
+    version: "v1.20.0",
+    title: "Launched 50 USCIS Writing Test Sentences & Audio Dictation Studio (100% rev. 08/08 Vocabulary)",
+    summary:
+      "Added /us-citizenship/writing-test-sentences-2027 featuring 50 original dictation sentences verified to cover 100% of all 75 official USCIS rev. 08/08 writing vocabulary entries with 0 out-of-vocabulary words, plus 1-of-3 Exam Mock, illegal-abbreviation alerts, Draw on Tablet pad, 12 spelling traps table, and a watermark-free 50-sentence PDF worksheet.",
+    href: "/us-citizenship/writing-test-sentences-2027",
+    linkLabel: "Open 50 USCIS Writing Test Sentences →",
+    changes: [
+      "Published all 50 original USCIS writing test sentences grouped across 6 topics in static HTML and an interactive browser, script-verified for 100% coverage of all 75 official rev. 08/08 Writing Vocabulary entries and 0 out-of-vocabulary words.",
+      "Added a dedicated Writing Dictation studio with topic and Spelling Traps Only filters, 1.0x/0.8x Web Speech audio with device voice selector, Ask Officer to Repeat (No Penalty), 1-of-3 Exam Mock, USCIS-Style Forgiving vs. Strict Spelling grading with illegal-abbreviation alerts, and an on-screen Draw on Tablet pad.",
+      "Added a 12-item high-risk USCIS writing spelling traps reference table and one-click watermark-free Print / Save 50-Sentence PDF worksheet containing all 75 official words and 50 ruled writing lines.",
+    ],
+  },
+  {
+    date: "2026-12-29",
     version: "v1.19.0",
     title: "Launched Free US Citizenship Reading & Writing Practice Test (rev. 08/08 Vocab, Forgiving Grader & Tablet Pad)",
     summary:

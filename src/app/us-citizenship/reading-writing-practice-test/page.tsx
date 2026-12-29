@@ -518,6 +518,12 @@ export default function ReadingWritingPracticeTestPage() {
               N-400 Audio Mock →
             </Link>
             <Link
+              href="/us-citizenship/writing-test-sentences-2027"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              50 Writing Test Sentences →
+            </Link>
+            <Link
               href="/us-citizenship"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >
