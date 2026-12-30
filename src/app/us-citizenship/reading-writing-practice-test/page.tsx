@@ -524,6 +524,12 @@ export default function ReadingWritingPracticeTestPage() {
               50 Writing Test Sentences →
             </Link>
             <Link
+              href="/us-citizenship/reading-test-sentences-2027"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              45 Reading Test Sentences →
+            </Link>
+            <Link
               href="/us-citizenship"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >

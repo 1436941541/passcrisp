@@ -217,6 +217,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "50 original USCIS writing test dictation sentences covering 100% of all 75 official rev. 08/08 Writing Vocabulary entries (0 out-of-vocabulary words), with 1.0x/0.8x Web Speech audio, USCIS-style forgiving vs. strict grading, illegal-abbreviation alerts, tablet handwriting pad, 12 spelling traps table, and watermark-free 50-sentence PDF worksheet.",
   },
+  {
+    href: "/us-citizenship/reading-test-sentences-2027",
+    category: "us-citizenship",
+    badge: "READING 45",
+    title: "USCIS Reading Test Sentences (45 Drills)",
+    meta: "45 Sentences · 64 Words",
+    subtitle: "0.75x audio, word tap, content highlights & tablet mock",
+    cta: "Practice 45 Sentences",
+    publishedAt: "2026-12-30T18:30:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "USCIS Reading Test Sentences (45 Original Drills · 100% Official rev. 08/08 Vocabulary)",
+    llmsDescription:
+      "45 original interrogative USCIS reading test sentences covering 100% of all 64 official rev. 08/08 Reading Vocabulary entries (71 expanded forms, 0 out-of-vocabulary words), with 1.0x/0.75x Web Speech audio, tap-any-word pronunciation, content-word highlighting, Hands-Free shadowing loop, 1-of-3 tablet self-check mock, 12 pronunciation traps table, and watermark-free 45-sentence PDF.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

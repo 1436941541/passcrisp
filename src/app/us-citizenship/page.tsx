@@ -264,6 +264,26 @@ export default function UsCitizenshipHubPage() {
               Practice 50 Writing Sentences <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/reading-test-sentences-2027"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#1D4ED8]">
+                45 SENTENCES · 100% REV. 08/08 VOCAB
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                USCIS Reading Test Sentences &amp; Audio Cards
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Practice 45 original reading questions covering all 64 official reading words with 0.75× slow audio, tap-any-word pronunciation, content-word highlighting, 1-of-3 tablet mock, and printable PDF.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Practice 45 Reading Sentences <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}

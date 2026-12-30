@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-30",
+    version: "v1.21.0",
+    title: "Launched 45 USCIS Reading Test Sentences & Slow-Audio Card Studio (100% rev. 08/08 Vocabulary)",
+    summary:
+      "Added /us-citizenship/reading-test-sentences-2027 featuring 45 original interrogative reading sentences verified to cover 100% of all 64 official USCIS rev. 08/08 reading vocabulary entries (71 expanded forms, 0 out-of-vocabulary words), plus 0.75x slow audio, tap-any-word pronunciation, content-word highlighting, Hands-Free loop, 1-of-3 tablet self-check mock, 12 pronunciation traps, and watermark-free PDF.",
+    href: "/us-citizenship/reading-test-sentences-2027",
+    linkLabel: "Open 45 USCIS Reading Test Sentences →",
+    changes: [
+      "Published all 45 original interrogative USCIS reading test sentences grouped across 6 topics in static HTML and interactive reading cards, script-verified for 100% coverage of all 64 official rev. 08/08 Reading Vocabulary entries (71 expanded forms) and 0 out-of-vocabulary words.",
+      "Added 1.0x/0.75x Web Speech audio with device voice selector, tap-any-word individual pronunciation, Highlight Content Words toggle, Large Text (A+), Hands-Free 4-second shadowing loop, and a 1-of-3 Tablet Exam Mock illustrating the official early-stop rule.",
+      "Added a 12-word USCIS reading pronunciation traps table, 2025–2027 rule & 50/20·55/15 filing-date exemption clarification, and one-click watermark-free Print / Save 45-Sentence PDF export.",
+    ],
+  },
+  {
     date: "2026-12-29",
     version: "v1.20.0",
     title: "Launched 50 USCIS Writing Test Sentences & Audio Dictation Studio (100% rev. 08/08 Vocabulary)",
