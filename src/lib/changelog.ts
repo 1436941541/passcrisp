@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-31",
+    version: "v1.22.0",
+    title: "Launched Interactive USCIS Reading & Writing Vocabulary Lists (All 98 Unique rev. 08/08 Entries)",
+    summary:
+      "Added /us-citizenship/reading-writing-vocabulary-list uniting all 64 official Reading entries and 75 Writing PDF entries (74 unique words, 98 combined unique entries) with zero-login mastery checkboxes, 1.0x/0.75x word pronunciation, 6-way list overlap filters, smart spelling-trap filters, quick word dictation & tablet handwriting pad, and 4 watermark-free PDF print layouts.",
+    href: "/us-citizenship/reading-writing-vocabulary-list",
+    linkLabel: "Open Official USCIS Vocabulary Lists →",
+    changes: [
+      "Published all 98 unique official rev. 08/08 entries (40 shared, 24 Reading-only, 34 Writing-only) across all 9 USCIS categories in both an interactive filterable workbench and static HTML directory, noting dual-listed Washington (People & Places) and Writing-sheet taxes classification.",
+      "Added browser-local mastery tracking (Reading X/64 and Writing Y/74 progress bars) with Unmastered Only filtering, 1.0x/0.75x Web Speech word pronunciation, 4 smart trap capsules (Spelling Traps, Slash Variants, No-Abbrev Alerts, Proper Nouns), and a collapsible Quick Word Dictation & Tablet Pad drawer.",
+      "Added 4 watermark-free Print / Save PDF templates (Complete Dual List, Unmastered Only, Cut-Out Flashcards, and Ruled Dictation Sheet) plus a 6-language spelling trap table and Reading/Writing vs. Civics vs. N-400 scope clarifier.",
+    ],
+  },
+  {
     date: "2026-12-30",
     version: "v1.21.0",
     title: "Launched 45 USCIS Reading Test Sentences & Slow-Audio Card Studio (100% rev. 08/08 Vocabulary)",

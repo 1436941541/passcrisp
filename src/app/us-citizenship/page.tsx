@@ -284,6 +284,26 @@ export default function UsCitizenshipHubPage() {
               Practice 45 Reading Sentences <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/reading-writing-vocabulary-list"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-emerald-700">
+                98 UNIQUE WORDS · OFFICIAL REV. 08/08
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                USCIS Reading &amp; Writing Vocabulary Lists
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Study all 64 Reading and 75 Writing entries with shared vs. list-only filters, 0.75× word audio, browser-local mastery checkboxes, a quick word dictation &amp; tablet pad, and 4 printable PDF layouts.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Study All 98 Vocabulary Words <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}

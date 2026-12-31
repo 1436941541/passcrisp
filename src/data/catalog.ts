@@ -231,6 +231,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "45 original interrogative USCIS reading test sentences covering 100% of all 64 official rev. 08/08 Reading Vocabulary entries (71 expanded forms, 0 out-of-vocabulary words), with 1.0x/0.75x Web Speech audio, tap-any-word pronunciation, content-word highlighting, Hands-Free shadowing loop, 1-of-3 tablet self-check mock, 12 pronunciation traps table, and watermark-free 45-sentence PDF.",
   },
+  {
+    href: "/us-citizenship/reading-writing-vocabulary-list",
+    category: "us-citizenship",
+    badge: "VOCAB 98",
+    title: "USCIS Reading & Writing Vocabulary Lists",
+    meta: "64 Read · 75 Write",
+    subtitle: "0.75x audio, mastery tracker, smart traps & 4 PDF layouts",
+    cta: "Study 98 Words",
+    publishedAt: "2026-12-31T18:20:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "USCIS Reading and Writing Vocabulary Lists (Official rev. 08/08 · 98 Unique Entries)",
+    llmsDescription:
+      "Interactive study hub for all 64 official USCIS rev. 08/08 Reading Vocabulary entries and 75 Writing PDF entries (74 unique words, 98 combined unique entries: 40 shared, 24 Reading-only, 34 Writing-only), featuring zero-login localStorage mastery tracking, 1.0x/0.75x Web Speech word pronunciation, 4 smart trap filters, quick word dictation & tablet handwriting pad, and 4 watermark-free Print/PDF layouts.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

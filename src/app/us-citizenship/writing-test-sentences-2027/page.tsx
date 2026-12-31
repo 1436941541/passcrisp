@@ -381,6 +381,12 @@ export default function WritingTestSentencesPage() {
               45 Reading Sentences →
             </Link>
             <Link
+              href="/us-citizenship/reading-writing-vocabulary-list"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              Official Vocabulary Lists (98 Words) →
+            </Link>
+            <Link
               href="/us-citizenship/128-civics-questions-test"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >
