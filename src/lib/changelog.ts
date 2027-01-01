@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2027-01-01",
+    version: "v1.23.0",
+    title: "Launched Free 128-Question US Citizenship Test Flashcards & Mirrored Double-Sided Print Studio",
+    summary:
+      "Added /us-citizenship/civics-flashcards-2027 covering all 128 official USCIS Form M-1778 (2025) civics questions for 2027 interviews with zero-login localStorage mastery tracking, 1.0x/0.75x Web Speech read-aloud, 65/20 Starred (20) & Dynamic Officials (7) filters, and watermark-free Double-Sided Mirrored (Flip on Long Edge) or Single-Sided Fold & Cut PDF printing—including one-click printing of only your flagged Need Practice cards.",
+    href: "/us-citizenship/civics-flashcards-2027",
+    linkLabel: "Open 128 Civics Flashcards & Print PDF →",
+    changes: [
+      "Built an interactive zero-login flashcard studio for all 128 Form M-1778 questions across 3 sections / 7 topic groups (American Government 72, American History 46, Symbols & Holidays 10), with keyboard shortcuts (Space/1/2/Arrow keys), Shuffle, 1.0x/0.75x slow Read Aloud, Auto-Read, and Large Text (A+).",
+      "Added a dedicated Print Flashcards engine supporting Double-Sided Mirrored (6 fixed-height cards/sheet with automatic row-mirroring and empty-slot padding for Flip on Long Edge), Single-Sided Fold & Cut (4 cards/page), a 2-Page Alignment Test Sheet, and one-click Flagged Need Practice Only export with write-in lines for Q23, Q29, Q61, and Q62.",
+      "Added a 2027 Dynamic Officeholders verification table highlighting the 120th Congress convening on January 3, 2027 with direct official links to senate.gov, house.gov, usa.gov, and uscis.gov/citizenship/testupdates.",
+    ],
+  },
+  {
     date: "2026-12-31",
     version: "v1.22.0",
     title: "Launched Interactive USCIS Reading & Writing Vocabulary Lists (All 98 Unique rev. 08/08 Entries)",

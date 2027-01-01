@@ -245,6 +245,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "Interactive study hub for all 64 official USCIS rev. 08/08 Reading Vocabulary entries and 75 Writing PDF entries (74 unique words, 98 combined unique entries: 40 shared, 24 Reading-only, 34 Writing-only), featuring zero-login localStorage mastery tracking, 1.0x/0.75x Web Speech word pronunciation, 4 smart trap filters, quick word dictation & tablet handwriting pad, and 4 watermark-free Print/PDF layouts.",
   },
+  {
+    href: "/us-citizenship/civics-flashcards-2027",
+    category: "us-citizenship",
+    badge: "FLASHCARDS 128",
+    title: "US Citizenship Test Flashcards (128 Qs)",
+    meta: "128 Cards · Printable",
+    subtitle: "0.75x audio, flag missed cards & mirrored double-sided PDF",
+    cta: "Study Flashcards",
+    publishedAt: "2027-01-01T18:30:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "US Citizenship Test Flashcards (128 Official Form M-1778 Questions · Free & Printable)",
+    llmsDescription:
+      "Free zero-login interactive flip flashcards for all 128 official USCIS Form M-1778 (2025) civics questions (applicable to 2027 interviews for N-400 filed Oct 20, 2025+), featuring 1.0x/0.75x Web Speech audio, keyboard shortcuts, localStorage Need Practice flagging, 65/20 Starred (20) & Dynamic Officials (7) filters, and watermark-free Double-Sided Mirrored (Flip on Long Edge) or Single-Sided Fold & Cut PDF printing—including printing only flagged missed cards.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

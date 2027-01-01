@@ -102,6 +102,11 @@ body {
 }
 
 @media print {
+  @page {
+    size: letter portrait;
+    margin: 0.5in;
+  }
+
   header,
   footer,
   nav,
@@ -126,5 +131,73 @@ body {
 
   .print-only-sheet {
     display: block !important;
+    margin-top: 0 !important;
+  }
+
+  .fc-print-sheet {
+    break-after: page;
+    page-break-after: always;
+    width: 100%;
+    max-width: 7.5in;
+    margin: 0 auto;
+  }
+
+  .fc-print-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .fc-duplex-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 2.95in);
+    gap: 0;
+    border-top: 1px dashed #64748b;
+    border-left: 1px dashed #64748b;
+  }
+
+  .fc-duplex-cell {
+    height: 2.95in;
+    border-right: 1px dashed #64748b;
+    border-bottom: 1px dashed #64748b;
+    padding: 0.16in 0.18in;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .fc-fold-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, 2.25in);
+    gap: 0;
+    border-top: 1px dashed #64748b;
+    border-left: 1px dashed #64748b;
+    border-right: 1px dashed #64748b;
+  }
+
+  .fc-fold-row {
+    height: 2.25in;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px dashed #64748b;
+    overflow: hidden;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .fc-fold-half {
+    padding: 0.14in 0.16in;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .fc-fold-half-left {
+    border-right: 1px dotted #94a3b8;
   }
 }

@@ -304,6 +304,26 @@ export default function UsCitizenshipHubPage() {
               Study All 98 Vocabulary Words <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/civics-flashcards-2027"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#EA580C]">
+                128 FLASHCARDS · PRINTABLE PDF
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                US Citizenship Test Flashcards (128 Qs)
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Flip all 128 official Form M-1778 civics questions free with 0.75× slow audio, Need Practice flagging, 65/20 &amp; Dynamic Officials filters, and mirrored double-sided or fold-and-cut printable PDFs.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Study &amp; Print 128 Flashcards <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}
