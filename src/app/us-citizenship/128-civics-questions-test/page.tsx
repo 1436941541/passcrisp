@@ -255,6 +255,12 @@ export default function Civics128Page() {
               128 Civics Flashcards &amp; Print PDF →
             </Link>
             <Link
+              href="/us-citizenship/audio-practice-test-2027"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              128 Civics Audio Practice →
+            </Link>
+            <Link
               href="/us-citizenship"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >

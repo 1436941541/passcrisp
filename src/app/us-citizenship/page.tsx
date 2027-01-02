@@ -324,6 +324,26 @@ export default function UsCitizenshipHubPage() {
               Study &amp; Print 128 Flashcards <ArrowRight size={13} />
             </span>
           </Link>
+
+          <Link
+            href="/us-citizenship/audio-practice-test-2027"
+            className="ex-card ex-card-hover flex flex-col justify-between p-6"
+          >
+            <div>
+              <span className="text-xs font-extrabold uppercase text-[#1D4ED8]">
+                128 AUDIO · HANDS-FREE LOOP
+              </span>
+              <h3 className="mt-1 font-display text-2xl font-bold text-fg">
+                US Citizenship Test Audio Practice (128 Qs)
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                Listen to all 128 official Form M-1778 questions free with customizable 0–15s answer pauses, Short Official answers, 0.75× slow speech, Repeat 2×, Blind Audio, and Missed Loop replay.
+              </p>
+            </div>
+            <span className="mt-4 inline-flex items-center gap-1 text-xs font-extrabold text-[#EA580C]">
+              Start Hands-Free Audio <ArrowRight size={13} />
+            </span>
+          </Link>
         </section>
 
         {/* Dynamic Officeholders & Interview Prep */}

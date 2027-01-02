@@ -465,6 +465,12 @@ export default function CivicsFlashcards2027Page() {
               128-Question Early-Stop Mock →
             </Link>
             <Link
+              href="/us-citizenship/audio-practice-test-2027"
+              className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
+            >
+              128 Civics Audio Practice →
+            </Link>
+            <Link
               href="/us-citizenship/65-20-exemption-practice-test"
               className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]"
             >

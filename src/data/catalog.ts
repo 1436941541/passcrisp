@@ -259,6 +259,20 @@ const STANDALONE_EXAMS: ExamEntry[] = [
     llmsDescription:
       "Free zero-login interactive flip flashcards for all 128 official USCIS Form M-1778 (2025) civics questions (applicable to 2027 interviews for N-400 filed Oct 20, 2025+), featuring 1.0x/0.75x Web Speech audio, keyboard shortcuts, localStorage Need Practice flagging, 65/20 Starred (20) & Dynamic Officials (7) filters, and watermark-free Double-Sided Mirrored (Flip on Long Edge) or Single-Sided Fold & Cut PDF printing—including printing only flagged missed cards.",
   },
+  {
+    href: "/us-citizenship/audio-practice-test-2027",
+    category: "us-citizenship",
+    badge: "AUDIO 128",
+    title: "US Citizenship Test Audio Practice (128 Qs)",
+    meta: "128 Qs · 0–15s Pause",
+    subtitle: "Short Official answers, 0.75x speed, Repeat 2x & Missed Loop",
+    cta: "Listen Free",
+    publishedAt: "2027-01-02T18:30:00+08:00",
+    llmsSection: "us-citizenship",
+    llmsTitle: "US Citizenship Test Audio Practice (128 Official Form M-1778 Questions · Free Hands-Free Player)",
+    llmsDescription:
+      "Free zero-login browser audio player for all 128 official USCIS Form M-1778 (2025) civics questions (applicable to 2027 interviews for N-400 filed Oct 20, 2025+) with zero audio ads, customizable 0–15s answer pause countdown, 0.75x–1.25x speech speed, Short Official (honoring exact minimum counts) vs. All Accepted vs. Question-Only modes, Repeat 2x, Hide Text blind listening, foreground Screen Wake Lock, auto-saved Missed Loop, 65/20 Starred (20) & Dynamic Officials (7) filters, and watermark-free audio script PDF export.",
+  },
 ];
 
 /** 全站所有具体考试页统一注册表 */

@@ -10,6 +10,20 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2027-01-02",
+    version: "v1.24.0",
+    title: "Launched Free 128-Question US Citizenship Test Audio Practice Player",
+    summary:
+      "Added /us-citizenship/audio-practice-test-2027 featuring a zero-login, zero-audio-ad browser hands-free player for all 128 official USCIS Form M-1778 (2025) civics questions with customizable 0–15s answer pause countdown, 0.75x–1.25x speed, Short Official vs. All Accepted vs. Question-Only modes, Repeat 2x, Hide Text blind listening, foreground Screen Wake Lock, auto-saved Missed Loop, and watermark-free audio script PDF export.",
+    href: "/us-citizenship/audio-practice-test-2027",
+    linkLabel: "Open 128 Civics Audio Practice Player →",
+    changes: [
+      "Built an interactive browser Web Speech audio player covering all 128 Form M-1778 questions across 3 sections / 7 topic clusters, with 0s–15s adjustable Answer Pause countdown, Skip Pause, 0.75x–1.25x playback speeds, Repeat 2x, Shuffle, Hide Text blind audio, and foreground Keep Screen Awake (Screen Wake Lock).",
+      "Implemented Short Official spoken answers that strictly preserve minimum USCIS answer counts on multi-item questions (such as 5 original states for Q81, 3 rights for Q65, 3 holidays for Q126*, and 2 items for Q10/Q48/Q67/Q69) and strip raw URLs from dynamic officeholder prompts.",
+      "Added an honest 2008 vs. 2025 official USCIS MP3 availability table, a 2027-01-02 Dynamic Officeholders verification table flagging the 120th Congress convening Jan 3, 2027, and one-click Print Audio Script PDF export for All 128 or Missed Loop questions.",
+    ],
+  },
+  {
     date: "2027-01-01",
     version: "v1.23.0",
     title: "Launched Free 128-Question US Citizenship Test Flashcards & Mirrored Double-Sided Print Studio",
